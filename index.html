@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e9ebf0);--mute:light-dark(#5a5f6b,#a3a9b5);--line:light-dark(#d9dbe0,#2a2f39);--red:light-dark(#c1121f,#ff5a63);--blue:light-dark(#0b4f8a,#6fb0ee);--wash:light-dark(#f4f6f9,#161a21);--chip:light-dark(#eef2f7,#1b2029)}
+:root{color-scheme:light;--bg:#ffffff;--ink:#10131a;--mute:#5a5f6b;--line:#d9dbe0;--red:#c1121f;--blue:#0b4f8a;--wash:#f4f6f9;--chip:#eef2f7}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -394,14 +394,16 @@ nav a:hover{color:var(--red)}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 26px}
 .chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip);color:var(--ink)}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px}
-.pj{border-top:3px solid var(--ink);padding-top:12px}
-.pj .n{font-size:clamp(34px,4vw,46px);line-height:1;font-weight:700;color:var(--red)}
-.pj .u{font-size:14px;color:var(--mute);margin:4px 0 10px}
-.pj h3{font-size:19px;margin-bottom:6px}
-.pj p{margin:0;font-size:15.5px}
-.pj .w{font-size:13.5px;color:var(--blue);margin-top:8px}
-.pj.e{border-top-color:var(--blue)}.pj.e .n{color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pj{position:relative;min-height:250px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:26px 28px 24px;overflow:hidden}
+.pj::before{content:"";position:absolute;top:0;left:0;bottom:0;width:5px;background:var(--ink)}
+.pj .n{font-size:clamp(40px,5vw,58px);line-height:.95;font-weight:700;color:var(--red);letter-spacing:-.03em}
+.pj .u{font-size:14px;color:var(--mute);margin:8px 0 18px}
+.pj h3{font-size:22px;margin-bottom:8px;max-width:18ch}
+.pj p{margin:0;font-size:15.5px;line-height:1.55;max-width:48ch}
+.pj .w{position:absolute;right:20px;top:20px;font-size:12.5px;color:var(--blue);border:1px solid var(--line);border-radius:999px;padding:5px 9px;background:var(--wash)}
+.pj.e{border-color:#bdd0e6}.pj.e::before{background:var(--blue)}.pj.e .n{color:var(--blue)}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.pj{min-height:220px;padding:24px}.pj .w{position:static;display:inline-block;margin-top:14px}}
 </style>
 <section class="band" id="work"><div class="wrap">
   <h2>Selected work</h2>
@@ -442,9 +444,9 @@ nav a:hover{color:var(--red)}
 </div></section>
 
 <style>
-footer{background:var(--ink);color:var(--bg)}
-footer h2{color:var(--bg)}
-footer a{color:var(--bg)}
+footer{background:var(--wash);color:var(--ink);border-top:1px solid var(--line)}
+footer h2{color:var(--ink)}
+footer a{color:var(--blue)}
 footer .row{display:flex;gap:28px;flex-wrap:wrap;font-size:18px;margin-top:16px}
 footer small{display:block;margin-top:34px;opacity:.7;font-size:13.5px}
 </style>
@@ -548,15 +550,11 @@ const P=[
  {k:'Energy',e:1,n:'Base + downside',u:'power and gas scenarios',h:'Asset margin forecasts',p:'Built gross-margin sensitivities for renewable and CCGT assets using long-term electricity and natural-gas forecasts developed with Energy Trading.',w:'Akenerji'},
  {k:'Energy',e:1,n:'110%',u:'modelled potential upside',h:'Aydem Renewables valuation',p:'Built a bottom-up DCF for a listed renewable producer, linking generation, YEKDEM support and power prices to WACC and equity valuation.',w:'Independent research'},
  {k:'Deals',n:'25',u:'valuation model iterations',h:'Textile machinery valuation',p:'Delivered DCF and public-comps analysis, automated VBA sensitivities and rebuilt financial statements from raw trial balances for a client in Türkiye and Switzerland.',w:'PwC Türkiye'},
- {k:'Deals',n:'~50',u:'payments and fintech transactions',h:'M&A comparables',p:'Processors, e-wallets, POS and enterprise fintech across Europe, MENA and the US.',w:'PwC Türkiye'},
  {k:'Deals',n:'80%',u:'stake, ~$96.4M',h:'Anatolia Hospital Group acquisition',p:"Sized Antalya's private healthcare market, domestic and medical tourism, for Koç Holding's acquisition; supported investment committee materials.",w:'Koç Healthcare'},
  {k:'Strategy',n:'70+',u:'countries ranked',h:'International expansion model',p:'Market prioritisation using macro and healthcare capacity indicators.',w:'Koç Healthcare'},
- {k:'Strategy',n:'~$300M',u:'combined revenue tracked',h:'KPI reporting across five entities',p:'Payer mix, unit economics, utilisation, financing costs and patient retention.',w:'Koç Healthcare'},
- {k:'Strategy',n:'ARR · MRR',u:'churn, CAC, CLTV',h:'SaaS metrics model',p:'Cash flow and revenue model for a B2B quoting platform; acquisition funnel analysis.',w:'Oroox'},
- {k:'Research',n:'71',u:'sovereign wealth funds',h:'Cross-currency funding research',p:'Research on covered interest rate parity deviations; compiled asset holdings data.',w:'Chicago Booth'},
- {k:'Energy',e:1,n:'EV',u:'vehicles and charging',h:'Global EV market analysis',p:'LCV sales in the US, China, Europe and Türkiye, and AC/DC charging infrastructure, for a client valuation report.',w:'PwC Türkiye'}
+ {k:'Strategy',n:'~$300M',u:'combined revenue tracked',h:'KPI reporting across five entities',p:'Payer mix, unit economics, utilisation, financing costs and patient retention.',w:'Koç Healthcare'}
 ];
-const cats=['All','Energy','Deals','Strategy','Research'];
+const cats=['All','Energy','Deals','Strategy'];
 const chips=document.getElementById('chips'),pr=document.getElementById('projects');
 function draw(c){chips.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));
  pr.innerHTML=P.filter(p=>c==='All'||p.k===c).map(p=>`<article class="pj${p.e?' e':''}"><div class="n"${p.n.length>8?' style="font-size:30px"':''}>${p.n}</div><div class="u">${p.u}</div><h3>${p.h}</h3><p>${p.p}</p><div class="w">${p.w}</div></article>`).join('')}
