@@ -108,13 +108,55 @@ input[type=range]{width:100%;accent-color:var(--red)}
 h3.sec{font-size:22px;margin-top:34px}
 footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute);padding-block:26px;margin-top:40px}
 [hidden]{display:none!important}
+
+.story{padding-block:40px 10px}
+.story h1{font-size:clamp(34px,5vw,58px);max-width:17ch;margin-bottom:14px}
+.story .l{max-width:62ch;font-size:18px;margin:0;color:var(--ink)}
+.story .l em{font-style:normal;color:var(--red)}
+.tl{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:34px 0 0}
+.tl::before{content:"";position:absolute;left:10%;right:10%;top:15px;height:3px;background:var(--line)}
+.tl .fill{position:absolute;left:10%;top:15px;height:3px;background:var(--red);transition:width .45s}
+.tl button{position:relative;border:0;background:none;padding:0 4px;text-align:center;font-size:13.5px;line-height:1.3;color:var(--mute)}
+.tl button i{display:block;width:30px;height:30px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:3px solid var(--line);font-style:normal;font-size:13px;line-height:24px;color:var(--mute);transition:all .3s}
+.tl button.done i{border-color:var(--red);color:var(--red)}
+.tl button[aria-selected=true] i{background:var(--red);border-color:var(--red);color:#fff;transform:scale(1.15)}
+.tl button[aria-selected=true]{color:var(--ink)}
+.tl button b{display:block;font-size:14.5px}
+@media(max-width:640px){.tl button span{display:none}.tl button b{font-size:12.5px}}
+.ch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px;min-height:330px}
+@media(max-width:860px){.ch{grid-template-columns:minmax(0,1fr);padding:20px}}
+.ch .when{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin:0 0 6px}
+.ch h2{font-size:clamp(24px,2.8vw,32px);margin-bottom:12px}
+.ch p{margin:0 0 12px}
+.ch .lrn{margin-top:14px;padding:12px 14px;background:var(--chip);border-radius:8px;font-size:15.5px}
+.ch .lrn b{color:var(--red)}
+.ch .go{margin-top:6px;font-size:15px}
+.ch .vis{align-self:center}
+.insight{margin:28px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;padding:20px 24px;border-radius:14px;background:var(--ink);color:var(--bg)}
+.insight .q{font-size:48px;line-height:1;color:#ff8a92}
+.insight p{margin:0;font-size:17px}
+.insight b{color:#fff}
+.deeper{margin-top:46px}
+.deeper h2{font-size:clamp(26px,3vw,36px);margin-bottom:6px}
+.deeper p{color:var(--mute);margin:0}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><b>Cem Vardar</b><a href="index.html">← Main site</a></div></nav>
 
+<div class="wrap">
+<section class="story" aria-label="How the research progressed">
+  <p class="kick">Research · 2025 – 2026</p>
+  <h1>From one company to the whole market</h1>
+  <p class="l">I started by valuing a single renewable producer and ended up studying how Türkiye's power price is formed. The short version of what I found: <em>water drives this business twice</em>, once in how much a hydro plant produces and again in the price it gets.</p>
+  <div class="tl" role="tablist" id="tl"><div class="fill" id="tlfill"></div></div>
+  <div class="ch" id="ch" aria-live="polite"><div class="txt"></div><div class="vis"></div></div>
+  <div class="insight"><div class="q">↻</div><p><b>The link between the two pieces.</b> In a wet year a hydro producer sells more power, but the extra water also pushes the market price down. In 2026 each extra point of hydro share came with a price about 87 TL/MWh lower. Volume and price partly offset each other, which a valuation with a flat price misses.</p></div>
+</section>
+<div class="deeper"><h2>Go deeper</h2><p>Each piece has a five-step walkthrough with the charts and numbers.</p></div>
+</div>
 <div class="wrap tabsbar">
-  <p class="k">Research</p>
+  <p class="k">The two pieces</p>
   <div class="ttabs" role="tablist">
     <button class="ttab" role="tab" id="t-aydem" aria-controls="aydem" aria-selected="true" data-t="aydem"><b>Aydem Renewables model</b><span>Plant-by-plant valuation of a listed power producer</span></button>
     <button class="ttab" role="tab" id="t-market" aria-controls="market" aria-selected="false" data-t="market"><b>Türkiye power market</b><span>Paper: why prices swing under a capped market</span></button>
@@ -255,6 +297,29 @@ tour(document.querySelector('[data-tour=M]'),M);
 function show(t){document.querySelectorAll('.ttab').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));['aydem','market'].forEach(id=>document.getElementById(id).hidden=id!==t);if(location.hash.slice(1)!==t)history.replaceState(null,'','#'+t)}
 document.querySelector('.ttabs').onclick=e=>{const b=e.target.closest('.ttab');if(b)show(b.dataset.t)};
 show(location.hash==='#market'?'market':'aydem');
+
+/* ---------- story ---------- */
+const CH=[
+{d:'Mid 2025',t:'Pick one company',h:'Start with one company',p:['I wanted to understand Turkish renewables properly, so I picked one listed producer and tried to value it. Aydem Renewables was a good test case: 19 plants, mostly hydro, a dollar bond, and feed-in tariffs about to run out.'],l:'A renewable company is really a list of plants, each with its own expiry date.',go:'aydem',
+ v:()=>{const T=[['Hydro',852.1,'var(--hydro)'],['Wind',238.5,'var(--wind)'],['Solar',82.2,'var(--solar)'],['Geothermal',6.9,'var(--geo)']];let x=0;return svg(560,170,T.map(t=>{const w=t[1]/1179.6*520,r=`<rect x="${20+x}" y="40" width="${w-2}" height="56" fill="${t[2]}"><animate attributeName="width" from="0" to="${w-2}" dur=".5s"/></rect>${w>60?`<text x="${20+x+8}" y="74" font-size="14" fill="#fff">${t[0]}</text>`:''}${w>30?`<text x="${20+x+4}" y="118" font-size="12.5" fill="var(--mute)">${Math.round(t[1])} MW</text>`:''}`;x+=w;return r}).join('')+`<text x="20" y="25" font-size="14">~1.2 GW across 19 plants</text><text x="540" y="118" font-size="12.5" text-anchor="end" fill="var(--mute)">solar 82 · geothermal 7 MW</text>`)+`<p class="cap">Installed capacity by technology.</p>`}},
+{d:'Late 2025',t:'Plant by plant',h:'Rebuild it plant by plant',p:['The reported numbers mixed real operations with hyperinflation accounting and large currency losses, so a top-down forecast would have been guesswork. I rebuilt revenue from each plant\'s capacity, output and tariff date instead: 27 linked tabs and about 2,900 formulas.','Doing it that way showed where the value actually sits.'],l:'Most of the answer depends on two things: how much water falls, and what power sells for once the tariffs end.',go:'aydem',
+ v:()=>{const R=[['Dry year (2024)',1427,'var(--grey)'],['Wet year (2022)',1994,'var(--hydro)'],['Normal year (model)',2114,'var(--hydro)']];return svg(560,170,R.map((r,i)=>`<text x="0" y="${38+i*48}" font-size="13.5">${r[0]}</text><rect x="170" y="${22+i*48}" width="${r[1]/2200*330}" height="24" rx="3" fill="${r[2]}"><animate attributeName="width" from="0" to="${r[1]/2200*330}" dur=".5s"/></rect><text x="${178+r[1]/2200*330}" y="${39+i*48}" font-size="13.5">${fmt(r[1])} GWh</text>`).join(''))+`<p class="cap">Hydro output in different years. A dry year cuts about a third.</p>`}},
+{d:'Early 2026',t:'The price question',h:'The weakest input was the price',p:['The tariffs roll off plant by plant until, by 2029, everything sells at the market price. Yet the model used one flat number for that price. For a company about to go fully merchant, that is the input that matters most and the one I understood least.','So I turned from the company to the market itself.'],l:'Valuing a company well can mean leaving it and studying the market it sells into.',go:'aydem',
+ v:()=>{const TY=[[2023,74],[2024,66],[2025,40],[2026,17],[2027,8],[2028,8],[2029,0]];return svg(560,190,TY.map((d,i)=>{const x=20+i*76,h=d[1]*1.6;return `<rect x="${x}" y="${150-h}" width="54" height="${h}" fill="var(--blue)" rx="2"><animate attributeName="height" from="0" to="${h}" dur=".5s"/><animate attributeName="y" from="150" to="${150-h}" dur=".5s"/></rect><text x="${x+27}" y="${145-h}" font-size="13" text-anchor="middle" fill="var(--blue)">${d[1]}%</text><text x="${x+27}" y="170" font-size="12.5" text-anchor="middle" fill="var(--mute)">${d[0]}</text>`}).join(''))+`<p class="cap">Share of Aydem's capacity still on a fixed tariff.</p>`}},
+{d:'2026',t:'The market paper',h:'Study how the price is formed',p:['Türkiye caps its power price and the state sets the gas price for power plants, so you might expect a calm market. Using EPİAŞ data I found the opposite: in 2026 the monthly price swung about five-fold while demand moved by a third.','The state sets the edges of a price corridor. Water, wind and sun decide where inside it the price lands.'],l:'A capped market is not a stable one. The cap moves scarcity around rather than removing it.',go:'market',
+ v:()=>{const D=[['Jan',2895],['Feb',2078],['Mar',1615],['Apr',921],['May',591],['Jun',1235],['Jul',2700],['Aug',2908],['Sep',2745]];const pts=D.map((d,i)=>[30+i*62,172-d[1]/3000*130]);return svg(560,200,`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="var(--red)" stroke-width="3"/>`+pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="var(--red)"/><text x="${p[0]}" y="192" font-size="12.5" text-anchor="middle" fill="var(--mute)">${D[i][0]}</text>`).join('')+`<text x="30" y="16" font-size="13.5">Monthly day-ahead price, 2026 (TL/MWh)</text><text x="${pts[4][0]}" y="${pts[4][1]+20}" font-size="12.5" text-anchor="middle">591</text><text x="${pts[0][0]+4}" y="${pts[0][1]-10}" font-size="12.5">2,895</text>`)+`<p class="cap">The fall and rise track hydro, not demand.</p>`}},
+{d:'Next',t:'Connect them',h:'Put the two together',p:['The next version of the valuation takes its price path from the market work instead of a flat number, with hourly prices by technology: solar sells at midday when prices are lowest, dam hydro can hold water back for the evening peak.','That turns two separate projects into one view of what a megawatt-hour of Turkish renewable power is worth.'],l:'Volume and price move against each other for a hydro producer. The combined model can show how much that protects it.',go:null,
+ v:()=>svg(560,190,`<rect x="10" y="40" width="200" height="90" rx="10" fill="var(--card)" stroke="var(--line)"/><text x="110" y="80" font-size="15" text-anchor="middle">Market model</text><text x="110" y="102" font-size="12.5" text-anchor="middle" fill="var(--mute)">price path by hour</text><rect x="350" y="40" width="200" height="90" rx="10" fill="var(--card)" stroke="var(--line)"/><text x="450" y="80" font-size="15" text-anchor="middle">Valuation model</text><text x="450" y="102" font-size="12.5" text-anchor="middle" fill="var(--mute)">plant by plant</text><path d="M215 72 H340" stroke="var(--red)" stroke-width="3" marker-end="url(#ar)"/><path d="M345 100 H220" stroke="var(--blue)" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#ar2)"/><text x="280" y="62" font-size="12.5" text-anchor="middle" fill="var(--red)">prices</text><text x="280" y="122" font-size="12.5" text-anchor="middle" fill="var(--blue)">hydro volumes</text><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--red)"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--blue)"/></marker></defs><text x="280" y="170" font-size="13.5" text-anchor="middle">Next step</text>`)}
+];
+(function(){const tl=document.getElementById('tl'),ch=document.getElementById('ch'),fill=document.getElementById('tlfill');
+ tl.insertAdjacentHTML('beforeend',CH.map((c,i)=>`<button role="tab" data-c="${i}"><i>${i+1}</i><b>${c.t}</b><span>${c.d}</span></button>`).join(''));
+ const go=i=>{const c=CH[i];tl.querySelectorAll('button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.classList.toggle('done',j<i)});fill.style.width=(i/(CH.length-1)*80)+'%';
+  ch.querySelector('.txt').innerHTML=`<p class="when">${c.d}</p><h2>${c.h}</h2>${c.p.map(p=>`<p>${p}</p>`).join('')}<p class="lrn"><b>${c.go===null?'What it should show.':'What I took from it.'}</b> ${c.l}</p><div class="nextb">${i>0?`<button data-n="${i-1}">← Back</button>`:''}${i<CH.length-1?`<button class="pri" data-n="${i+1}">Next →</button>`:''}${c.go?`<button data-deep="${c.go}">See the ${c.go==='aydem'?'model':'paper'} ↓</button>`:''}</div>`;
+  ch.querySelector('.vis').innerHTML=c.v()};
+ tl.onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.c)};
+ ch.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.n)go(+b.dataset.n);if(b.dataset.deep){show(b.dataset.deep);document.querySelector('.tabsbar').scrollIntoView({behavior:'smooth'})}};
+ go(0)})();
+
 addEventListener('hashchange',()=>show(location.hash==='#market'?'market':'aydem'));
 </script>
 <style>@keyframes pop{from{opacity:0;transform:scale(.3)}}circle{transform-box:fill-box;transform-origin:center}</style>
