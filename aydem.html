@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aydem Renewables model · Cem Vardar</title>
+<meta name="description" content="How I built a plant-by-plant valuation model of a listed Turkish renewable power producer: structure, data, key assumptions and what moves the value.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#faf7f1;--ink:#10131a;--mute:#5a5f6b;--line:#e0d8c8;--red:#c1121f;--blue:#0b4f8a;--wash:#f0eadf;--chip:#ebe3d4;--card:#fffdf8;
+--hydro:#0b4f8a;--wind:#3f8f8a;--solar:#d98a1c;--geo:#c1121f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Literata,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.1;margin:0}
+h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:10px}
+h3{font-size:19px;margin-bottom:6px}
+a{color:var(--blue)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+.band{padding-block:clamp(36px,5vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.alt{background:var(--wash)}
+.lede{color:var(--mute);max-width:64ch;margin:0 0 26px}
+.k{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin:0 0 10px}
+.sum{margin:22px 0 0;padding:14px 16px;background:var(--chip);border-radius:6px;max-width:75ch}
+.sum b{color:var(--red)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:12px max(5vw,16px);max-width:none;overflow-x:auto}
+nav b{font-size:18px;margin-inline-end:auto;flex:none;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;flex:none}
+nav a:hover{color:var(--red)}
+
+/* hero */
+.hero h1{font-size:clamp(34px,5vw,56px);max-width:18ch;margin-bottom:14px}
+.hero p{max-width:62ch;margin:0 0 12px}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:28px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.stat b{display:block;font-size:clamp(26px,3vw,36px);color:var(--blue);line-height:1}
+.stat span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;position:relative}
+.col h4{margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.col{position:relative}
+.col:not(:last-child)::after{content:"→";position:absolute;right:-21px;top:50%;font-size:20px;color:var(--mute)}
+.blk{display:block;width:100%;text-align:left;margin:0 0 8px;padding:10px 12px;border:1px solid var(--line);border-left:4px solid var(--c,var(--blue));border-radius:8px;background:var(--card);color:var(--ink);font-size:15px;line-height:1.3;min-height:44px}
+.blk:hover{border-color:var(--c,var(--blue))}
+.blk[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.note{margin-top:18px;min-height:96px;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.note h3{color:var(--blue)}
+.note p{margin:0;max-width:80ch}
+@media(max-width:820px){.flow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.col::after{display:none}}
+
+/* data */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.src{list-style:none;margin:0;padding:0}
+.src li{padding:12px 0;border-bottom:1px solid var(--line)}
+.src li b{display:block}
+.src li span{color:var(--mute);font-size:15px}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.chart h3{font-size:16px}
+.chart .cap{font-size:13.5px;color:var(--mute);margin:4px 0 12px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px;color:var(--mute);margin-bottom:10px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.pl{display:grid;grid-template-columns:118px minmax(0,1fr) 68px;gap:8px;align-items:center;font-size:13.5px;padding:2px 0}
+.pl .bar{height:13px;border-radius:2px}
+.pl em{font-style:normal;color:var(--mute);text-align:right;font-variant-numeric:tabular-nums;font-size:12.5px}
+.pl.tg{cursor:default}
+
+/* calls */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 24px}
+.card .n{font-size:30px;color:var(--blue);line-height:1;margin-bottom:4px}
+.card .u{font-size:13.5px;color:var(--mute);margin-bottom:12px}
+.card p{margin:0;font-size:15.5px;line-height:1.55}
+.mix{display:flex;gap:6px;align-items:flex-end;height:120px;margin:14px 0 6px}
+.mix div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center;font-size:12px;color:var(--mute)}
+.mix span{display:block;border-radius:3px 3px 0 0}
+.mixl{display:flex;gap:6px;font-size:12px;color:var(--mute)}.mixl div{flex:1;text-align:center}
+
+/* value */
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.tab{padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-size:15px;min-height:40px}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sc{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:center;margin:10px 0;font-size:15px}
+.track{position:relative;height:26px;background:var(--wash);border-radius:4px}
+.track .z{position:absolute;left:50%;top:-4px;bottom:-4px;width:1.5px;background:var(--ink)}
+.track .b{position:absolute;top:3px;bottom:3px;border-radius:3px;transition:all .35s}
+.track .v{position:absolute;top:2px;font-size:13.5px;font-variant-numeric:tabular-nums;transition:all .35s;white-space:nowrap}
+table.hm{border-collapse:separate;border-spacing:3px;font-variant-numeric:tabular-nums;font-size:14px;width:100%}
+.hm th{font-weight:600;font-size:13px;color:var(--mute);padding:4px}
+.hm td{text-align:center;padding:9px 4px;border-radius:4px}
+.hm td.base{outline:2px solid var(--ink)}
+.foot{font-size:13.5px;color:var(--mute);margin-top:10px}
+
+/* next */
+.lim{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.lim{grid-template-columns:minmax(0,1fr)}}
+.lim li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:15.5px}
+.lim li b{display:block;margin-bottom:4px}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Cem Vardar</b><a href="index.html#work">← Back to the main site</a><a href="#how">Structure</a><a href="#data">Data</a><a href="#calls">Assumptions</a><a href="#value">Value drivers</a></div></nav>
+
+<main>
+<section class="band hero"><div class="wrap">
+  <p class="k">Independent research · 2025 – 2026</p>
+  <h1>Valuing a renewable power producer, plant by plant</h1>
+  <p>Aydem Renewables is a listed Turkish power producer with 19 plants, mostly hydro, plus wind, solar and one small geothermal unit. I built a valuation model of the company in my own time, starting from each plant's capacity and licence and working up to the value of the business.</p>
+  <p>The question behind it: what is this company worth as its government feed-in tariffs run out and more of its output is sold at market prices?</p>
+  <div class="stats">
+    <div class="stat"><b>19</b><span>plants modelled one by one</span></div>
+    <div class="stat"><b>~1.2 GW</b><span>installed capacity</span></div>
+    <div class="stat"><b>27</b><span>linked tabs</span></div>
+    <div class="stat"><b>~2,900</b><span>formulas</span></div>
+    <div class="stat"><b>3</b><span>scenarios, switchable</span></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="how"><div class="wrap">
+  <h2>How the model fits together</h2>
+  <p class="lede">Four layers, each feeding the next. Pick a block to see what it does.</p>
+  <div class="flow" id="flow"></div>
+  <div class="note" id="note" aria-live="polite"></div>
+  <p class="sum"><b>In short.</b> Each plant produces a volume, each megawatt-hour is sold at either a fixed tariff or the market price, and everything after that is standard corporate finance done carefully.</p>
+</div></section>
+
+<section class="band" id="data"><div class="wrap two">
+  <div>
+    <h2>The data</h2>
+    <p class="lede">Most of the work was here: collecting the plant-level facts and making the reported numbers usable.</p>
+    <ul class="src">
+      <li><b>Plant register</b><span>Type, installed capacity, licence end date and tariff end date for all 19 plants. These dates decide when each plant moves from a fixed price to the market.</span></li>
+      <li><b>Generation history, 2022 – 2024</b><span>Output per plant per year, used to check capacity factors and to see how much a dry year cuts hydro output.</span></li>
+      <li><b>Company financial statements</b><span>Three years of consolidated statements plus the latest quarter, rebuilt into a clean income statement, balance sheet and cash flow.</span></li>
+      <li><b>Inflation-adjusted accounts</b><span>Turkish companies report under hyperinflation accounting. I separated operating results from the large financing and currency items that drove the 2024 loss.</span></li>
+      <li><b>Market and macro inputs</b><span>Feed-in tariffs by technology, a merchant power price, national capacity and output by technology, FX, inflation and GDP paths.</span></li>
+      <li><b>Debt and capex</b><span>The bond and its repayment schedule, and capacity additions with their cost per megawatt.</span></li>
+    </ul>
+  </div>
+  <div class="chart">
+    <h3>The portfolio</h3>
+    <p class="cap">Installed capacity by plant (MW). The right-hand column shows when the plant's feed-in tariff ends.</p>
+    <div class="legend"><span><i style="background:var(--hydro)"></i>Hydro</span><span><i style="background:var(--wind)"></i>Wind</span><span><i style="background:var(--solar)"></i>Solar</span><span><i style="background:var(--geo)"></i>Geothermal</span></div>
+    <div id="plants"></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="calls"><div class="wrap">
+  <h2>The judgement calls</h2>
+  <p class="lede">The calculations are mechanical. These four assumptions are where the thinking went, and they drive most of the answer.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="n">Tariff roll-off</div><div class="u">fixed prices give way to market prices</div>
+      <h3>When does each plant go merchant?</h3>
+      <p>Each plant sells under the YEKDEM feed-in tariff until its end date, then at the market price. I tracked the date plant by plant, so the revenue mix shifts year by year rather than in one jump. Hydro and wind lose a tariff that sits below the assumed market price; solar loses one that sits well above it.</p>
+      <div class="mix" id="mix"></div><div class="mixl" id="mixl"></div>
+      <p class="foot">Share of hydro revenue still under the tariff.</p>
+    </div>
+    <div class="card">
+      <div class="n">Normal water</div><div class="u">not last year's weather</div>
+      <h3>Hydro output</h3>
+      <p>Hydro is 72% of capacity, and its output swings with rainfall: the hydro plants ran at about 27% of capacity in 2022 and about 19% in dry 2024. I set forecasts at a long-run average rather than extending either year, and moved it up or down in the scenarios.</p>
+    </div>
+    <div class="card">
+      <div class="n">USD and TL</div><div class="u">two currencies, one answer</div>
+      <h3>Currency consistency</h3>
+      <p>Tariffs and debt are in dollars, costs and accounts are in lira. I ran the cash flows in dollars and built a parallel lira version with matching inflation and exchange-rate paths, so the result does not depend on a currency mismatch.</p>
+    </div>
+    <div class="card">
+      <div class="n">Capex and cash</div><div class="u">what it costs to keep running</div>
+      <h3>Reinvestment and working capital</h3>
+      <p>Capex follows the announced capacity additions and then tapers to maintenance levels. Working capital uses receivable and payable days taken from the accounts, since the company waits several months to be paid for its power.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="value"><div class="wrap two">
+  <div>
+    <h2>What moves the value</h2>
+    <p class="lede">I don't show a price target here. These charts show how much the result changes when the assumptions do, relative to the base case.</p>
+    <div class="tabs" role="group" aria-label="Measure"><button class="tab" data-m="ev" aria-pressed="true">Enterprise value</button><button class="tab" data-m="eq" aria-pressed="false">Equity value</button></div>
+    <div id="scen"></div>
+    <p class="foot">Best and worst cases move capacity factors by ±5 points, the market price by ±5%, and capex and working capital up or down together.</p>
+    <p class="sum"><b>Why equity swings more.</b> The company carries significant debt, which doesn't change with the scenario. Every dollar of enterprise value gained or lost lands on the equity, so equity moves almost twice as much in percentage terms.</p>
+  </div>
+  <div class="chart">
+    <h3>Discount rate and terminal growth</h3>
+    <p class="cap">Change in enterprise value versus the base case.</p>
+    <table class="hm" id="hm"></table>
+    <p class="foot">The discount rate is built up from a US risk-free rate, an equity premium, a Türkiye country premium and a beta re-levered to the company's own debt load.</p>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>What I'd improve</h2>
+  <p class="lede">A model is a set of choices. These are the ones I would revisit next.</p>
+  <ul class="lim">
+    <li><b>Price path, not a flat price.</b>The market price is flat in dollars. My separate work on Türkiye's day-ahead market shows how much prices move with hydro conditions and policy, and that should feed a price path here.</li>
+    <li><b>Hourly capture prices.</b>Solar sells mostly at midday, when prices are lowest. An hourly profile would show what each technology actually earns.</li>
+    <li><b>A second, top-down version.</b>I started a simpler, margin-based version as a cross-check on the detailed one. Reconciling the two properly is the next step.</li>
+    <li><b>Refinancing.</b>The bond amortises over the next few years. The cost of replacing it is a real risk that a fuller debt model would capture.</li>
+  </ul>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">Independent research built from public information, for my own learning. It is not investment advice and does not include a price target. <a href="index.html">← Back to Cem Vardar</a></div></footer>
+
+<script>
+// flow diagram
+const F=[
+ ['Inputs',[
+  ['Plant register','var(--hydro)','Nineteen plants with their capacity, licence end date and tariff end date. Everything downstream starts from this list.'],
+  ['Capacity factors','var(--hydro)','How much of the theoretical maximum each technology actually produces in a year. Set by technology from long-run averages, with ±5 points in the scenarios.'],
+  ['Prices','var(--solar)','Fixed dollar feed-in tariffs by technology while a plant is eligible, a market price after that.'],
+  ['Macro','var(--mute)','Exchange rate, inflation, GDP and interest rate paths, used to move between lira and dollars consistently.']]],
+ ['Operations',[
+  ['Hydro schedule','var(--hydro)','Fourteen hydro plants: capacity × hours × availability × capacity factor gives volume, split into tariff and market sales by date.'],
+  ['Wind schedule','var(--wind)','Three wind farms, including one where only part of the capacity is tariff-eligible, so each part is tracked separately.'],
+  ['Solar schedule','var(--solar)','A hybrid solar plant alongside a wind farm. Its tariff is well above the market price, so its roll-off cuts revenue rather than raising it.']]],
+ ['Financials',[
+  ['Income statement','var(--blue)','Revenue by technology, cost of sales and operating costs as shares of revenue, depreciation, interest and tax.'],
+  ['Working capital','var(--blue)','Receivable, inventory and payable days from the accounts, applied to the forecast.'],
+  ['Capex and debt','var(--blue)','Capacity additions at a cost per megawatt, then maintenance capex; the bond and its amortisation schedule.']]],
+ ['Valuation',[
+  ['Free cash flow','var(--red)','EBITDA less tax, capex and the change in working capital, before any payment to lenders.'],
+  ['Discount rate','var(--red)','A dollar cost of capital: risk-free rate, equity and country premiums, re-levered beta, after-tax cost of debt, weighted by the capital structure.'],
+  ['Scenarios','var(--red)','One switch moves every driver to its best, base or worst setting at once, and sensitivity tables recalculate on the spot.']]]
+];
+const flow=document.getElementById('flow'),note=document.getElementById('note');
+flow.innerHTML=F.map((c,i)=>`<div class="col"><h4>${c[0]}</h4>${c[1].map((b,j)=>`<button class="blk" style="--c:${b[1]}" data-i="${i}-${j}" aria-pressed="false">${b[0]}</button>`).join('')}</div>`).join('');
+function pick(id){const[i,j]=id.split('-').map(Number),b=F[i][1][j];flow.querySelectorAll('.blk').forEach(x=>x.setAttribute('aria-pressed',x.dataset.i===id));note.innerHTML=`<h3>${b[0]}</h3><p>${b[2]}</p>`}
+flow.addEventListener('click',e=>{const b=e.target.closest('.blk');if(b)pick(b.dataset.i)});pick('1-0');
+
+// plants
+const PL=[['Göktaş 1-2','h',275.6,'2025'],['Uşak (wind)','w',127.5,'2024'],['Akıncı','h',99,'2028'],['Uşak hybrid (solar)','s',82.15,'2024'],['Koyulhisar','h',63,'—'],['Adıgüzel','h',62,'—'],['Söke','w',57,'2026'],['Yalova','w',54,'2026'],['Toros','h',49.99,'2023'],['Menteş','h',49.6,'—'],['Dereli','h',49.2,'2024'],['Çırakdamı','h',49.1,'2023'],['Kemer','h',48,'—'],['Düzce Aksu','h',46.2,'2024'],['Dalaman','h',37.5,'—'],['Gökyar','h',10.95,'—'],['Feslek','h',8.84,'—'],['Kızıldere','g',6.85,'—'],['Bereket 1-2','h',3.15,'—']];
+const col={h:'var(--hydro)',w:'var(--wind)',s:'var(--solar)',g:'var(--geo)'};
+document.getElementById('plants').innerHTML=PL.map(p=>`<div class="pl"><span>${p[0]}</span><div><div class="bar" style="width:${p[2]/275.6*100}%;background:${col[p[1]]}" title="${p[2]} MW"></div></div><em>${p[3]==='—'?'no tariff':'ends '+p[3]}</em></div>`).join('');
+
+// hydro tariff mix
+const MX=[['2025',41],['2026',10.5],['2027',10.5],['2028',10.5],['2029',0]];
+document.getElementById('mix').innerHTML=MX.map(m=>`<div><small>${m[1]}%</small><span style="height:${Math.max(m[1]*2.2,2)}px;background:var(--hydro)"></span></div>`).join('');
+document.getElementById('mixl').innerHTML=MX.map(m=>`<div>${m[0]}</div>`).join('');
+
+// scenarios
+const SC={ev:[['Best case',45],['Base case',0],['Worst case',-35]],eq:[['Best case',81],['Base case',0],['Worst case',-63]]};
+const scen=document.getElementById('scen');
+scen.innerHTML=SC.ev.map(s=>`<div class="sc"><span>${s[0]}</span><div class="track"><div class="z"></div><div class="b"></div><div class="v"></div></div></div>`).join('');
+function drawS(m){document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-pressed',t.dataset.m===m));
+ [...scen.children].forEach((r,i)=>{const v=SC[m][i][1],w=Math.abs(v)/90*50,b=r.querySelector('.b'),t=r.querySelector('.v');
+  b.style.left=(v>=0?50:50-w)+'%';b.style.width=w+'%';b.style.background=v>=0?'var(--blue)':'var(--red)';
+  t.textContent=v===0?'base':(v>0?'+':'−')+Math.abs(v)+'%';
+  t.style.left=v>=0?`calc(${50+w}% + 6px)`:'auto';t.style.right=v<0?`calc(${50+w}% + 6px)`:'auto';if(v===0){t.style.left='calc(50% + 6px)'}})}
+document.querySelector('.tabs').addEventListener('click',e=>{const t=e.target.closest('.tab');if(t)drawS(t.dataset.m)});drawS('ev');
+
+// heatmap
+const G=[[14.7,19.2,24.3,29.9,36.4],[3.4,6.9,10.8,15.1,20.0],[-5.8,-3.0,0,3.4,7.1],[-13.5,-11.3,-8.9,-6.2,-3.3],[-20.1,-18.3,-16.3,-14.1,-11.8]];
+const rl=['−2 pp','−1 pp','Base','+1 pp','+2 pp'],cl=['1.0%','1.5%','2.0%','2.5%','3.0%'];
+function shade(v){const a=Math.min(Math.abs(v)/36,1)*.75+.06;return v>=0?`rgba(11,79,138,${a})`:`rgba(193,18,31,${a})`}
+document.getElementById('hm').innerHTML=`<tr><th></th><th colspan="5">Terminal growth</th></tr><tr><th>Discount rate</th>${cl.map(c=>`<th>${c}</th>`).join('')}</tr>`+G.map((r,i)=>`<tr><th>${rl[i]}</th>${r.map((v,j)=>`<td class="${i===2&&j===2?'base':''}" style="background:${shade(v)};color:${Math.abs(v)>18?'#fff':'var(--ink)'}">${v===0?'0':(v>0?'+':'−')+Math.abs(v).toFixed(0)+'%'}</td>`).join('')}</tr>`).join('');
+</script>
+</body>
+</html>
