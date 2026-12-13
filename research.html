@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · Cem Vardar</title>
+<meta name="description" content="Two pieces of independent energy research by Cem Vardar: a plant-by-plant valuation model of Aydem Renewables, and a paper on price formation in Türkiye's day-ahead electricity market.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#faf7f1;--ink:#10131a;--mute:#5a5f6b;--line:#e0d8c8;--red:#c1121f;--blue:#0b4f8a;--wash:#f0eadf;--chip:#ebe3d4;--card:#fffdf8;
+--hydro:#0b4f8a;--wind:#3f8f8a;--solar:#d98a1c;--geo:#c1121f;--grey:#b9b2a3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Literata,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.1;margin:0}
+a{color:var(--blue)}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(4vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;padding-block:12px}
+nav b{font-size:18px;margin-inline-end:auto;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap}
+nav a:hover{color:var(--red)}
+
+/* tabs */
+.tabsbar{padding-top:26px}
+.tabsbar .k{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 10px}
+.ttabs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ttab{display:block;text-align:left;padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card);min-height:44px;transition:border-color .2s}
+.ttab b{display:block;font-size:18px}
+.ttab span{font-size:14px;color:var(--mute)}
+.ttab[aria-selected=true]{border:2px solid var(--ink);padding:13px 17px}
+.ttab:hover{border-color:var(--ink)}
+@media(max-width:640px){.ttab b{font-size:16px}.ttab span{display:none}}
+
+/* hero */
+.hero{padding-block:34px 8px}
+.kick{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin:0 0 10px}
+.hero h1{font-size:clamp(32px,4.6vw,52px);max-width:20ch;margin-bottom:12px}
+.hero p.l{max-width:64ch;margin:0;color:var(--mute);font-size:17.5px}
+.stats{display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,1fr));gap:10px;margin-top:24px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.stat b{display:block;font-size:clamp(24px,2.8vw,34px);color:var(--blue);line-height:1.05}
+.stat span{font-size:13.5px;color:var(--mute);line-height:1.35;display:block;margin-top:4px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.chips span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--chip)}
+.pdf{display:inline-block;margin-top:18px;padding:10px 16px;border-radius:999px;background:var(--red);color:#fff;text-decoration:none;font-size:15px}
+
+/* stepper */
+.tour{margin:30px 0 10px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.steps{display:flex;border-bottom:1px solid var(--line);overflow-x:auto}
+.steps button{flex:1;min-width:110px;padding:12px 10px;border:0;border-right:1px solid var(--line);background:transparent;text-align:left;font-size:14px;line-height:1.25;color:var(--mute)}
+.steps button:last-child{border-right:0}
+.steps button i{display:block;font-style:normal;font-size:12px;letter-spacing:.06em}
+.steps button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.stage{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;padding:26px 28px;min-height:420px}
+@media(max-width:860px){.stage{grid-template-columns:minmax(0,1fr);padding:20px}}
+.txt h2{font-size:clamp(24px,2.8vw,32px);margin-bottom:12px}
+.txt p{margin:0 0 12px}
+.txt .so{border-left:3px solid var(--red);padding-left:12px;color:var(--mute);font-size:15px}
+.nextb{display:flex;gap:8px;margin-top:16px}
+.nextb button{padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);min-height:40px;font-size:14.5px}
+.nextb button.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.vis{align-self:center}
+.vis svg{display:block;width:100%;height:auto;overflow:visible}
+.vis svg text{font-family:Literata,Georgia,serif}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.seg button{padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font-size:14px;min-height:36px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cap{font-size:13.5px;color:var(--mute);margin:8px 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px;color:var(--mute);margin-bottom:8px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.pl{display:grid;grid-template-columns:132px minmax(0,1fr) 72px;gap:8px;align-items:center;font-size:13.5px;padding:1.5px 0}
+.pl .bar{height:12px;border-radius:2px;transform-origin:left;animation:grow .6s ease both}
+.pl em{font-style:normal;color:var(--mute);text-align:right;font-size:12.5px}
+@keyframes grow{from{transform:scaleX(0)}}
+.big{font-size:clamp(40px,6vw,64px);color:var(--blue);line-height:1;font-variant-numeric:tabular-nums}
+.hm{border-collapse:separate;border-spacing:3px;font-variant-numeric:tabular-nums;font-size:14px;width:100%}
+.hm th{font-weight:600;font-size:12.5px;color:var(--mute);padding:3px}
+.hm td{text-align:center;padding:8px 2px;border-radius:4px}
+.hm td.base{outline:2px solid var(--ink)}
+.sc{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;align-items:center;margin:8px 0;font-size:14.5px}
+.track{position:relative;height:26px;background:var(--wash);border-radius:4px}
+.track .z{position:absolute;left:50%;top:-4px;bottom:-4px;width:1.5px;background:var(--ink)}
+.track .b{position:absolute;top:3px;bottom:3px;border-radius:3px;transition:all .4s}
+.track .v{position:absolute;top:2px;font-size:13.5px;transition:all .4s;white-space:nowrap}
+input[type=range]{width:100%;accent-color:var(--red)}
+.rowv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+.rowv div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12.5px;color:var(--mute);text-align:center}
+.rowv b{display:block;font-size:18px;color:var(--ink)}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:640px){.cards3{grid-template-columns:minmax(0,1fr)}}
+.mc{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.45}
+.mc b{display:block;font-size:15px;margin-bottom:4px}
+.find{list-style:none;padding:0;margin:14px 0 0}
+.find li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:14.5px;line-height:1.4}
+.find li b{font-size:20px;color:var(--blue);line-height:1.1}
+
+/* bottom */
+.more{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:12px;margin:22px 0 10px}
+@media(max-width:760px){.more{grid-template-columns:minmax(0,1fr)}}
+.more div{border-top:2px solid var(--ink);padding-top:10px;font-size:14.5px;line-height:1.5;color:var(--mute)}
+.more b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:3px}
+h3.sec{font-size:22px;margin-top:34px}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute);padding-block:26px;margin-top:40px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Cem Vardar</b><a href="index.html">← Main site</a></div></nav>
+
+<div class="wrap tabsbar">
+  <p class="k">Research</p>
+  <div class="ttabs" role="tablist">
+    <button class="ttab" role="tab" id="t-aydem" aria-controls="aydem" aria-selected="true" data-t="aydem"><b>Aydem Renewables model</b><span>Plant-by-plant valuation of a listed power producer</span></button>
+    <button class="ttab" role="tab" id="t-market" aria-controls="market" aria-selected="false" data-t="market"><b>Türkiye power market</b><span>Paper: why prices swing under a capped market</span></button>
+  </div>
+</div>
+
+<!-- ================= AYDEM ================= -->
+<main id="aydem" role="tabpanel" aria-labelledby="t-aydem">
+<div class="wrap">
+  <section class="hero">
+    <p class="kick">Independent valuation · 2025 – 2026</p>
+    <h1>Valuing a renewable power producer, plant by plant</h1>
+    <p class="l">A model of Aydem Renewables built from the ground up: every plant, every tariff date, every currency. It asks what the company is worth as its government feed-in tariffs run out.</p>
+    <div class="stats">
+      <div class="stat"><b>19</b><span>plants modelled one by one</span></div>
+      <div class="stat"><b>~1.2 GW</b><span>installed capacity</span></div>
+      <div class="stat"><b>27</b><span>linked tabs</span></div>
+      <div class="stat"><b>~2,900</b><span>formulas</span></div>
+      <div class="stat"><b>3</b><span>scenarios on one switch</span></div>
+    </div>
+    <div class="chips"><span>DCF</span><span>Plant-level operating model</span><span>Feed-in tariff roll-off</span><span>Inflation-adjusted accounts</span><span>USD / TL consistency</span><span>WACC build</span><span>Scenario design</span></div>
+  </section>
+
+  <section class="tour" data-tour="A" aria-label="Model walkthrough"></section>
+
+  <h3 class="sec">What I'd improve next</h3>
+  <div class="more">
+    <div><b>A price path</b>The market price is flat in dollars. My market paper shows how much it moves with water and policy.</div>
+    <div><b>Hourly capture prices</b>Solar sells at midday when prices are lowest; an hourly profile would show what it really earns.</div>
+    <div><b>A second version</b>I started a simpler, margin-based cross-check. Reconciling the two is the next step.</div>
+    <div><b>Refinancing</b>The bond amortises over the next few years; the cost of replacing it deserves its own model.</div>
+  </div>
+</div>
+</main>
+
+<!-- ================= MARKET ================= -->
+<main id="market" role="tabpanel" aria-labelledby="t-market" hidden>
+<div class="wrap">
+  <section class="hero">
+    <p class="kick">Research paper · 2026</p>
+    <h1>Managed prices, volatile outcomes</h1>
+    <p class="l">Türkiye caps its wholesale power price and sets the gas price for power plants. Prices still swing harder than demand. The paper shows why: the state sets the edges of a price corridor, and water, wind and sun decide where inside it the price lands.</p>
+    <div class="stats" style="--n:4">
+      <div class="stat"><b>≈5×</b><span>swing in the monthly price, Jan–May 2026</span></div>
+      <div class="stat"><b>21 : 1</b><span>evening vs daytime price, May 2026</span></div>
+      <div class="stat"><b>84%</b><span>of monthly price moves tracked by hydro share</span></div>
+      <div class="stat"><b>≈⅓</b><span>range of monthly demand over the same months</span></div>
+    </div>
+    <a class="pdf" href="Vardar_Turkiye_Power_Market_Paper.pdf" download>Read the full paper (PDF)</a>
+    <div class="chips"><span>EPİAŞ market data 2022–2026</span><span>Merit-order model</span><span>Supply-function equilibrium</span><span>VAR</span><span>Regulatory analysis</span></div>
+  </section>
+
+  <section class="tour" data-tour="M" aria-label="Paper walkthrough"></section>
+
+  <h3 class="sec">So what</h3>
+  <div class="more" style="--n:3">
+    <div><b>The cap is a scarcity price</b>The regulator already sets it with gas costs in mind. Linking it openly to the gas tariff would cut uncertainty.</div>
+    <div><b>Water matters as much as gas</b>Reservoir management and storage would narrow the gap between cheap middays and expensive evenings.</div>
+    <div><b>Hedge the calendar</b>For traders and producers the main risks are tariff decision dates and rainfall, not demand.</div>
+  </div>
+  <p class="cap" style="margin-top:14px">Limits: nine monthly observations for 2026; nominal lira prices in a high-inflation period; cap levels before 2026 inferred from the highest hourly price. Details in the paper.</p>
+</div>
+</main>
+
+<footer><div class="wrap">Independent research built from public data. Not investment advice; no price target is given. <a href="index.html">← Back to Cem Vardar</a></div></footer>
+
+<script>
+const NS='http://www.w3.org/2000/svg';
+const svg=(w,h,inner)=>`<svg viewBox="0 0 ${w} ${h}" role="img">${inner}</svg>`;
+const fmt=n=>n.toLocaleString('en-US');
+
+/* ---------- AYDEM steps ---------- */
+const PL=[['Göktaş 1-2','h',275.6,'2025'],['Uşak wind','w',127.5,'2024'],['Akıncı','h',99,'2028'],['Uşak hybrid solar','s',82.15,'2024'],['Koyulhisar','h',63,'—'],['Adıgüzel','h',62,'—'],['Söke','w',57,'2026'],['Yalova','w',54,'2026'],['Toros','h',49.99,'2023'],['Menteş','h',49.6,'—'],['Dereli','h',49.2,'2024'],['Çırakdamı','h',49.1,'2023'],['Kemer','h',48,'—'],['Düzce Aksu','h',46.2,'2024'],['Dalaman','h',37.5,'—'],['Gökyar','h',10.95,'—'],['Feslek','h',8.84,'—'],['Kızıldere','g',6.85,'—'],['Bereket 1-2','h',3.15,'—']];
+const COL={h:'var(--hydro)',w:'var(--wind)',s:'var(--solar)',g:'var(--geo)'};
+const HY={dry:['Dry year (2024)',19.1,1427],wet:['Wet year (2022)',26.7,1994],base:['Model base',28.3,2114],lo:['Worst case',23.3,1739],hi:['Best case',33.3,2486]};
+const TY=[[2023,877.8],[2024,778.7],[2025,473.6],[2026,198],[2027,99],[2028,99],[2029,0]];
+const SC={ev:[['Best case',45],['Base case',0],['Worst case',-35]],eq:[['Best case',81],['Base case',0],['Worst case',-63]]};
+const G=[[14.7,19.2,24.3,29.9,36.4],[3.4,6.9,10.8,15.1,20.0],[-5.8,-3.0,0,3.4,7.1],[-13.5,-11.3,-8.9,-6.2,-3.3],[-20.1,-18.3,-16.3,-14.1,-11.8]];
+
+const A=[
+{t:'Portfolio',h:'Start with the plants',p:['Nineteen plants: fourteen hydro, three wind, a hybrid solar plant and a small geothermal unit. For each one I recorded capacity, licence end date and the date its feed-in tariff ends.','Hydro is 72% of capacity, so rainfall matters more than anything else in this company.'],so:'Built from the plant register up, not from a single revenue line.',
+ v:()=>`<div class="legend"><span><i style="background:var(--hydro)"></i>Hydro</span><span><i style="background:var(--wind)"></i>Wind</span><span><i style="background:var(--solar)"></i>Solar</span><span><i style="background:var(--geo)"></i>Geothermal</span></div>`+PL.map((p,i)=>`<div class="pl"><span>${p[0]}</span><div><div class="bar" style="width:${p[2]/275.6*100}%;background:${COL[p[1]]};animation-delay:${i*25}ms"></div></div><em>${p[3]==='—'?'no tariff':'tariff to '+p[3]}</em></div>`).join('')+`<p class="cap">Installed capacity, MW.</p>`},
+{t:'Volume',h:'How much power, in a normal year?',p:['Output is capacity × hours × availability × capacity factor, plant by plant. The hard part is the capacity factor: hydro ran at 27% of capacity in 2022 and only 19% in dry 2024.','I set the forecast at a long-run average rather than extending either year, and moved it ±5 points in the scenarios.'],so:'Separates the weather from the business.',
+ v:()=>`<div class="seg" id="hyseg">${Object.entries(HY).map(([k,v])=>`<button data-k="${k}" aria-pressed="${k==='base'}">${v[0]}</button>`).join('')}</div><div id="hyv"></div>`,
+ on:()=>{const draw=k=>{const v=HY[k],w=v[2]/2486*100;document.getElementById('hyv').innerHTML=`<div class="big">${fmt(v[2])} <small style="font-size:.4em;color:var(--mute)">GWh / year</small></div><div style="margin:14px 0 6px;height:30px;background:var(--wash);border-radius:4px;overflow:hidden"><div style="height:100%;width:${w}%;background:var(--hydro);transition:width .45s"></div></div><p class="cap">Hydro output at a ${v[1]}% capacity factor. The gap between a dry and a normal year is about ${fmt(2114-1427)} GWh, roughly a third of hydro output.</p>`;document.querySelectorAll('#hyseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))};
+   document.getElementById('hyseg').onclick=e=>{const b=e.target.closest('button');if(b)draw(b.dataset.k)};draw('base')}},
+{t:'Price',h:'Fixed tariffs run out, plant by plant',p:['While a plant is eligible, it sells at a fixed dollar feed-in tariff (YEKDEM). After that, it sells at the market price. I tracked each end date, so the revenue mix shifts year by year.','The twist: hydro and wind lose a tariff that is below the assumed market price, so their roll-off helps. Solar loses one well above it.'],so:'The central question of the valuation, modelled at the right level of detail.',
+ v:()=>{const W=560,H=250,bw=56,g=(W-40)/TY.length;return svg(W,H,TY.map((d,i)=>{const x=30+i*g+(g-bw)/2,t=d[1]/1180*180,m=180-t;return `<rect x="${x}" y="${20}" width="${bw}" height="${m}" fill="var(--grey)" opacity=".55"><animate attributeName="height" from="0" to="${m}" dur=".5s"/></rect><rect x="${x}" y="${20+m}" width="${bw}" height="${t}" fill="var(--blue)"/><text x="${x+bw/2}" y="${15+m}" font-size="12" text-anchor="middle" fill="var(--mute)"></text><text x="${x+bw/2}" y="${20+m-6}" font-size="13" text-anchor="middle" fill="var(--blue)">${d[1]?Math.round(d[1]/11.8)+'%':'0%'}</text><text x="${x+bw/2}" y="222" font-size="13" text-anchor="middle" fill="var(--ink)">${d[0]}</text>`}).join('')+`<rect x="30" y="236" width="11" height="11" fill="var(--blue)"/><text x="46" y="246" font-size="12.5" fill="var(--mute)">Capacity under the tariff</text><rect x="230" y="236" width="11" height="11" fill="var(--grey)"/><text x="246" y="246" font-size="12.5" fill="var(--mute)">Selling at market</text>`)+`<div class="rowv"><div><b>$73</b>hydro &amp; wind tariff</div><div><b>$82</b>market price (base)</div><div><b>$133</b>solar tariff</div><div><b>2029</b>all plants at market</div></div><p class="cap">Share of portfolio capacity still under the tariff each year. Prices per MWh.</p>`}},
+{t:'Cash flow',h:'From operating profit to cash',p:['The income statement runs by technology, with working capital set from receivable and payable days in the accounts. Capex follows the announced additions, then tapers.','Tariffs and debt are in dollars, costs and accounts in lira. I ran the cash flows in dollars with a parallel lira version, so the answer does not hinge on a currency mismatch.'],so:'The accounting rebuild: hyperinflation-adjusted statements, financing noise separated from operations.',
+ v:()=>{const S=[['EBITDA',100,0,'var(--blue)'],['Tax',-13.0,100,'var(--red)'],['Capex',-30.8,87,'var(--red)'],['Working capital',-4.5,56.2,'var(--red)'],['Free cash flow',51.7,0,'var(--ink)']];const W=560,H=260,bw=74,g=(W-30)/5,sc=1.9;return svg(W,H,S.map((s,i)=>{const x=20+i*g+(g-bw)/2,top=s[1]>0?(s[2]+s[1]):s[2],h=Math.abs(s[1])*sc,y=210-top*sc;return `<rect x="${x}" y="${y}" width="${bw}" height="${h}" rx="3" fill="${s[3]}"/><text x="${x+bw/2}" y="${y-7}" font-size="14" text-anchor="middle">${s[1]>0?'':'−'}${Math.abs(s[1]).toFixed(s[1]%1?1:0)}</text><text x="${x+bw/2}" y="232" font-size="12.5" text-anchor="middle" fill="var(--mute)">${s[0].split(' ')[0]}</text><text x="${x+bw/2}" y="247" font-size="12.5" text-anchor="middle" fill="var(--mute)">${s[0].split(' ')[1]||''}</text>`}).join('')+`<line x1="10" y1="210.5" x2="${W-10}" y2="210.5" stroke="var(--ink)" stroke-width="1"/>`)+`<p class="cap">2026 forecast, for every 100 of EBITDA. About half of operating profit turns into free cash flow while the company is still building.</p>`}},
+{t:'Value',h:'What moves the answer',p:['One switch moves every driver to its best, base or worst setting. The discount rate is built from a US risk-free rate, equity and country premiums, and a beta re-levered to the company\'s debt.','Equity swings almost twice as much as the business value because the debt stays fixed: every dollar gained or lost lands on the shareholders.'],so:'No price target here, just how sensitive the result is and why.',
+ v:()=>`<div class="seg" id="mseg"><button data-m="ev" aria-pressed="true">Enterprise value</button><button data-m="eq" aria-pressed="false">Equity value</button></div><div id="scen">${SC.ev.map(s=>`<div class="sc"><span>${s[0]}</span><div class="track"><div class="z"></div><div class="b"></div><div class="v"></div></div></div>`).join('')}</div><p class="cap" style="margin-bottom:14px">Change versus base. Scenarios move capacity factors ±5 points, the market price ±5%, plus capex and working capital.</p><table class="hm" id="hm"></table><p class="cap">Enterprise value versus base, by discount rate (rows) and terminal growth (columns).</p>`,
+ on:()=>{const sc=document.getElementById('scen');const d=m=>{document.querySelectorAll('#mseg button').forEach(t=>t.setAttribute('aria-pressed',t.dataset.m===m));[...sc.children].forEach((r,i)=>{const v=SC[m][i][1],w=Math.abs(v)/90*50,b=r.querySelector('.b'),t=r.querySelector('.v');b.style.left=(v>=0?50:50-w)+'%';b.style.width=w+'%';b.style.background=v>=0?'var(--blue)':'var(--red)';t.textContent=v===0?'base':(v>0?'+':'−')+Math.abs(v)+'%';t.style.left=v>=0?`calc(${50+w}% + 6px)`:'auto';t.style.right=v<0?`calc(${50+w}% + 6px)`:'auto'})};
+   document.getElementById('mseg').onclick=e=>{const b=e.target.closest('button');if(b)d(b.dataset.m)};d('ev');
+   const rl=['−2 pp','−1 pp','Base','+1 pp','+2 pp'],cl=['1.0%','1.5%','2.0%','2.5%','3.0%'],sh=v=>{const a=Math.min(Math.abs(v)/36,1)*.75+.06;return v>=0?`rgba(11,79,138,${a})`:`rgba(193,18,31,${a})`};
+   document.getElementById('hm').innerHTML=`<tr><th></th>${cl.map(c=>`<th>g ${c}</th>`).join('')}</tr>`+G.map((r,i)=>`<tr><th>${rl[i]}</th>${r.map((v,j)=>`<td class="${i===2&&j===2?'base':''}" style="background:${sh(v)};color:${Math.abs(v)>18?'#fff':'var(--ink)'}">${v===0?'0':(v>0?'+':'−')+Math.abs(v).toFixed(0)+'%'}</td>`).join('')}</tr>`).join('')}}
+];
+
+/* ---------- MARKET steps ---------- */
+const CAPS=[['Aug 2024',12000,3000,null],['Jul 2025',15000,3400,null],['Apr 2026',18000,4500,3400]];
+const SCAT=[['Jan',13.2,2895],['Feb',29.8,2078],['Mar',36,1615],['Apr',42,921],['May',43.6,591],['Jun',35.2,1235],['Jul',26.1,2700,-30,4],['Aug',25.1,2908,-12,-12],['Sep',26.5,2745,10,10]];
+const HRS=[219,57,39,19,3,2,12,11,7],MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep'];
+const M=[
+{t:'The corridor',h:'The state sets the edges',p:['Two levers shape the price before any bid. The regulator caps it, and the state gas company sets what gas plants pay for fuel. Gas plants usually set the price when supply is tight.','In April 2026 both moved on the same day. Without the higher cap, the gas price rise would have wiped out gas plants\' margin in the hours they are needed most.'],so:'The cap works as a policy estimate of the scarcity price, tied to the gas tariff.',
+ v:()=>`<div class="seg" id="cseg">${CAPS.map((c,i)=>`<button data-i="${i}" aria-pressed="${i===2}">${c[0]}</button>`).join('')}</div><div id="cv"></div><label class="cap" for="eff">Gas plant efficiency: <b id="effv">52%</b></label><input type="range" id="eff" min="45" max="58" value="52">`,
+ on:()=>{let ci=2;const draw=()=>{const [lab,tar,cap,old]=CAPS[ci],e=+document.getElementById('eff').value/100,fuel=Math.round(tar*.094/e),mg=cap-fuel,Y=v=>220-v/5000*200;document.getElementById('effv').textContent=Math.round(e*100)+'%';
+   document.getElementById('cv').innerHTML=svg(560,250,`${[0,1000,2000,3000,4000,5000].map(v=>`<line x1="60" x2="540" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="52" y="${Y(v)+4}" font-size="12" text-anchor="end" fill="var(--mute)">${fmt(v)}</text>`).join('')}
+   <rect x="110" y="${Y(cap)}" width="380" height="${Y(fuel)-Y(cap)}" fill="${mg>0?'rgba(11,79,138,.10)':'rgba(193,18,31,.15)'}"/>
+   <rect x="110" y="${Y(fuel)}" width="380" height="${220-Y(fuel)}" fill="var(--grey)" opacity=".5"/>
+   <line x1="110" x2="490" y1="${Y(cap)}" y2="${Y(cap)}" stroke="var(--blue)" stroke-width="3"/><text x="496" y="${Y(cap)+4}" font-size="13" fill="var(--blue)">cap ${fmt(cap)}</text>
+   ${old?`<line x1="110" x2="490" y1="${Y(old)}" y2="${Y(old)}" stroke="var(--ink)" stroke-dasharray="5 4"/><text x="496" y="${Y(old)+4}" font-size="12" fill="var(--mute)">old cap</text>`:''}
+   <text x="300" y="${(Y(cap)+Y(fuel))/2+5}" font-size="15" text-anchor="middle" fill="${mg>0?'var(--blue)':'var(--red)'}">margin above fuel: ${mg>0?fmt(mg):'none'}</text>
+   <text x="300" y="${(Y(fuel)+220)/2+5}" font-size="14" text-anchor="middle">gas plant fuel cost ≈ ${fmt(fuel)}</text>`)+`<p class="cap">TL/MWh. Gas tariff ${fmt(tar)} TL per 1,000 Sm³.${old?' Under the old 3,400 cap the margin would have been '+(3400-fuel>0?fmt(3400-fuel):'negative')+'.':''}</p>`};
+   document.getElementById('cseg').onclick=e=>{const b=e.target.closest('button');if(!b)return;ci=+b.dataset.i;document.querySelectorAll('#cseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()};document.getElementById('eff').oninput=draw;draw()}},
+{t:'Water',h:'Water decides where the price lands',p:['In 2026 the monthly price fell from about 2,900 TL/MWh in January to under 600 in May, then climbed back by August. Demand moved within a band of about a third.','Hydro\'s share of generation tracks the price closely: each extra point of hydro share came with a price about 87 TL/MWh lower.'],so:'A wet year works as a natural experiment, because the policy levers barely moved.',
+ v:()=>{const X=s=>60+(s-10)/35*470,Y=p=>215-p/3200*195;return svg(560,250,`${[0,1000,2000,3000].map(v=>`<line x1="60" x2="540" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="52" y="${Y(v)+4}" font-size="12" text-anchor="end" fill="var(--mute)">${fmt(v)}</text>`).join('')}${[10,20,30,40].map(s=>`<text x="${X(s)}" y="236" font-size="12" text-anchor="middle" fill="var(--mute)">${s}%</text>`).join('')}<text x="300" y="250" font-size="12" text-anchor="middle" fill="var(--mute)">hydro share of generation</text><line x1="${X(18)}" y1="${Y(3085)}" x2="${X(45)}" y2="${Y(736)}" stroke="var(--mute)" stroke-dasharray="5 4"/>${SCAT.map((d,i)=>`<circle cx="${X(d[1])}" cy="${Y(d[2])}" r="7" fill="var(--blue)" style="animation:pop .4s ${i*60}ms both"/><text x="${X(d[1])+(d[3]??10)}" y="${Y(d[2])+(d[4]??4)}" font-size="12.5">${d[0]}</text>`).join('')}<text x="530" y="${Y(3000)}" font-size="12.5" text-anchor="end" fill="var(--mute)">R² 0.84</text>`)+`<p class="cap">Monthly average day-ahead price (TL/MWh) against hydro share, January–September 2026. Source: EPİAŞ monthly reports.</p>`}},
+{t:'Not demand',h:'2024 vs 2025: same demand, different water',p:['Demand grew by a similar amount in both years. In wet 2024, dam output rose 29% and the price barely moved. In dry 2025, dam output fell 25% and the price rose 17%.','Part of 2025 is a gas tariff rise, but it only came mid-year and cannot explain the whole gap.'],so:'Close to a controlled comparison, using only public market data.',
+ v:()=>{const R=[['Demand',4.6,2.3],['Dam output',28.7,-24.9],['Avg price',2.1,17.2]],Y=v=>120-v*3.2;return svg(560,250,`<line x1="40" x2="540" y1="120" y2="120" stroke="var(--ink)"/>${R.map((r,i)=>{const x=70+i*165;return `<rect x="${x}" y="${Math.min(Y(r[1]),120)}" width="52" height="${Math.abs(r[1])*3.2}" fill="var(--blue)" rx="2"/><text x="${x+26}" y="${r[1]>0?Y(r[1])-6:Y(r[1])+16}" font-size="13" text-anchor="middle">${r[1]>0?'+':''}${r[1]}%</text><rect x="${x+58}" y="${Math.min(Y(r[2]),120)}" width="52" height="${Math.abs(r[2])*3.2}" fill="var(--red)" rx="2"/><text x="${x+84}" y="${r[2]>0?Y(r[2])-6:Y(r[2])+16}" font-size="13" text-anchor="middle">${r[2]>0?'+':'−'}${Math.abs(r[2])}%</text><text x="${x+55}" y="${r[1]<0||r[2]<0?232:145}" font-size="13.5" text-anchor="middle">${r[0]}</text>`}).join('')}<rect x="40" y="10" width="11" height="11" fill="var(--blue)"/><text x="56" y="20" font-size="12.5" fill="var(--mute)">2024 (wet)</text><rect x="140" y="10" width="11" height="11" fill="var(--red)"/><text x="156" y="20" font-size="12.5" fill="var(--mute)">2025 (dry)</text>`)+`<p class="cap">Change versus the prior year. Source: EPİAŞ annual bulletins.</p>`}},
+{t:'The ceiling',h:'A cap hides scarcity, it doesn\'t remove it',p:['Under the old cap the price hit the ceiling 219 hours in January 2026. After the April rise it did so only a handful of hours a month, even when summer prices were back at 2025 levels.','The scarcity is still there. With a higher ceiling it shows up in the price, and in the gap between cheap middays and expensive evenings: 85 vs 1,769 TL/MWh in May.'],so:'Reading the cap\'s level from the data, not just the rulebook.',
+ v:()=>{const Y=v=>200-v*.82;return svg(560,250,`${HRS.map((h,i)=>{const x=50+i*54;return `<rect x="${x}" y="${Y(h)}" width="38" height="${h*.82}" fill="${i<3?'var(--grey)':'var(--blue)'}" rx="2"/><text x="${x+19}" y="${Y(h)-5}" font-size="12.5" text-anchor="middle">${h}</text><text x="${x+19}" y="218" font-size="12" text-anchor="middle" fill="var(--mute)">${MON[i]}</text>`}).join('')}<line x1="40" x2="540" y1="${Y(85)}" y2="${Y(85)}" stroke="var(--red)" stroke-dasharray="5 4"/><text x="540" y="${Y(85)-6}" font-size="12" text-anchor="end" fill="var(--red)">2025 average: 85 hours a month</text><line x1="${50+3*54-8}" x2="${50+3*54-8}" y1="30" y2="205" stroke="var(--ink)" stroke-dasharray="3 3"/><text x="${50+3*54-2}" y="40" font-size="12.5">cap raised to 4,500 on 4 April</text><text x="50" y="245" font-size="12.5" fill="var(--mute)">Hours per month at the price cap, 2026</text>`)}},
+{t:'The model',h:'Behind the argument',p:['The paper rests on a two-part model. A structural part builds the merit order from plant costs and lets generators mark up above cost. An econometric part traces how gas and water shocks pass into prices.','The 2026 data mostly support it, and show where it should change: gas pass-through should be measured at tariff dates, because the gas price here is set by the state.'],so:'Tested against new data, with the model\'s weak points stated.',
+ v:()=>`<div class="cards3"><div class="mc"><b>1 · Merit order</b>Supply curve from plant heat rates, costs, hourly output and hydrology.</div><div class="mc"><b>2 · Strategic bidding</b>Supply-function equilibrium: markups above cost, ramping limits, water expectations.</div><div class="mc"><b>3 · VAR</b>How gas-price and reservoir shocks pass into the clearing price.</div></div><ul class="find"><li><b>+6.4%</b><span>power price after a 10% gas price rise, load held constant; holds only when gas sets the price</span></li><li><b>+12–18%</b><span>higher bid markups when hydro is scarce, consistent with 2026</span></li><li><b>&gt;60%</b><span>of price variance from supply-side factors, under 15% from demand; supported in direction</span></li></ul>`}
+];
+
+/* ---------- tour engine ---------- */
+function tour(el,S){
+  el.innerHTML=`<div class="steps" role="tablist">${S.map((s,i)=>`<button role="tab" data-i="${i}" aria-selected="${i===0}"><i>${String(i+1).padStart(2,'0')}</i>${s.t}</button>`).join('')}</div><div class="stage"><div class="txt"></div><div class="vis"></div></div>`;
+  const tx=el.querySelector('.txt'),vs=el.querySelector('.vis'),bs=el.querySelectorAll('.steps button');
+  const go=i=>{const s=S[i];bs.forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+    tx.innerHTML=`<h2>${s.h}</h2>${s.p.map(p=>`<p>${p}</p>`).join('')}<p class="so">${s.so}</p><div class="nextb">${i>0?`<button data-go="${i-1}">← Back</button>`:''}${i<S.length-1?`<button class="pri" data-go="${i+1}">Next: ${S[i+1].t} →</button>`:''}</div>`;
+    vs.innerHTML=s.v();if(s.on)s.on()};
+  el.addEventListener('click',e=>{const b=e.target.closest('[data-i],[data-go]');if(!b||!el.contains(b))return;if(b.closest('.steps'))go(+b.dataset.i);else if(b.dataset.go)go(+b.dataset.go)});
+  go(0)}
+tour(document.querySelector('[data-tour=A]'),A);
+tour(document.querySelector('[data-tour=M]'),M);
+
+/* ---------- top tabs ---------- */
+function show(t){document.querySelectorAll('.ttab').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));['aydem','market'].forEach(id=>document.getElementById(id).hidden=id!==t);if(location.hash.slice(1)!==t)history.replaceState(null,'','#'+t)}
+document.querySelector('.ttabs').onclick=e=>{const b=e.target.closest('.ttab');if(b)show(b.dataset.t)};
+show(location.hash==='#market'?'market':'aydem');
+addEventListener('hashchange',()=>show(location.hash==='#market'?'market':'aydem'));
+</script>
+<style>@keyframes pop{from{opacity:0;transform:scale(.3)}}circle{transform-box:fill-box;transform-origin:center}</style>
+</body>
+</html>
