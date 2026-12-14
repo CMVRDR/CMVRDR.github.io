@@ -28,13 +28,13 @@ nav a:hover{color:var(--red)}
 /* tabs */
 .tabsbar{padding-top:26px}
 .tabsbar .k{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 10px}
-.ttabs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ttabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .ttab{display:block;text-align:left;padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card);min-height:44px;transition:border-color .2s}
 .ttab b{display:block;font-size:18px}
 .ttab span{font-size:14px;color:var(--mute)}
 .ttab[aria-selected=true]{border:2px solid var(--ink);padding:13px 17px}
 .ttab:hover{border-color:var(--ink)}
-@media(max-width:640px){.ttab b{font-size:16px}.ttab span{display:none}}
+@media(max-width:640px){.ttabs{gap:8px}.ttab{padding:10px 12px}.ttab[aria-selected=true]{padding:9px 11px}.ttab b{font-size:15px;line-height:1.25}.ttab span{display:none}}
 
 /* hero */
 .hero{padding-block:34px 8px}
@@ -51,7 +51,7 @@ nav a:hover{color:var(--red)}
 .pdf{display:inline-block;margin-top:18px;padding:10px 16px;border-radius:999px;background:var(--red);color:#fff;text-decoration:none;font-size:15px}
 
 /* stepper */
-.tour{margin:30px 0 10px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.tour{scroll-margin-top:70px;margin:30px 0 10px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .steps{display:flex;border-bottom:1px solid var(--line);overflow-x:auto}
 .steps button{flex:1;min-width:110px;padding:12px 10px;border:0;border-right:1px solid var(--line);background:transparent;text-align:left;font-size:14px;line-height:1.25;color:var(--mute)}
 .steps button:last-child{border-right:0}
@@ -139,6 +139,21 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute);padding
 .deeper{margin-top:46px}
 .deeper h2{font-size:clamp(26px,3vw,36px);margin-bottom:6px}
 .deeper p{color:var(--mute);margin:0}
+/* market watch */
+.mwf{display:flex;flex-wrap:wrap;gap:6px;margin:26px 0 4px}
+.mw{list-style:none;padding:0;margin:10px 0 0}
+.mw li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--line)}
+.mw .meta{font-size:13.5px;color:var(--mute);line-height:1.4}
+.mw .meta b{display:block;color:var(--ink);font-size:14.5px}
+.mw .rg{display:inline-block;margin-top:6px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--ink)}
+.mw h3{font-size:19px;line-height:1.3;margin-bottom:6px}
+.mw p{margin:0 0 8px;max-width:72ch}
+.mw .why{border-left:3px solid var(--red);padding-left:12px;color:var(--mute);font-size:15px}
+.mw .why b{color:var(--ink)}
+.mw .src{font-size:13.5px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.mw .lk{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:4px 12px;font-size:13.5px;min-height:32px;color:var(--blue)}
+.mw .lk:hover{border-color:var(--blue)}
+@media(max-width:640px){.mw li{grid-template-columns:minmax(0,1fr);gap:6px}.mw .meta b{display:inline;margin-right:8px}.mw .rg{margin-top:0}}
 </style>
 </head>
 <body>
@@ -156,10 +171,11 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute);padding
 <div class="deeper"><h2>Go deeper</h2><p>Each piece has a five-step walkthrough with the charts and numbers.</p></div>
 </div>
 <div class="wrap tabsbar">
-  <p class="k">The two pieces</p>
+  <p class="k">The two pieces, and a market watch</p>
   <div class="ttabs" role="tablist">
     <button class="ttab" role="tab" id="t-aydem" aria-controls="aydem" aria-selected="true" data-t="aydem"><b>Aydem Renewables model</b><span>Plant-by-plant valuation of a listed power producer</span></button>
     <button class="ttab" role="tab" id="t-market" aria-controls="market" aria-selected="false" data-t="market"><b>Türkiye power market</b><span>Paper: why prices swing under a capped market</span></button>
+    <button class="ttab" role="tab" id="t-watch" aria-controls="watch" aria-selected="false" data-t="watch"><b>Market watch</b><span>Deals, auctions and policy in five regions</span></button>
   </div>
 </div>
 
@@ -218,6 +234,20 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute);padding
     <div><b>Hedge the calendar</b>For traders and producers the main risks are tariff decision dates and rainfall, not demand.</div>
   </div>
   <p class="cap" style="margin-top:14px">Limits: nine monthly observations for 2026; nominal lira prices in a high-inflation period; cap levels before 2026 inferred from the highest hourly price. Details in the paper.</p>
+</div>
+</main>
+
+<!-- ================= MARKET WATCH ================= -->
+<main id="watch" role="tabpanel" aria-labelledby="t-watch" hidden>
+<div class="wrap">
+  <section class="hero">
+    <p class="kick">Market watch · <span id="mwdate"></span></p>
+    <h1>Renewable markets, region by region</h1>
+    <p class="l">Short notes on deals, auctions and policy moves in Türkiye, Europe, China, the Gulf and the US. Each one says why it matters and, where it fits, links back to a step in the two pieces.</p>
+  </section>
+  <div class="seg mwf" id="mwf"></div>
+  <ul class="mw" id="mwl"></ul>
+  <p class="cap" style="margin-top:14px">Compiled from public sources and written in my own words. Figures as reported by the source; undisclosed values are marked as such. Not investment advice.</p>
 </div>
 </main>
 
@@ -285,18 +315,19 @@ const M=[
 function tour(el,S){
   el.innerHTML=`<div class="steps" role="tablist">${S.map((s,i)=>`<button role="tab" data-i="${i}" aria-selected="${i===0}"><i>${String(i+1).padStart(2,'0')}</i>${s.t}</button>`).join('')}</div><div class="stage"><div class="txt"></div><div class="vis"></div></div>`;
   const tx=el.querySelector('.txt'),vs=el.querySelector('.vis'),bs=el.querySelectorAll('.steps button');
-  const go=i=>{const s=S[i];bs.forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+  const go=i=>{const s=S[i];bs.forEach((b,j)=>b.setAttribute('aria-selected',j===i));const sb=el.querySelector('.steps');sb.scrollLeft=Math.max(0,bs[i].offsetLeft-sb.clientWidth/2+bs[i].offsetWidth/2);
     tx.innerHTML=`<h2>${s.h}</h2>${s.p.map(p=>`<p>${p}</p>`).join('')}<p class="so">${s.so}</p><div class="nextb">${i>0?`<button data-go="${i-1}">← Back</button>`:''}${i<S.length-1?`<button class="pri" data-go="${i+1}">Next: ${S[i+1].t} →</button>`:''}</div>`;
     vs.innerHTML=s.v();if(s.on)s.on()};
   el.addEventListener('click',e=>{const b=e.target.closest('[data-i],[data-go]');if(!b||!el.contains(b))return;if(b.closest('.steps'))go(+b.dataset.i);else if(b.dataset.go)go(+b.dataset.go)});
-  go(0)}
+  el._go=go;go(0)}
 tour(document.querySelector('[data-tour=A]'),A);
 tour(document.querySelector('[data-tour=M]'),M);
 
 /* ---------- top tabs ---------- */
-function show(t){document.querySelectorAll('.ttab').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));['aydem','market'].forEach(id=>document.getElementById(id).hidden=id!==t);if(location.hash.slice(1)!==t)history.replaceState(null,'','#'+t)}
+function show(t){document.querySelectorAll('.ttab').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));['aydem','market','watch'].forEach(id=>document.getElementById(id).hidden=id!==t);if(location.hash.slice(1)!==t)history.replaceState(null,'','#'+t)}
 document.querySelector('.ttabs').onclick=e=>{const b=e.target.closest('.ttab');if(b)show(b.dataset.t)};
-show(location.hash==='#market'?'market':'aydem');
+const fromHash=()=>['market','watch'].includes(location.hash.slice(1))?location.hash.slice(1):'aydem';
+show(fromHash());
 
 /* ---------- story ---------- */
 const CH=[
@@ -320,7 +351,28 @@ const CH=[
  ch.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.n)go(+b.dataset.n);if(b.dataset.deep){show(b.dataset.deep);document.querySelector('.tabsbar').scrollIntoView({behavior:'smooth'})}};
  go(0)})();
 
-addEventListener('hashchange',()=>show(location.hash==='#market'?'market':'aydem'));
+/* ---------- market watch ---------- */
+/* Newest first. l = link to a walkthrough step: [tab, step index, label]. Keep at most 40 items; older ones go to notes/market-watch-log.md */
+const MW=[
+{d:'2026-12-13',r:'Europe',h:'Three consumer goods makers sign a ten-year Spanish solar VPPA',t:'Royal Cosun, Cloetta and Ontex agreed a ten-year virtual PPA with Spanish producer BNZ for about 200 GWh a year from three solar plants in Murcia and Almería (85.46 MWac in total). Supply is due to start in January 2027. The price was not disclosed.',w:'Buyers are pooling demand to sign long-term solar contracts. Fixed-price offtake is how producers limit merchant risk once a subsidy ends.',l:['aydem',2,'Tariff roll-off'],s:[['EuropaWire','https://news.europawire.eu/three-european-suppliers-agree-200-gwh-annual-solar-procurement-through-spanish-vppa/2026/12/13/11/29/04/194329/']]},
+{d:'2026-12-11',r:'Türkiye',h:'EPDK publishes the preliminary 2027 YEKDEM list',t:'The regulator posted the preliminary list of licensed plants applying for the feed-in tariff in 2027, covering 575 companies. Objections are open until 17 December. Industry group GENSED counts 56 plants, about 1.2 GW, entering their tenth and final YEKDEM year.',w:'This is tariff roll-off in practice: each year more plants leave the fixed dollar price and sell at the market price.',l:['aydem',2,'Tariff roll-off'],s:[['Enerji Ekonomisi','https://www.enerjiekonomisi.com/epdk-2027-on-yek-listesini-yayinladi-iste-575-sirket/45492'],['GENSED','https://gensed.org/2027-yekdem-on-listesi-36-depolamali-santral/']]},
+{d:'2026-12-11',r:'Gulf',h:'Dubai picks Masdar for 3.2 GW of solar with six-hour storage',t:'DEWA named Masdar preferred bidder for phase seven of the Mohammed bin Rashid Al Maktoum Solar Park: 3.2 GW of solar and 1.6 GW / 9.6 GWh of batteries at 2.485 US cents/kWh. Investment is put at $2.98 billion.',w:'Six-hour storage at this tariff shifts cheap midday solar into the evening, the same midday-to-evening gap the Türkiye paper measures.',l:['market',3,'Midday vs evening prices'],s:[['reNEWS','https://www.renews.biz/solar/masdar-bags-3-2gw-uae-solar-titan-with-record-low-bid']]},
+{d:'2026-12-11',r:'China',h:'Industry review: domestic solar additions down about half in 2026',t:'The CPIA annual review puts China\'s solar additions at about 124 GW for January to October, down 51% on a year earlier. By end-November polysilicon prices were down 44% since January while module prices were up 6.2%. New national efficiency standards from 1 January 2027 could remove about 30% of manufacturing capacity, by industry estimates.',w:'Modules are a large share of solar capex. Equipment for new plants is no longer getting cheaper across the board.',l:['aydem',3,'Capex in the cash flow'],s:[['PV Tech','https://www.pv-tech.org/china-pv-industry-review-2026-market-rebalancing-slump-not-over/']]},
+{d:'2026-12-10',r:'China',h:'Sichuan opens developer selection for 1.75 GW of solar',t:'Garzê prefecture and Panzhihua city launched competitive selection for three projects: 200 MW in Garzê, which must add storage equal to 40% of capacity for two hours, and 1.22 GW and 330 MW in Panzhihua with planned investment of RMB 4.96 billion and RMB 1.34 billion.',w:'Storage is becoming a standard tender condition. Grids now pay attention to when power is delivered, not only how much.',l:['market',3,'Midday vs evening prices'],s:[['TaiyangNews','https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-10-2026']]},
+{d:'2026-12-10',r:'US',h:'Idaho Power contracts 300 MW of solar and storage from rPlus',t:'rPlus Energies signed a PPA and a storage tolling agreement with Idaho Power for the Bluebird Energy Center in Ada County: 200 MW of solar and 100 MW of batteries. The state regulator approved both in late November and construction is due to start in early 2027. Contract values were not disclosed.',w:'A utility buying solar and battery capacity in one package shows storage is now part of the offtake, not an add-on.',s:[['SolarQuarter','https://solarquarter.com/2026/12/10/rplus-energies-signs-agreements-for-300-mw-solar-and-battery-storage-project-in-idaho/']]},
+{d:'2026-12-10',r:'US',h:'DOE offers Hawaiian Electric a conditional loan of up to $3 billion',t:'The Energy Department\'s financing office made a conditional commitment to fund up to 253 MW of fuel-flexible turbines at O\'ahu\'s Waiau plant, a 40 MW battery on Maui and later grid work. Funds depend on conditions being met and would be paid in stages.',w:'State-backed debt lowers the cost of capital, and the discount rate is one of the biggest swings in any power valuation.',l:['aydem',4,'Discount rate sensitivity'],s:[['Wisevoter','https://wisevoter.com/world/us/hi/2026/12/11/energy-department-hawaiian-electric-loan']]}
+];
+(function(){const RG=['All','Türkiye','Europe','China','Gulf','US'],f=document.getElementById('mwf'),l=document.getElementById('mwl');
+ const dt=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+ document.getElementById('mwdate').textContent='updated '+dt(MW[0].d);
+ f.innerHTML=RG.map(r=>`<button data-r="${r}" aria-pressed="${r==='All'}">${r}${r==='All'?'':' ('+MW.filter(m=>m.r===r).length+')'}</button>`).join('');
+ const draw=r=>{f.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===r));
+  l.innerHTML=MW.filter(m=>r==='All'||m.r===r).map(m=>`<li><div class="meta"><b>${dt(m.d)}</b><span class="rg">${m.r}</span></div><div><h3>${m.h}</h3><p>${m.t}</p><p class="why"><b>Why it matters.</b> ${m.w}</p><div class="src"><span>Source: ${m.s.map(x=>`<a href="${x[1]}" target="_blank" rel="noopener">${x[0]}</a>`).join(', ')}</span>${m.l?`<button class="lk" data-tab="${m.l[0]}" data-step="${m.l[1]}">See in the ${m.l[0]==='aydem'?'model':'paper'}: ${m.l[2]} →</button>`:''}</div></div></li>`).join('')};
+ f.onclick=e=>{const b=e.target.closest('button');if(b)draw(b.dataset.r)};
+ l.onclick=e=>{const b=e.target.closest('.lk');if(!b)return;show(b.dataset.tab);const t=document.querySelector(`[data-tour=${b.dataset.tab==='aydem'?'A':'M'}]`);t._go(+b.dataset.step);t.scrollIntoView({behavior:'smooth',block:'start'})};
+ draw('All')})();
+
+addEventListener('hashchange',()=>show(fromHash()));
 </script>
 <style>@keyframes pop{from{opacity:0;transform:scale(.3)}}circle{transform-box:fill-box;transform-origin:center}</style>
 </body>
