@@ -29,3 +29,19 @@ Used to avoid duplicates and to keep items that roll off the page (the page keep
 - YEKA GES-2026 results (4 Nov) and EPDK subsidised-tariff threshold cut (30 Oct decision): older than 7 days.
 - KAP 1701472 and AA spot price page: could not be read (robots). pv magazine Huaneng offshore wind-solar (14 Dec) and pv magazine USA roundup (10 Dec): redirect loop, not read.
 - Beijing green-industry plan (The Nation, 14 Dec): scope of the trillion-yuan target unclear in the source.
+
+2026-12-15 | Türkiye | price | Day-ahead price for 16 December falls back below the cap | https://www.enerjigunlugu.net/spot-elektrik-fiyati-16-12-2026-icin-2794-27-tl-70990h.htm
+2026-12-12 | Türkiye | gen | EPDK October report: licensed output up 4.7% on a year earlier | https://yatirimlar.com/haber/epdk-2026-yili-ekim-ayi-elektrik-piyasasi-sektor-raporu-nu-yayimladi_260655
+2026-12-14 | US | ai | Texas regulator approves AWS deal for 1.2 GW from Comanche Peak nuclear plant | https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/
+2026-12-15 | Europe | ai | Telehouse signs a second ten-year PPA with RWE for its London data centres | https://www.comparethecloud.net/news/telehouse-signs-second-10-year-renewable-power-deal-with-rwe-for-london-docklands
+2026-12-14 | Gulf | ai | Omantel leads a $1.5 billion plan for a 150 MW AI data centre in Salalah | https://www.financialcontent.com/article/gnwcq-2026-12-14-omantel-leads-consortium-for-an-ai-data-centre-development-in-oman
+2026-12-15 | Gulf | gen | Saudi Arabia qualifies 22 developers for 3.2 GW of wind and solar | https://www.saudigulfprojects.com/2026/12/saudi-round-8-qualified-developers-wind-solar-ipp-sppc-3200-mw/
+2026-12-09 | Europe | gen | WindEurope says 32 GW of awarded offshore wind may not be built | https://www.renews.biz/offshore-wind/windeurope-flags-32gw-offshore-wind-delivery-risk/
+2026-12-15 | Europe | inv | ABB puts $200 million into European factories for electrical equipment | https://www.thediplomat.ro/2026/12/15/abb-invests-200-million-usd-in-european-production-capacity-to-meet-demand-from-data-centers-and-industrial-electrification/
+
+## Checked and not used (2026-12-16)
+- China: no new item read for 13-16 Dec. TaiyangNews 15 Dec snippets returned an error; pv magazine Saudi tender page redirected to http, not followed. NEA end-October capacity and the Xinhua green power trading item (26-27 Nov) are older than 7 days.
+- Misfah and Duqm IPPs, Oman (4 Dec) and Chevron / Microsoft 2.67 GW West Texas deal (4 Dec): older than 7 days. JBB wind, Oman: August 2026.
+- Turbo Energy (15 Dec): shareholder approval of a €9.3 million related-party share deal; too small.
+- Üçay Mühendislik Hungary solar purchase (29 Oct) and Türkiye-Saudi 2 GW solar agreement (Feb 2026): old. Germany onshore wind auction (1 Dec): older than 7 days.
+- From this run the log also records the topic (price, gen, inv, ai).
