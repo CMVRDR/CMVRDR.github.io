@@ -45,3 +45,18 @@ Used to avoid duplicates and to keep items that roll off the page (the page keep
 - Turbo Energy (15 Dec): shareholder approval of a €9.3 million related-party share deal; too small.
 - Üçay Mühendislik Hungary solar purchase (29 Oct) and Türkiye-Saudi 2 GW solar agreement (Feb 2026): old. Germany onshore wind auction (1 Dec): older than 7 days.
 - From this run the log also records the topic (price, gen, inv, ai).
+
+2026-12-16 | Türkiye | price | Day-ahead price for 17 December returns to the 4,500 TL/MWh cap | https://www.enerjigunlugu.net/spot-elektrik-fiyati-17-12-2026-icin-3389-4-tl-71010h.htm
+2026-12-16 | US | ai | Louisiana approves about 5.3 GW of new Entergy capacity tied to Meta's data centre | https://kalkine.com/news/announcements/entergy-louisiana-wins-lpsc-approval-for-meta-data-center-power-deal
+2026-12-16 | US | inv | DOE offers Fervo up to $4.8 billion for a 1 GW geothermal expansion in Utah | https://www.deseret.com/environment/2026/12/16/fervos-geothermal-cape-station-plant-receives-loan/
+2026-12-15 | US | inv | Arevon closes $566 million for a 1,000 MWh battery in California | https://finance.yahoo.com/energy/articles/arevon-closes-566-million-financing-120000776.html
+2026-12-15 | Europe | inv | European Energy raises €181 million of project debt for Danish solar | https://mercomcapital.com/european-energy-secures-197-million-financing-danish-solar-portfolio/
+2026-12-14 | China | gen | A 600 MW / 2,400 MWh standalone battery is energised in Inner Mongolia | https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-14-2026
+2026-12-14 | China | inv | Sunwoda files plans for RMB 3.8 billion of new battery cell lines in Shandong | https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-14-2026
+
+## Checked and not used (2026-12-17)
+- Gulf: no new GCC deal found for 14-17 Dec; DEWA phase 7 repeats are already on the page. ACWA Egypt wind (Arab News, 15 Dec) is outside the five regions.
+- Germany EEG and grid package: Bundestag vote 10 Dec read only on an aggregator page; Bundesrat vote due 18 Dec. Check a primary source next run.
+- Türkiye-China $15 billion renewables MoU: 12 Nov 2026, older than 7 days. EPDK balancing and imbalance rule changes: published 5 Dec, older than 7 days.
+- Texas and US grid-agency data-centre stories (local10, Houston Public Media, 16 Dec): pages could not be read.
+- 17 Dec day-ahead minimum of 2,749.98 TL/MWh left out: the source's own figures look inconsistent.
