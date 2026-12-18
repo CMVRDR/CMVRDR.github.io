@@ -60,3 +60,21 @@ Used to avoid duplicates and to keep items that roll off the page (the page keep
 - Türkiye-China $15 billion renewables MoU: 12 Nov 2026, older than 7 days. EPDK balancing and imbalance rule changes: published 5 Dec, older than 7 days.
 - Texas and US grid-agency data-centre stories (local10, Houston Public Media, 16 Dec): pages could not be read.
 - 17 Dec day-ahead minimum of 2,749.98 TL/MWh left out: the source's own figures look inconsistent.
+
+2026-12-17 | Türkiye | price | Day-ahead price for 18 December hits the 4,500 TL/MWh cap for a second day running | https://www.enerjigunlugu.net/spot-elektrik-fiyati-18-12-2026-icin-3500-82-tl-71023h.htm
+2026-12-17 | China | price | Hubei clears its 2027 mechanism-price auction for solar and wind | https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-17-2026
+2026-12-17 | Europe | inv | Enlight agrees to buy 90% of German developer EEF for about €370 million | https://www.globenewswire.com/news-release/2026/12/17/3423319/0/en/enlight-accelerates-its-european-growth-with-agreement-to-acquire-90-of-german-renewable-energy-developer-eef.html
+2026-12-17 | Europe | inv | Grupo Enhol refinances 405 MW of Spanish wind and solar with €243.5 million | https://taiyangnews.info/markets/europe-solar-pv-news-snippets-december-17-2026
+2026-12-17 | China | gen | Shanghai plans over 10 GW of solar and a 4 GW / 16 GWh storage base by 2030 | https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-17-2026
+2026-12-15 | US | price | PJM closes its 2029/30 capacity auction under a price cap | https://www.chargeduppro.com/p/pjm-closes-its-auction-under-a-33783
+2026-12-14 | US | inv | Headwater closes financing for a North Carolina solar plant with a 25-year Duke PPA | https://solarbytes.info/americas/headwater-monarch-pinnacle-duke-energy-sleepy-creek-solar-financial-close-usa-12916290
+2026-12-11 | US | ai | Calibrant raises $145 million for batteries, including one serving a hyperscale data centre | https://www.connectmoney.com/stories/calibrant-closes-145m-financing-for-solar-battery-storage/
+2026-12-17 | Gulf | gen | Oman starts procurement for a 20 MW / 200 MWh CO2 storage pilot | https://www.saudigulfprojects.com/2026/12/sandbox-dome-co2-energy-storage-pilot-advisory-tenders-oman/
+
+## Checked and not used (2026-12-18)
+- Germany EEG 2027: Bundestag passed it on 10 Dec; Bundesrat vote is today (18 Dec), outcome not yet reported. Only secondary sources read, and they disagree on how the 50% PV feed-in limit applies.
+- FERC 17 Dec open meeting, item E-1 (PJM co-located load): FERC summary page could not be read; all other pages found were previews or about the Dec 2025 order.
+- Türkiye: Smart Güneş $5.1 million battery supply contract for two storage-linked solar plants (KAP, 17 Dec): too small. EPDK balancing rule changes (5 Dec), SKTT threshold cut (30 Oct) and YEKA 2026 results (3 Nov): older than 7 days. 2027 price cap: only press expectations of 5,000-5,500 TL/MWh, no EPDK decision.
+- Qualitas / Enertrag 225 MW German wind (9 Dec), Aukera Loch Fergus financing (12 Dec, loan size not disclosed), Panamint $769 million Texas financing (19 Nov), NRG hyperscaler plant (Nov, no signed deal), Williams 2.5 GW Texas deal (7 Dec): older than 7 days or not firm.
+- Galileo buyout of the GEL minority stake (17 Dec): price not disclosed, pipeline only. Hergo €70 million Italy financing: smaller than the Enhol item.
+- NEA 2027 regulatory work conference (17 Dec): no figures; general priorities only.
