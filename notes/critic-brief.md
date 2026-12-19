@@ -8,7 +8,7 @@ Each critique has: a scorecard, the three biggest problems with evidence, what t
 
 ## Open directives
 
-(none yet; the first critique is due on Wed 23 Dec 2026)
+(none yet; the first critique runs on Sat 19 Dec 2026)
 
 ## Critiques
 
