@@ -13,7 +13,6 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 
 - Market watch: China items depend on TaiyangNews snippets, which sometimes fail to load; add NEA / CPIA primary releases when readable.
 
-- Market watch: add the outcome of FERC's 17 Dec 2026 meeting on PJM co-located load (item E-1) and the PJM 2029/30 capacity auction results (due 22 Dec) from FERC / PJM releases.
 - Walkthrough charts on phones: even at 1.3x, chart text is about 9 px at 375 px wide. Consider a taller phone-only layout for the corridor and hours-at-cap charts.
 
 - Market watch: the FERC 17 Dec order on PJM co-located load (E-1) still needs a readable source; PJM 2029/30 capacity auction results are due 22 Dec.
