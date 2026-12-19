@@ -78,3 +78,19 @@ Used to avoid duplicates and to keep items that roll off the page (the page keep
 - Qualitas / Enertrag 225 MW German wind (9 Dec), Aukera Loch Fergus financing (12 Dec, loan size not disclosed), Panamint $769 million Texas financing (19 Nov), NRG hyperscaler plant (Nov, no signed deal), Williams 2.5 GW Texas deal (7 Dec): older than 7 days or not firm.
 - Galileo buyout of the GEL minority stake (17 Dec): price not disclosed, pipeline only. Hergo €70 million Italy financing: smaller than the Enhol item.
 - NEA 2027 regulatory work conference (17 Dec): no figures; general priorities only.
+
+2026-12-18 | Türkiye | price | Day-ahead price for 19 December falls 23% and stays below the cap | https://www.enerjigunlugu.net/spot-elektrik-fiyati-19-12-2026-icin-2695-8-tl-71038h.htm
+2026-12-18 | Europe | price | Germany's Bundesrat passes the EEG 2027 and the grid connection package | https://www.photon.info/news/bundesrat-verabschiedet-eeg-2027-und-netzpaket-verbaende-mahnen-bundesregierung-zur-eile-bei-eu-genehmigung
+2026-12-18 | Europe | inv | Iberdrola agrees to buy 403 MW of Greek wind from Aer Soléir | https://www.renews.biz/onshore-wind/iberdrola-strikes-403mw-greek-wind-deal/
+2026-12-16 | US | ai | Georgia regulator shifts more costs onto large users such as data centres | https://cobbcountycourier.com/2026/12/georgia-power-deal-shifts-more-energy-costs-onto-data-centers/
+2026-12-17 | Gulf | ai | HUMAIN signs grid contracts for an AI data centre in Riyadh | https://www.saudigulfprojects.com/2026/12/saudi-energy-pdc-solutions-valley-humain-ai-data-centers-mobile-substations-saudi-arabia/
+2026-12-17 | Gulf | inv | GCC grid authority plans about $4 billion to triple interconnection capacity | https://www.saudigulfprojects.com/2026/12/gccia-4-billion-gcc-grid-interconnection-expansion-triple-capacity/
+2026-12-17 | Gulf | inv | Positive Zero buys a majority of Oman's 125 MWp Amin solar plant from Marubeni | https://www.saudigulfprojects.com/2026/12/positive-zero-acquires-majority-125mwp-amin-solar-plant-oman-pdo/
+Rolled off the page on 2026-12-19 (already logged above): WindEurope 32 GW; Idaho Power / rPlus; Stanley Black & Decker / Axpo; DOE / Hawaiian Electric.
+
+## Checked and not used (2026-12-19)
+- FERC 17 Dec meeting, item E-1 (PJM co-located load): only the FERC summary was readable (order on rehearing and clarification, accepts PJM's third compliance filing); the order text could not be read, and law-firm pages found describe the Dec 2025 order.
+- China: TaiyangNews snippets for 18 Dec would not load; Qinghai 2027 mechanism auction is from 30 Nov; NEA end-November capacity data not yet out (pages found are 2025).
+- Türkiye: Aksa Enerji $77 million TKYB loan for an 88 MW storage wind plant (8 Dec) and EPDK's 27 November licences (11 Dec): older than 7 days. No EPDK decision on a 2027 price cap found.
+- MEES op-ed on Abu Dhabi AI power demand (18 Dec): opinion piece; its facts are older deals already reported.
+- pv magazine Bundesrat article could not be read (redirect loop); Photon used instead.
