@@ -19,6 +19,9 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - Market watch: Germany's EEG 2027 now waits on EU state-aid approval; add the Commission decision when it comes.
 - Market watch: Türkiye day-ahead items are now near-daily; a small weekly summary line (days at the cap, average) could replace single-day items once the list fills up.
 
+- From the 19 Dec critique: put n=9 on the paper's 84% tile; replace the model's tool statistics (27 tabs, ~2,900 formulas) in the first tile row with a result; merge the "Go deeper" paragraph and the three tab cards into one navigation.
+- Signals: the December to date figure is an average of provisional daily figures; replace with EPİAŞ's December report when it is published (early January).
+
 ## Done
 - 2026-12-14: Market watch tab added (third tab, region filter, newest first, sources, why it matters). Log in notes/market-watch-log.md.
 - 2026-12-14: Market-watch items link back to the relevant step in the two pieces (button opens the tab, jumps to the step and scrolls the step bar so the active step is visible on phones).
@@ -28,3 +31,4 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - 2026-12-17: Narrative charts: text is 1.3x larger below 640 px (applied on render and when the screen crosses that width). Dry/wet/normal-year bars shortened so the value labels stay inside the chart. Checked at 375 px and 1280 px for overflow and overlapping labels.
 - 2026-12-18: Walkthrough step charts (both pieces) now use the same 1.3x phone text scale as the narrative charts, through one shared helper; it also covers charts that redraw on a click or slider, and re-renders when the screen crosses 640 px. Fixed the overlaps this caused at 375 px: cash-flow two-line labels, corridor cap labels (moved inside the chart, they ran off the right edge), hydro-share axis title, and the 2024 vs 2025 bar labels. Checked all ten steps at 375 px and 1280 px.
 - 2026-12-19: Linked the market watch to the two pieces more clearly. The AI and data centres topic now opens with a line tying data-centre load to the paper's 2024 vs 2025 finding (same demand growth, water explained the price gap), with a button to that step. Topic intros can now carry a link button. "Go deeper" text now mentions the market watch. Checked at 375 px and 1280 px: no errors, no overflow, link opens the paper at step 3.
+- 2026-12-19 (critic directives 1-3): no jump on load; Türkiye signals block replaces daily price items; Oct and Nov 2026 on the paper's charts as new data; week paragraph and three trend cards; items cut to 25; region filter and value-chain label removed.
