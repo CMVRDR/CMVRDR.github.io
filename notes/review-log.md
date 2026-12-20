@@ -12,3 +12,15 @@ One entry per reviewer run: facts checked, errors found and fixed, editorial sco
 - Critic spot-checks fixed: the 18 Dec midday inference and the Calibrant and European Energy items are gone; GCC grid and CPIA "why" lines rewritten.
 - Checks: no JavaScript errors, no overflow at 1280 and 375 px; evidence links reset the topic filter and scroll to the item.
 - Scores: clarity 4, synthesis 4, evidence 4, voice 4, design 3. Published to main.
+
+## 2026-12-20 (daily review, Sunday)
+- Writer ran (06:53, d4e430d): five new items (EPDK demand-response payments, NDRC grid-asset buyback, China NBS Jan-Nov output, Enel 205 MW US wind, Strata $225m loan), five older items rolled off, 84% tile gained "R², 9 months, Jan-Sep 2026".
+- Facts checked: the 84% tile against the paper PDF (section 5: hydro share "accounts for 84% of the month-to-month variation in price", nine monthly observations, Jan-Sep 2026): correct.
+- The five new items could not be checked: every source fetch (Enerji Günlüğü, TaiyangNews, Yahoo Finance, Mercom) was refused in this unattended run before reaching the site. Under the rule "if the source cannot be read, remove the item", all five were removed. No error was found in them; they are unverified, not wrong. The writer may re-add them on 21 Dec if they are still inside the 7-day window, ideally from primary sources (see playbook section 6).
+- Week paragraph, trend cards and signals unchanged by the writer; no new sentences to check.
+- Hard rules: no breach on the page, in notes/ or in commit messages. Code comment updated from "at most 40 items" to 25.
+- Visual check at 1280 and 375 px: fresh load at scrollY 0 with no hash; no JavaScript errors (Google Fonts blocked in the review sandbox only); no horizontal overflow; topic filters (20/5/2/8/5) and all 12 trend evidence links work.
+- Scores: clarity 4, synthesis 4, evidence 3 (no new sourced facts today; aggregator share still high), voice 4, design 3.
+- Critic directives: 1 (jump on load) test passes again at both widths. 2 (signals) test passes: no daily day-ahead items, dated signals block, Oct and Nov on the paper charts. 3 (point of view) test passes: three-sentence dated paragraph, three cards each citing 3 to 5 items, 20 items visible, no walkthrough link used more than four times. All three look done ahead of their dates; the critic should confirm.
+- Weekly retrospective (first week, one earlier review): patterns are reliance on aggregators and syndicated copies (TaiyangNews, Yahoo/Oilprice, Kalkine) and items whose "why" reaches for the same paper hooks. Playbook section 6 updated.
+- Publish: yes, the page without the five unverified items.

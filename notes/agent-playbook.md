@@ -47,5 +47,6 @@ At the end of each run, append to notes/run-log.md: date, items added (count by 
 
 The reviewer adds dated, concrete lessons here (at most two per review) and condenses old ones so this section stays short. Follow every lesson listed.
 
-- 2026-12-19: Do not cite a law-firm or trade-press page for a regulator's decision without checking the year: several pages about "FERC orders PJM on co-located load" describe the Dec 2025 order, not later ones.
-- 2026-12-19: Full-page screenshots over 8,000 px are rejected by the file upload. Split them into parts or scale them before sending.
+- 2026-12-19: Check the year of any regulator's decision; several pages on "FERC orders PJM on co-located load" describe the Dec 2025 order. Full-page screenshots over 8,000 px are rejected: split them.
+- 2026-12-20: Cite the primary source where it is readable (the company release, NDRC or NBS notice, EPDK or Resmi Gazete text) rather than a syndicated copy (Yahoo/Oilprice) or a daily snippets page (TaiyangNews). The reviewer removes any item whose cited source it cannot open, so a second source per item makes an item survive review.
+- 2026-12-20: Items removed by the reviewer as unverified (not wrong) may be re-added in the next run if still inside the 7-day window and the source reads cleanly; say so in the run log.
