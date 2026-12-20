@@ -94,3 +94,18 @@ Rolled off the page on 2026-12-19 (already logged above): WindEurope 32 GW; Idah
 - Türkiye: Aksa Enerji $77 million TKYB loan for an 88 MW storage wind plant (8 Dec) and EPDK's 27 November licences (11 Dec): older than 7 days. No EPDK decision on a 2027 price cap found.
 - MEES op-ed on Abu Dhabi AI power demand (18 Dec): opinion piece; its facts are older deals already reported.
 - pv magazine Bundesrat article could not be read (redirect loop); Photon used instead.
+
+2026-12-19 | Türkiye | price | EPDK splits payments to demand-response aggregators into a capacity fee and an activation fee | https://www.enerjigunlugu.net/toplayici-odemelerinde-kapasite-ve-aktivasyon-bedeli-toplanacak-71044h.htm
+2026-12-18 | China | inv | NDRC orders grid companies to buy back renewable connection assets within two years | https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-18-2026
+2026-12-18 | China | gen | China's solar output up 14.6% in January to November; cell production down 11.4% | https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-18-2026
+2026-12-17 | US | inv | Enel completes a $355 million purchase of a 205 MW US wind farm | https://finance.yahoo.com/energy/articles/enel-closes-355-million-u-023900114.html
+2026-12-18 | US | inv | Strata Clean Energy raises a $225 million corporate term loan | https://mercomcapital.com/strata-clean-energy-secures-225-million-corporate-term-loan/
+Rolled off the page on 2026-12-20 (already logged above): UrbanChain / Danske Commodities; Guangxi 38 GW plan; Dingyuanying battery; Omantel Salalah data centre; EPDK October report.
+
+## Checked and not used (2026-12-20)
+- Acwa Power / GIC $3.66 billion close for Az-Zour North 2 and 3 in Kuwait (10 Dec) and EPDK's 4.9% group imbalance threshold (Official Gazette 5 Dec): older than 7 days.
+- Acwa "SAR 42 billion of financial closes in 2026" (15 Dec): a conference remark with no project list.
+- European offshore round-up (UK AR8 bids, Danish Nordsøen Syd subsidy cap, Zeevonk FID): events dated 3 to 11 Dec, older than 7 days.
+- EPDK Opet Marmara pipeline tariff (19 Dec): oil products, outside the page's topics.
+- Bedrock 2 GW Wyoming gas parks for data centres and the federal permitting law story: pages could not be read.
+- No Enerji Günlüğü day-ahead report for 21 Dec yet; signals left as of 19 Dec. PJM 2029/30 results due 22 Dec.
