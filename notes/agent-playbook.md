@@ -30,6 +30,7 @@ Any new page must use the same look as the site (cream #faf7f1, red #c1121f, blu
 - Banned words and habits: landscape, robust, pivotal, crucial, delve, navigate, unprecedented, game-changer, transformative, notably, it is worth noting, in today's, a testament to, poised to; rhetorical questions; lists of three used only for rhythm; adjectives that a number could replace. No em dashes.
 - Numbers: units always (MW, MWh, TL/MWh, $/MW-day), currency as given by the source, dates as "17 Dec 2026". Percent changes state the base ("down 23% on the day before").
 - Trends need evidence from items on the page. Do not state a trend that only one item supports.
+- Lead the model's tiles and any summary with results, not tool statistics (tabs, formulas).
 - Prefer primary sources: regulators (EPDK, EPİAŞ, FERC, state commissions), company releases, exchange filings (KAP). Trade press is fine when it is the only readable source; name it.
 
 ## 4. Choosing items
@@ -47,6 +48,6 @@ At the end of each run, append to notes/run-log.md: date, items added (count by 
 
 The reviewer adds dated, concrete lessons here (at most two per review) and condenses old ones so this section stays short. Follow every lesson listed.
 
-- 2026-12-19: Check the year of any regulator's decision; several pages on "FERC orders PJM on co-located load" describe the Dec 2025 order. Full-page screenshots over 8,000 px are rejected: split them.
-- 2026-12-20: Cite the primary source where it is readable (the company release, NDRC or NBS notice, EPDK or Resmi Gazete text) rather than a syndicated copy (Yahoo/Oilprice) or a daily snippets page (TaiyangNews). The reviewer removes any item whose cited source it cannot open, so a second source per item makes an item survive review.
-- 2026-12-20: Items removed by the reviewer as unverified (not wrong) may be re-added in the next run if still inside the 7-day window and the source reads cleanly; say so in the run log.
+- Standing (19 to 20 Dec): check the year of any regulator's decision. Split full-page screenshots over 8,000 px. Cite the primary source where it is readable, with a second source per item. Items removed as unverified may be re-added inside the 7-day window if the source reads cleanly.
+- 2026-12-21: Before citing a syndicated or trade page, search for the issuer's own page and open it. The Ørsted release, the NESO timeline and the Saudi Press Agency notice were all readable today, but the draft cited secondary copies.
+- 2026-12-21: Say exactly what a number measures. Label a gas or power price as intraday or settlement, a year-end figure as a forecast, and a deal value as enterprise value or price paid. If the source does not say whether debt is included, state that next to any per-MW figure.

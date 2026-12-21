@@ -24,3 +24,23 @@ One entry per reviewer run: facts checked, errors found and fixed, editorial sco
 - Critic directives: 1 (jump on load) test passes again at both widths. 2 (signals) test passes: no daily day-ahead items, dated signals block, Oct and Nov on the paper charts. 3 (point of view) test passes: three-sentence dated paragraph, three cards each citing 3 to 5 items, 20 items visible, no walkthrough link used more than four times. All three look done ahead of their dates; the critic should confirm.
 - Weekly retrospective (first week, one earlier review): patterns are reliance on aggregators and syndicated copies (TaiyangNews, Yahoo/Oilprice, Kalkine) and items whose "why" reaches for the same paper hooks. Playbook section 6 updated.
 - Publish: yes, the page without the five unverified items.
+
+## 2026-12-21 (daily review, Monday)
+- Writer ran (06:54, 1c408d7): eight new items, Hubei item extended with Shanghai, week paragraph rewritten, trends and signals updated, briefs.html created. The archived 19 Dec paragraph matches the version that was live.
+- Access: most of the URLs the writer cited were refused by a permission gate in this run and were not resent. Every new item was checked instead against another primary or independent page found by search, and the page now cites the pages that were read. Partial exceptions are listed below.
+- Errors and unsupported claims fixed:
+  - Britain: "86 GW of demand" and "housing" were not in any page read; removed. NESO, Recharge and Grid Alert now cited.
+  - European gas: the 69.80 close, the 67.00 low and the weekly power prices for Spain, France and Italy could not be confirmed; removed. Now 69.1 EUR/MWh during 17 Dec, with storage at 56.75% (EU) and 44.8% (Germany) on 16 Dec.
+  - Saudi Round 8: the 25-year PPA term was only second-hand; removed.
+  - Texas: the minimum bill rests on 85% of contracted peak or on demand at the monthly peaks, not "at least 85%".
+  - Hubei and Shanghai: the 12-year term was confirmed for Hubei only. Shanghai volume checked by subtraction (2,134.7 less 1,314.1 = 820.6 GWh), now "about 821".
+  - Enel: the 1.3 billion is the enterprise value of the whole portfolio; the reports do not say whether the 355 million includes debt. Caveat added to the per-MW figure.
+  - China: 1,380 GW is a year-end forecast; output covers larger producers only. Both now stated.
+  - Baltica 3: PGE buys and passes the stake to Skyborn under a separate deal; investment decision planned for early 2029 added.
+- Signals: 21 Dec average, low and cap confirmed (Anadolu Agency copy); December average recomputed (2,989.5, rounded 2,990). For 20 Dec the zero low and 3,876 high were confirmed; the hours, the average and the first 20 days are carried over from the 19 Dec set-up and were not re-read.
+- Synthesis: week paragraph rewritten around rationing of grid access by price or by date, and the surplus-to-scarcity swing in Türkiye. Trend 1 read rewritten, since Britain's pause is not a cost-allocation rule.
+- Hard rules: no breach on the page, in notes/ or in commit messages.
+- Visual check at 1280 and 375 px: no JavaScript errors, no overflow, no overlapping chart labels; filters (25/7/3/9/6) and all 14 evidence links work.
+- Scores: clarity 4, synthesis 4, evidence 4, voice 4, design 3.
+- Critic directives: 1 (jump on load) test passes. 2 (signals) test passes; signals now to 21 Dec. 3 (point of view) test passes: four sentences, three cards, 25 items, no walkthrough link used more than four times. Also from the critic's cut list: the "27 linked tabs" and "~2,900 formulas" tiles are replaced by two results already in the model section (72% hydro; all plants at market from 2029). The critic should confirm all three as closed.
+- Publish: yes.

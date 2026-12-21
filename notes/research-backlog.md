@@ -19,7 +19,7 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - Market watch: Germany's EEG 2027 now waits on EU state-aid approval; add the Commission decision when it comes.
 - Market watch: Türkiye day-ahead items are now near-daily; a small weekly summary line (days at the cap, average) could replace single-day items once the list fills up.
 
-- From the 19 Dec critique: replace the model's tool statistics (27 tabs, ~2,900 formulas) in the first tile row with a result; merge the "Go deeper" paragraph and the three tab cards into one navigation.
+- From the 19 Dec critique: (tool-statistics tiles replaced 21 Dec) merge the "Go deeper" paragraph and the three tab cards into one navigation.
 - Signals: the December to date figure is an average of provisional daily figures; replace with EPİAŞ's December report when it is published (early January).
 
 - Market watch: China items still lean on TaiyangNews; the NDRC grid-access rule (effective 1 Jan 2027) needs the NDRC primary text when readable.
