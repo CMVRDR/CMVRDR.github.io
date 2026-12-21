@@ -109,3 +109,25 @@ Rolled off the page on 2026-12-20 (already logged above): UrbanChain / Danske Co
 - EPDK Opet Marmara pipeline tariff (19 Dec): oil products, outside the page's topics.
 - Bedrock 2 GW Wyoming gas parks for data centres and the federal permitting law story: pages could not be read.
 - No Enerji Günlüğü day-ahead report for 21 Dec yet; signals left as of 19 Dec. PJM 2029/30 results due 22 Dec.
+
+2026-12-19 | Türkiye | price | EPDK pays demand-response aggregators for capacity and for activation | https://www.enerjigunlugu.net/toplayici-odemelerinde-kapasite-ve-aktivasyon-bedeli-toplanacak-71044h.htm
+2026-12-18 | Europe | ai | Britain stops new grid offers for 2031 to 2035, including 86 GW of demand | https://www.techuk.org/insights/policy-views/government-announces-pauses-to-post-2030-grid-connections
+2026-12-18 | Europe | inv | Ørsted sells its half of the 1,045 MW Baltica 3 project at about book value | https://www.tradingview.com/news/eqs:a590a15df094b:0-rsted-to-divest-its-stake-in-baltica-3/
+2026-12-18 | China | gen | Solar becomes China's largest source of capacity, at about 1,380 GW | https://www.21jingji.com/article/20261219/herald/f027816f15eceeac848ffecc9a9c17f2.html
+2026-12-17 | US | ai | Texas sets a 15-year minimum grid bill for loads of 75 MW and above | https://mlq.ai/news/texas-makes-data-centers-pay-for-85-of-reserved-grid-capacity-for-15-years/
+2026-12-17 | Europe | price | European gas closes at €69.80/MWh with EU storage 56.75% full | https://serbia-energy.eu/ttf-gas-rebounds-4-2-to-e69-80-mwh-on-norwegian-outage-and-low-storage/
+2026-12-17 | US | inv | Enel completes a $355 million purchase of a 205 MW US wind farm | https://energynow.com/2026/12/italys-enel-completes-355-million-deal-to-buy-us-wind-farm/
+2026-12-15 | Gulf | gen | Saudi Arabia qualifies developers for 3.2 GW of wind and solar | https://www.saudigulfprojects.com/2026/12/saudi-round-8-qualified-developers-wind-solar-ipp-sppc-3200-mw/
+2026-12-17 | China | price | Hubei item extended with Shanghai's 2027 mechanism-price result (820.7 GWh at RMB 0.390/kWh) | https://now.solar/2026/12/18/chinese-pv-industry-brief-shanghai-hubei-allocate-2134-7-gwh-of-solar-power-in-2027-mechanism-price-auctions-pv-magazine-global/
+Rolled off the page on 2026-12-21 (already logged above): Grupo Enhol refinancing; Telehouse / RWE PPA; CPIA annual review.
+
+## Checked and not used (2026-12-21)
+- NDRC grid-asset buyback rule: a second source dates the rules to 4 Dec 2026, older than 7 days, so it was not re-added.
+- Strata $225 million term loan (15 Dec, Stonepeak release reads cleanly): small, and tenor and pricing not disclosed.
+- FERC 17 Dec, E-1: the FERC summary says rehearing and clarification order, third PJM compliance filing accepted. It does not say what changed; order text not found.
+- PJM states' governance complaint at FERC (16 Dec): a filing, no decision yet.
+- UK Clean Power 2030 target reported as dropped (Financial Times via reNEWS, 18 Dec): the department says it still runs at the target.
+- Nadara / Nuveen 100 MW Spanish wind and Hexagon 630 MW French wind stake: price or stake size not disclosed.
+- Khazna $1.33 billion data-centre financing (17 Dec): page could not be read.
+- 2027 Türkiye price cap: press still reports only an expected 5,000 to 5,500 TL/MWh; no EPDK decision.
+- AleaSoft "third week of December" page is from 2025.

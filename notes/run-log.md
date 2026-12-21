@@ -14,3 +14,13 @@ One entry per daily writer run (see notes/agent-playbook.md section 5).
 - Page change: the paper's 84% tile now states R², 9 months, Jan–Sep 2026 (from the 19 Dec critique).
 - Failed sources: collector.com.tr (client error), DCD Bedrock story and Bisnow permitting-law story (fetch not permitted in time).
 - Hardest: a quiet weekend; most candidates were older than 7 days.
+
+## 2026-12-21
+- Items: 8 (price 2, gen 2, inv 2, ai 2). Regions: Türkiye, Europe, China, US, Gulf. Hubei item extended with Shanghai. Three items rolled off, list at 25.
+- Re-added after the 20 Dec review: EPDK demand-response payments and Enel, each now with two sources. China output figures folded into the new China capacity item. NDRC rule not re-added (rules dated 4 Dec); Strata not re-added (small).
+- Monday review: week paragraph rewritten; trend 1 gains the Texas rule and Britain, trend 2 gains Shanghai, trend 3 and signals updated to 21 Dec. December average is (20 x 3,031 + 2,159.72) / 21, rounded, still provisional.
+- Page change: briefs.html created as the archive of past week paragraphs (first entry 19 Dec), linked under the week paragraph.
+- Baltica 3: reNEWS says Skyborn buys from Ørsted; the Ørsted announcement says PGE buys and Skyborn joins at closing. The announcement was followed.
+- Own calculation: Enel $355 million / 205 MW = about $1.7 million per MW.
+- Failed sources: Resmi Gazete (robots file unreachable), pv magazine (redirect), Lexology, Khazna page on SaudiGulf Projects. BirGün gave only its summary text. The Texas rule rests on two secondary pages; the commission's order was not found.
+- Hardest: finding a primary source for the Texas rule.

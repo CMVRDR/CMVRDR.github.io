@@ -24,6 +24,10 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 
 - Market watch: China items still lean on TaiyangNews; the NDRC grid-access rule (effective 1 Jan 2027) needs the NDRC primary text when readable.
 - Item texts often run to three or four sentences; trim to two where the facts allow.
+- Next Monday: move the 21 Dec week paragraph to briefs.html before rewriting it.
+- PJM 2029/30 results (22 Dec after 4 pm Eastern): update the PJM item and the trend 1 watch line.
+- Texas large-load rule (Project 58000): replace secondary sources with the commission order when readable.
+- European gas and power price levels are now one item; a second supporting item could make a trend card on gas-driven prices.
 
 ## Done
 - 2026-12-14: Market watch tab added (third tab, region filter, newest first, sources, why it matters). Log in notes/market-watch-log.md.
@@ -36,3 +40,4 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - 2026-12-19: Linked the market watch to the two pieces more clearly. The AI and data centres topic now opens with a line tying data-centre load to the paper's 2024 vs 2025 finding (same demand growth, water explained the price gap), with a button to that step. Topic intros can now carry a link button. "Go deeper" text now mentions the market watch. Checked at 375 px and 1280 px: no errors, no overflow, link opens the paper at step 3.
 - 2026-12-19 (critic directives 1-3): no jump on load; Türkiye signals block replaces daily price items; Oct and Nov 2026 on the paper's charts as new data; week paragraph and three trend cards; items cut to 25; region filter and value-chain label removed.
 - 2026-12-20: Paper tile now states its sample: "84% ... (R², 9 months, Jan–Sep 2026)". Market watch kept at 25 items (5 added, 5 oldest without trend links rolled off). Checked at 375 px and 1280 px.
+- 2026-12-21: Archive page briefs.html created with the 19 Dec week paragraph; linked from the Market watch tab. Checked at 375 px and 1280 px.
