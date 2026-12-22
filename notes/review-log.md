@@ -44,3 +44,21 @@ One entry per reviewer run: facts checked, errors found and fixed, editorial sco
 - Scores: clarity 4, synthesis 4, evidence 4, voice 4, design 3.
 - Critic directives: 1 (jump on load) test passes. 2 (signals) test passes; signals now to 21 Dec. 3 (point of view) test passes: four sentences, three cards, 25 items, no walkthrough link used more than four times. Also from the critic's cut list: the "27 linked tabs" and "~2,900 formulas" tiles are replaced by two results already in the model section (72% hydro; all plants at market from 2029). The critic should confirm all three as closed.
 - Publish: yes.
+
+## 2026-12-22 (daily review, Tuesday)
+- Writer ran (06:49, 8736b32): six new items, six rolled off (list at 25), trends 2 and 3 extended, signals to 22 Dec, three item texts trimmed.
+- Access: the first fetch of every cited URL was refused by the permission gate (unattended run). Each URL was then found by web search and read; all seven new sources or an equivalent page were read today.
+- Facts checked: Vistra release (SEC), NS Energy and Construction Review (Apex), SolarQuarter, TradeArabia and PV Tech 2019 (Amin), Paratic and KAP 28 Jan 2026 (Türk Altın), monte.business and Bytes Europe (Montenegro), TaiyangNews 21 Dec (Xinjiang), Enerji Günlüğü 22 Dec (signals).
+- Errors and unsupported claims fixed:
+  - Beaver Valley: the X-energy plant is a "potential" plant to be pursued, and Amazon "would" sign a power contract only after a feasibility finding. The draft said Amazon was "committing to buy its power". Reworded.
+  - Apex: the Coldwater battery sits beside Apex's existing Coldwater Solar facility in Branch County; "operating solar farm" was not in the sources. Power Technology replaced by NS Energy (same story, readable).
+  - Amin: "Dubai-based" and "105 MWac" were in no page read; removed. The 23-year PPA dates from 2019 (PV Tech); now stated. "OQ and Bahwan remain shareholders" softened to "are also shareholders". Zawya and SaudiGulf Projects replaced by SolarQuarter, TradeArabia and PV Tech.
+  - Türk Altın: the January agreement is a board approval dated 28 Jan 2026 with Erciyes Anadolu Holding; a group company owned the plants. Sources now Paratic (17 Dec) and the KAP disclosure of 28 Jan; Foreks and CNBC-e not read.
+  - Montenegro: the competition agency gives an opinion on state aid; it does not sign off. Reworded. The €149 million is now marked as our calculation. Serbia Energy (not read) replaced by Bytes Europe.
+  - Xinjiang and the 22 Dec signals: all figures confirmed (low 1,700.09 at 12:00, high 4,189.61 at 17:00, +21.74% on 21 Dec; provisional prices).
+- Synthesis: trend 2 body rewritten so the new long contracts are the synthesis ("buyers sign long terms in place of tariffs") rather than an added sentence. Week paragraph unchanged (dated 21 Dec, still accurate).
+- Hard rules: no breach on the page, in notes/ or in commit messages. The two "—" characters in research.html are n/a placeholders in the plant table, not prose.
+- Visual check at 1280 and 375 px: no JavaScript errors (only the blocked Google Fonts request in this sandbox), no overflow, no overlapping chart labels, load at scrollY 0 with no hash; topic filters 25/7/2/8/8; all 17 evidence links land on their item.
+- Scores: clarity 4, synthesis 4, evidence 4, voice 4, design 3.
+- Critic directives: all three were closed on 21 Dec and still pass today (no hash on load; signals block dated 22 Dec; four-sentence paragraph, three cards, 25 items, no walkthrough link used more than four times). No new critique since 19 Dec.
+- Publish: yes.

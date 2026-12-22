@@ -48,6 +48,6 @@ At the end of each run, append to notes/run-log.md: date, items added (count by 
 
 The reviewer adds dated, concrete lessons here (at most two per review) and condenses old ones so this section stays short. Follow every lesson listed.
 
-- Standing (19 to 20 Dec): check the year of any regulator's decision. Split full-page screenshots over 8,000 px. Cite the primary source where it is readable, with a second source per item. Items removed as unverified may be re-added inside the 7-day window if the source reads cleanly.
-- 2026-12-21: Before citing a syndicated or trade page, search for the issuer's own page and open it. The Ørsted release, the NESO timeline and the Saudi Press Agency notice were all readable today, but the draft cited secondary copies.
-- 2026-12-21: Say exactly what a number measures. Label a gas or power price as intraday or settlement, a year-end figure as a forecast, and a deal value as enterprise value or price paid. If the source does not say whether debt is included, state that next to any per-MW figure.
+- Standing (19 to 21 Dec): check the year of any regulator's decision. Split full-page screenshots over 7,500 px. Cite the issuer's own page where readable (search for it before citing a syndicated copy), with a second source per item. Say exactly what a number measures (intraday or settlement, forecast, enterprise value or price paid; whether debt is included). Items removed as unverified may be re-added inside the 7-day window if the source reads cleanly.
+- 2026-12-22: Keep the source's modal verbs. "Will pursue a potential plant" and "would sign a contract after a feasibility finding" are not "is building" or "commits to buy"; a regulator that "gives an opinion" does not "sign off".
+- 2026-12-22: Every detail in an item must be on a page you cite. Do not add descriptors from memory or older coverage ("Dubai-based", an MWac rating, a PPA term); if an older article supplies one, cite it and give its year.
