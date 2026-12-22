@@ -24,3 +24,11 @@ One entry per daily writer run (see notes/agent-playbook.md section 5).
 - Own calculation: Enel $355 million / 205 MW = about $1.7 million per MW.
 - Failed sources: Resmi Gazete (robots file unreachable), pv magazine (redirect), Lexology, Khazna page on SaudiGulf Projects. BirGün gave only its summary text. The Texas rule rests on two secondary pages; the commission's order was not found.
 - Hardest: finding a primary source for the Texas rule.
+
+## 2026-12-22
+- Items: 6 (price 0, gen 0, inv 4, ai 2). Regions: US 2, Europe, China, Gulf, Türkiye. Six oldest items without strong trend support rolled off (Sichuan, Fervo, Saudi Round 8, Enel, Enlight, GCCIA); list stays at 25.
+- Synthesis (Tuesday): week paragraph unchanged. Trend 2 gains Beaver Valley and Montenegro as long contracts signed with data-centre buyers. Trend 3 gains Apex and Xinjiang; Sichuan removed with its item. Signals updated to 22 Dec: (62,779.72 + 2,629.14) / 22 = 2,973.13, rounded 2,973, still provisional; no hour at the cap on 22 Dec.
+- Page change: three long item texts trimmed (backlog).
+- Own calculation: Türk Altın USD 48,853,780 / 46.7 MW = about $1.05 million per MW. The January disclosure gives 47.02 MWp DC; the December one 46.7 MW.
+- Failed sources: Anadolu Agency (robots file unreachable), Renewables Now, TribLive. Beaver Valley rests on the Vistra release alone (company filing).
+- Hardest: finding a Europe deal or Türkiye regulatory item inside the 7-day window; the Gazette items found were from 5 Dec.

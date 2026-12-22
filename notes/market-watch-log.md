@@ -131,3 +131,20 @@ Rolled off the page on 2026-12-21 (already logged above): Grupo Enhol refinancin
 - Khazna $1.33 billion data-centre financing (17 Dec): page could not be read.
 - 2027 Türkiye price cap: press still reports only an expected 5,000 to 5,500 TL/MWh; no EPDK decision.
 - AleaSoft "third week of December" page is from 2025.
+
+2026-12-21 | US | ai | Amazon signs a 20-year PPA for nearly 1,900 MW from the Beaver Valley nuclear plant | https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm
+2026-12-21 | China | inv | A 1.2 GWh Xinjiang battery tender draws a first-ranked bid of about RMB 0.82/Wh | https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-21-2026
+2026-12-18 | US | inv | Apex closes $692 million for Texas solar and a Michigan battery | https://power-technology.com/news/apex-clean-energy-secures-692m
+2026-12-17 | Türkiye | inv | Türk Altın completes a $48.9 million purchase of 46.7 MW of solar for its own use | https://www.foreks.com/haber/detay/6b23fd3c5623134edb2de2a8/FRKS/tr/turk-altin-isletmeleri-van-baskale-deki-46-7-mw-kurulu-gucteki-gunes-santrallerinin-devrini-tamamladi-17-12-26/
+2026-12-17 | Gulf | inv | Positive Zero buys Marubeni's majority stake in Oman's Amin solar plant | https://www.zawya.com/en/press-release/positive-zero-acquires-majority-stake-in-125-mwp-oman-solar-plant-as-it-expands-portfolio-across-the-gulf-2997017
+2026-12-15 | Europe | ai | Montenegro's state utility agrees a fixed €85/MWh price for a 200 MW AI data centre | https://monte.business/montenegros-epcg-seals-conditional-power-supply-deal-for-israeli-data-centre/
+Rolled off the page on 2026-12-22 (already logged above): Sichuan 1.75 GW selection; DOE Fervo loan; Saudi Round 8 qualification; Enel 205 MW US wind; Enlight / EEF; GCCIA $4 billion plan.
+
+## Checked and not used (2026-12-22)
+- Saudi SPPC PPAs for seven projects, SAR 31 billion (Argaam): article is from July 2025.
+- EPDK 4.9% group imbalance limit and imbalance formula change (Official Gazette 5 Dec 2026): older than 7 days.
+- FERC 17 Dec meeting item E-1 (PJM co-located load, rehearing and third compliance filing accepted): the summary gives no terms; order text not yet posted. A Utility Dive page on the same docket is from December 2025.
+- SPIC 2027 framework tenders (7.6 GW modules, 7 GW inverters): volumes only, no prices.
+- China PV supply-chain prices (PV Tech, 8 Dec): older than 7 days.
+- Octopus Energy 250 MW US solar purchase (Renewables Now): page could not be read.
+- PJM 2029/30 capacity auction results: due after 4 pm Eastern on 22 Dec, after this run.
