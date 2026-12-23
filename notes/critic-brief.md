@@ -8,16 +8,35 @@ Each critique has: a scorecard, the three biggest problems with evidence, what t
 
 ## Open directives
 
-1. **Fix the jump on load (by 21 Dec).** A fresh visit to research.html with no hash lands about 1,400 px down at the Aydem block, so the hero and the five-step story are skipped. Cause: on load, show('aydem') calls history.replaceState with '#aydem' and the browser scrolls to that anchor. Only write the hash when a visitor clicks a tab; open #market or #watch only when the URL already has it.
-   Test: fresh load at 1280 px and 375 px shows "From one company to the whole market" at scrollY 0, and the URL has no hash until a tab is clicked.
-2. **Turn the Türkiye daily price notes into one Signals block (by 23 Dec).** Five of the 11 price items are daily day-ahead notes (14, 16, 17, 18, 19 Dec) that repeat one template. Replace them with a small dated block: month-to-date day-ahead average, days and hours at the 4,500 TL/MWh cap this month, lowest and highest hour of the latest day, each with source and date. Extend the paper's monthly price chart (it stops at Sep 2026) with each new full month, marked as outside the paper's sample.
-   Test: no more than one day-ahead item per week in the list; a Signals block with a visible "as of" date sits above the items; the Oct and Nov 2026 monthly averages appear on the paper chart, marked as new data.
-3. **Open the Market watch with a point of view, and cut to fit it (by 26 Dec).** Today the tab is a feed: 40 items from nine days, no summary, and the same three hooks reused (9 links to "Midday vs evening prices", 8 to "Tariff roll-off", 4 to "Discount rate sensitivity"). Add the dated week paragraph and two or three trend cards the playbook already describes, then keep only items that support a card or pass the significance test; move the rest to the log. Link an item to a walkthrough step only when it changes a number or assumption in that step.
-   Test: the tab opens with a dated paragraph of at most four sentences and at most three trend cards, each citing at least two items; at most 25 items are visible; no walkthrough link is used more than four times.
+1. **One date, one set of numbers, and a water signal (by 26 Dec).** The tab says "Week to 21 Dec" and "cap on 11 of the first 21 days" while Trend 2 and the signals block say "12 of the first 23 days". The page's thesis is water, yet December has no water figure. Rewrite the week paragraph whenever the signals block moves, state each Türkiye figure once (in the signals block) and refer to it elsewhere, and add one dated water line to the signals block (hydro share of generation month to date, or reservoir fill, from EPİAŞ or DSİ) with its source. Change playbook section 2.1 to match.
+   Test: the week paragraph date equals the signals "as of" date; "days at the cap" appears at most twice on the page, with the same number; the signals block has a December water line with date and source.
+2. **Cut the tab to what a reader finishes (by 30 Dec).** The Market watch tab is 11,200 px tall at 1280 px and 18,200 px at 375 px, with 25 fully expanded items. Show each item as headline plus the "Why it matters" line, with the detail paragraph behind a tap; show at most 15 items and put the rest behind one "Show older" control. Merge the "Go deeper" paragraph, the "THE TWO PIECES, AND A MARKET WATCH" label and the three cards into one navigation row. Remove step 5 "Connect them / Next" from the stepper until it has content.
+   Test: Market watch tab at most 6,000 px tall at 1280 px and 9,000 px at 375 px; at most 15 items visible on load; one navigation element above the pieces; no stepper step without content.
+3. **Every "why it matters" carries a number or a limit, and over-claims are fixed (by 30 Dec).** The PJM item says the 16,313 MW shortfall "is the scarcity the price would otherwise show" and Trend 1 says the cap leaves "a shortfall instead of a higher price". That reads the cap as the cause; new plant cannot arrive by 2029/30 at any price if interconnection and build times bind, and no source is cited for the causal claim. State the counter-argument or soften to what the source supports. Then rewrite or drop the textbook lines with no number: Iberdrola ("Buyers pay for operating plants with long contracts because the revenue is fixed"), Amin ("valued on that buyer's credit"), Arevon ("Banks now lend against four-hour batteries"), Statkraft.
+   Test: PJM item and Trend 1 name the supply-side limit or cite a source for the causal link; in a sample of 8 items every "Why it matters" line contains a figure, a date or a named limit.
 
 ## Critiques
 
 (newest first)
+
+### 2026-12-23 (live main at b64b955)
+
+Scorecard: first screen 4, story 3, depth and nuance 3, clutter 2, voice 3, design and mobile 3, credibility 3.
+
+Works, keep it: the page now opens on the hero and its finding; the Türkiye signals block with its "as of" date and October and November marked outside the paper's sample; the trend cards with "What to watch" lines; the Montenegro "our calculation" (1,752 GWh x EUR 85 = EUR 149 million, correct).
+
+Three biggest problems:
+1. **The market watch has drifted from the page's argument.** The hero promises "water drives this business twice", but 22 of 25 items are outside Türkiye, the three trends are global (data centres, re-contracting, storage) and the only December figures for Türkiye are prices. No item or signal tracks water this month. The walkthroughs and the watch sit side by side; the "See in the paper" pills (11 of them, Midday vs evening 4 times, Tariff roll-off 4 times) are the only joins.
+2. **Internal inconsistency and stale framing.** Header "WEEK TO 21 DEC 2026" and "11 of the first 21 days" above Trend 2's "12 of the first 23 days" and a signals block dated 23 Dec. The sentence "one day before the latest of them an hour cleared at zero" needs rereading to parse. The same Türkiye cap count appears in three places.
+3. **Over-claim and textbook "why" lines.** PJM: the shortfall is presented as what the cap hides (see directive 3), with no counter-argument. About a third of "Why it matters" lines state a general truth with no number (Iberdrola, Amin, Arevon, Statkraft, China solar "More storage is needed"). "Our read" appears 7 times; "midday" or "evening" 16 times.
+
+Spot-checks: direct page fetches were refused in this unattended run. Search results corroborate the PJM core facts (cap hit, reserve shortfall grew: Utility Dive, Renewable Energy World headlines) and the Texas rule (85% of capacity, 15 years: T&D World, Energy News Beat), not the detail. The Texas "why" is fair; the PJM "why" over-reaches (problem 3); the Montenegro arithmetic is right. Sourcing for US regulatory items still runs through secondary pages (MLQ, Axon Technic, FinScans, Kalkine) where the PUCT order, the PJM report and the Georgia PSC order exist.
+
+What to cut: item detail paragraphs by default (directive 2); 10 of the 25 items, starting with deals whose "why" has no number; duplicate navigation ("Go deeper" paragraph plus label plus cards); stepper step 5 "Connect them / Next"; repeated Türkiye figures in Trends 2 and 3 (point to the signals block instead).
+
+Technique worth borrowing: Ember's monthly insight pages put one tracked chart with the latest month highlighted against the prior years' range directly under the headline. A small monthly hydro share chart (2022 to now, current month highlighted, paper sample shaded) at the top of the signals block would make the water thesis visible every week. EIA "Today in Energy" headline-as-finding (borrowed last time) is working in the trend titles; keep it.
+
+Earlier directives (19 Dec): 1 jump on load: Done (hero at scrollY 0 at 1280 and 375 px, no hash). 2 signals block: Done (dated block, no daily items, Oct and Nov on the paper charts). 3 point of view and cut: Partly done (paragraph, three cards and 25 items are in place, no link used more than four times; but the paragraph is two days stale against the signals and the 25 items are still a long feed). Replaced by directives 1 and 2. No disagreement logged by the reviewer.
 
 ### 2026-12-19 (first critique, live main at 734e3a2)
 
