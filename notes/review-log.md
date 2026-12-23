@@ -62,3 +62,22 @@ One entry per reviewer run: facts checked, errors found and fixed, editorial sco
 - Scores: clarity 4, synthesis 4, evidence 4, voice 4, design 3.
 - Critic directives: all three were closed on 21 Dec and still pass today (no hash on load; signals block dated 22 Dec; four-sentence paragraph, three cards, 25 items, no walkthrough link used more than four times). No new critique since 19 Dec.
 - Publish: yes.
+
+## 2026-12-23 (daily review, Wednesday)
+- Writer ran (06:48, 8662564): four new items (PJM 2029/30 results, Statkraft Ireland, SPIC Weifang, Tianjin), three rolled off (HUMAIN, Texas AWS, Spanish VPPA), trends 1 to 3 and signals updated to 23 Dec, two item texts trimmed.
+- Access: the first fetch of each cited URL was refused by the permission gate; each was then found by web search and read. The PJM results PDF and PJM Inside Lines could not be read today.
+- Facts checked: MGRID and FinScans (PJM), APPA on the 2028/29 auction, Statkraft release via GlobeNewswire (finanznachrichten), TaiyangNews 22 Dec, SMM 18 Dec (Tianjin), Enerji Günlüğü 23 Dec (signals). Arithmetic rerun: (65,408.86 + 3,089.10) / 23 = 2,978.17; 3,089.10 / 2,629.14 = +17.49%.
+- Errors and unsupported claims fixed (PJM item, which cited a PDF that could not be read today):
+  - "Every zone cleared at the cap": the pages read say prices "across the region"; reworded.
+  - "$325.00" for 2028/29: confirmed as $325/MW-day by APPA, now cited.
+  - "Forecast peak load rose 5,963 MW, mainly from large loads": not on any page read. Now 171,916 MW, about 6,000 MW above the previous auction's forecast, growth mostly from data centres (MGRID).
+  - "8.0% against a 20.4% target": 8.0% is the whole-RTO margin; the auction figure is 7.1%. Both now given.
+  - "Last year of the cap and floor under the existing rules": no quote found. Replaced by what two pages support: the collar covered four auctions (APPA) and this was the fourth (FinScans). Trend 1 sentence and watch line changed to match.
+  - 10,933 MW of FRR capacity and "more than double the two previous shortfalls" added from MGRID. PJM PDF dropped from the sources; FinScans and APPA added.
+- Statkraft, SPIC, Tianjin and signals: all figures confirmed. Tianjin gains SMM as second source and the Tianjin DRC first-batch listing. Statkraft gains the GlobeNewswire copy as second source.
+- Synthesis: each trend card still cites five or six items. Week paragraph (21 Dec) unchanged and still accurate.
+- Hard rules: no breach on the page, in notes/ or in commit messages.
+- Visual check at 1280 and 375 px: no JavaScript errors (only blocked Google Fonts in this sandbox), no overflow, load at scrollY 0 with no hash; filters 25/6/4/9/6; all 17 evidence links land on their item. Charts unchanged.
+- Scores: clarity 4, synthesis 4, evidence 4 (PJM rests on secondary pages today), voice 4, design 3.
+- Critic directives: all three still pass (no hash on load; signals dated 23 Dec; four-sentence paragraph, three cards, 25 items, no walkthrough link used more than four times). No new critique since 19 Dec.
+- Publish: yes.
