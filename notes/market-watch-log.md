@@ -148,3 +148,19 @@ Rolled off the page on 2026-12-22 (already logged above): Sichuan 1.75 GW select
 - China PV supply-chain prices (PV Tech, 8 Dec): older than 7 days.
 - Octopus Energy 250 MW US solar purchase (Renewables Now): page could not be read.
 - PJM 2029/30 capacity auction results: due after 4 pm Eastern on 22 Dec, after this run.
+
+2026-12-22 | US | price | PJM 2029/30 capacity auction clears at the $337.83/MW-day cap, 16,313 MW below the reliability requirement | https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf
+2026-12-22 | Europe | inv | Statkraft sells 343 MW of Irish wind, solar and batteries to Bedrock (iCON) for more than NOK 3.6 billion | https://www.statkraft.com/newsroom/news-and-stories/2026/statkraft-agrees-sale-of-343mw-renewable-energy-portfolio-in-ireland/
+2026-12-22 | China | gen | SPIC completes 1.3 GW Weifang complex; 350 MW / 700 MWh of storage reclassified as standalone | https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-22-2026
+2026-12-22 | China | gen | Tianjin plans 720 MW offshore solar with 200 MW / 800 MWh storage for one user | https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-22-2026
+Replaced on 2026-12-23: the 15 Dec PJM auction-closing item (by the 22 Dec results). Rolled off: HUMAIN Riyadh substations; Texas AWS / Comanche Peak; Spanish VPPA (Cosun, Cloetta, Ontex).
+
+## Checked and not used (2026-12-23)
+- Colorado PUC large-load tariff for Xcel (threshold cut from 50 MW to 25 MW, $2/MWh system optimisation charge): decided on Friday 11 Dec, outside the 7-day window.
+- EPDK last-resort tariff limit falls to 3,000 kWh a year from 1 Jan 2027: reported 1 Dec, outside the window.
+- 2027 Türkiye price cap: press (15 Dec) still says only "expected" 5,000 to 5,500 TL/MWh; no EPDK decision found. A Halk TV page on a cap decision could not be read.
+- Cubico 130 MW Italian agrivoltaic purchase from Boca Solar (22 Dec): price not disclosed, small.
+- Henan rule removing stalled integrated projects (22 Dec, TaiyangNews): procedural; may matter if removals are published.
+- Huaneng CERI 2027 storage framework tenders (8 GWh): volumes only, no prices.
+- Taweelah C 2.6 GW CCGT (EWEC): article from June 2026. Samtah 600 MW PPA (Saudi Exchange): page could not be read. BOTAŞ "no change in January" article is from 2024.
+- Gulf: nothing firm and recent found this run.

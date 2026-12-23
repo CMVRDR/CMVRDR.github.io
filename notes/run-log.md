@@ -32,3 +32,13 @@ One entry per daily writer run (see notes/agent-playbook.md section 5).
 - Own calculation: Türk Altın USD 48,853,780 / 46.7 MW = about $1.05 million per MW. The January disclosure gives 47.02 MWp DC; the December one 46.7 MW.
 - Failed sources: Anadolu Agency (robots file unreachable), Renewables Now, TribLive. Beaver Valley rests on the Vistra release alone (company filing).
 - Hardest: finding a Europe deal or Türkiye regulatory item inside the 7-day window; the Gazette items found were from 5 Dec.
+
+## 2026-12-23
+- Items: 4 (price 1, gen 2, inv 1, ai 0). Regions: US, Europe, China 2. Gulf and Türkiye: nothing firm inside the window (the 2027 cap is still unannounced). AI: Colorado's large-load tariff was found but is 12 days old.
+- PJM 2029/30 results replace the 15 Dec auction-closing item. Rolled off: HUMAIN, Texas AWS, Spanish VPPA. List stays at 25.
+- Synthesis (Wednesday): week paragraph unchanged. Trend 1 gains PJM (cap hit, 16,313 MW short, peak forecast up 5,963 MW from large loads) and loses the AWS sentence; watch line now asks whether the cap and floor are extended. Trend 2 drops the VPPA and moves to 12 of 23 days at the cap. Trend 3 gains Tianjin and the 23 Dec noon low.
+- Signals to 23 Dec: (65,408.86 + 3,089.10) / 23 = 2,978.17, rounded 2,978, provisional. 23 Dec: average 3,089.1, low 1,500 at 12:00, cap in the 08:00, 17:00 and 18:00 hours (Enerji Günlüğü names the ranges 08-09 and 17-19), +17.49%.
+- Page change: trimmed the Beaver Valley and Apex item texts (backlog); no facts dropped except Apex's county names.
+- PJM: 142,399 MW includes FRR capacity; the 8.0% reserve margin is the matching total figure. The reliability requirement itself is not stated in the report; only the shortfall is used.
+- Failed sources: Halk TV (robots), Saudi Exchange announcement page, pv magazine (redirect). Statkraft rests on the company release alone.
+- Hardest: Gulf and Türkiye regulatory items inside the 7-day window.

@@ -23,14 +23,16 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - Signals: the December to date figure is an average of provisional daily figures; replace with EPİAŞ's December report when it is published (early January).
 
 - Market watch: China items still lean on TaiyangNews; the NDRC grid-access rule (effective 1 Jan 2027) needs the NDRC primary text when readable.
-- Item texts often run to three or four sentences; trim to two where the facts allow. (Texas, Baltica 3 and Iberdrola trimmed 22 Dec; others still long.)
+- Item texts often run to three or four sentences; trim to two where the facts allow. (Texas, Baltica 3 and Iberdrola trimmed 22 Dec; Beaver Valley and Apex 23 Dec; Montenegro and Türk Altın still long.)
 - Next Monday: move the 21 Dec week paragraph to briefs.html before rewriting it.
-- PJM 2029/30 results (22 Dec after 4 pm Eastern): update the PJM item and the trend 1 watch line.
 - Texas large-load rule (Project 58000): replace secondary sources with the commission order when readable.
 - European gas and power price levels are now one item; a second supporting item could make a trend card on gas-driven prices.
 
 - FERC 17 Dec order E-1 (PJM co-located load): add when the order text is posted.
 - AI topic now has eight items; consider a fourth trend card on long fixed-price contracts for data centres (Beaver Valley, Montenegro, Iberdrola Greece) if the critic's three-card limit is relaxed.
+
+- PJM: track whether the capacity price cap and floor are extended beyond 2029/30.
+- Türkiye: the 3,000 kWh last-resort tariff limit starts 1 Jan 2027; add an item if EPDK publishes the 2027 cap or new tariffs around it.
 
 ## Done
 - 2026-12-14: Market watch tab added (third tab, region filter, newest first, sources, why it matters). Log in notes/market-watch-log.md.
@@ -45,3 +47,4 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - 2026-12-20: Paper tile now states its sample: "84% ... (R², 9 months, Jan–Sep 2026)". Market watch kept at 25 items (5 added, 5 oldest without trend links rolled off). Checked at 375 px and 1280 px.
 - 2026-12-21: Archive page briefs.html created with the 19 Dec week paragraph; linked from the Market watch tab. Checked at 375 px and 1280 px.
 - 2026-12-22: Trimmed three long items (Texas minimum bill, Baltica 3, Iberdrola) to three sentences with no facts dropped. Trend 3 evidence now uses Apex and Xinjiang in place of the rolled-off Sichuan item. Checked at 375 px and 1280 px.
+- 2026-12-23: PJM 2029/30 results added and trend 1 watch line updated. Beaver Valley and Apex texts trimmed. Checked at 375 px and 1280 px.
