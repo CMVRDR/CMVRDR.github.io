@@ -35,8 +35,8 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - Türkiye: the 3,000 kWh last-resort tariff limit starts 1 Jan 2027; add an item if EPDK publishes the 2027 cap or new tariffs around it.
 
 - Signals water line: replace the single-day dam shares with a December month figure (EPİAŞ December report or TEİAŞ water report) when readable; add reservoir fill if DSİ or TEİAŞ publishes it.
-- Critic directive 2 (due 30 Dec): collapse item detail behind a tap, show 15 items with "Show older", merge the navigation, drop stepper step 5.
-- Remaining textbook "why" lines to rewrite with a figure or limit (critic directive 3): Shanghai, Dubai, EEG.
+- Critic directive 2 (due 30 Dec): done on 24 Dec by the reviewer except height at 375 px (about 9,850 px for the full page, 8,300 px from the tab bar down; target 9,000). Next: shorten the signals block and group intros on phones.
+- Critic directive 3: reviewer rewrote 14 "why" lines on 24 Dec. Keep every new "why" line to a figure, a date or a named limit.
 
 ## Done
 - 2026-12-14: Market watch tab added (third tab, region filter, newest first, sources, why it matters). Log in notes/market-watch-log.md.

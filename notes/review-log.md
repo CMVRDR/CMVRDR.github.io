@@ -81,3 +81,25 @@ One entry per reviewer run: facts checked, errors found and fixed, editorial sco
 - Scores: clarity 4, synthesis 4, evidence 4 (PJM rests on secondary pages today), voice 4, design 3.
 - Critic directives: all three still pass (no hash on load; signals dated 23 Dec; four-sentence paragraph, three cards, 25 items, no walkthrough link used more than four times). No new critique since 19 Dec.
 - Publish: yes.
+
+## 2026-12-24 (daily review, Thursday)
+- Writer ran (06:56, 8b6d3f9): four new items (New Era Texas lease, German solar auction, Shell / Silicon Ranch, Ningxia shared battery), four rolled off, week paragraph re-dated to 24 Dec, signals renamed "price and water" with a dam hydro line.
+- Access: the first fetch of every cited URL was refused by the permission gate; pages were then found by web search and read. The SEC 8-K, Windkraft-Journal, EIN Presswire, Canlı Gaste and Enerji Ekonomisi pages could not be read today.
+- Facts checked: New Era lease release (23 Dec) and PPA release (21 Sep) via Finviz; Bundesnetzagentur release and Solarserver (22 Dec); OGJ, AJOT and citybiz (Apollo) on Shell; Hengtong release via MENAFN; Enerji Günlüğü 24 Dec prices; TEİAŞ daily dam shares via Haberler.com (21 Dec), Manşet Haber (18 and 2 Dec) and Ankara Gündem (8 Dec).
+- Errors and unsupported claims fixed:
+  - Shell: the 32% stake came from a paywalled Nashville Business Journal preview; Apollo's release says the stake size and terms were not disclosed. 32% and the "$4.6 billion for all equity" calculation removed; item now says the stake size is undisclosed, adds Apollo becoming largest shareholder with a minority interest and the Sprng buyer (Aditya Birla Renewables). Sources now OGJ, AJOT, citybiz.
+  - New Era: dated 22 Dec; the lease release is dated 23 Dec. Re-dated. The 8-K could not be read; sources now the company's lease and PPA releases. Added the $348 million average annual rent from the release.
+  - German auction: "head of the German solar industry association" is Carsten Körnig of BSB (Bundesverband Solar- und Batteriewirtschaft); named. Windkraft-Journal (not read) replaced by the Bundesnetzagentur release itself. All figures confirmed.
+  - Ningxia: "eight months after groundbreaking" is not in the release (it says broke ground in April 2026); reworded. All other figures confirmed.
+  - Signals water line: 28.6% on 22 Dec and 27.4% on 13 Dec could not be read on any page; replaced by 27.6% on 21 Dec, 27.2% on 18 Dec and 25.6% on 8 Dec, keeping 23.2% on 2 Dec (confirmed). Week paragraph now cites 27.6% on 21 December.
+  - 24 Dec prices confirmed: 3,078.49, low 1,881.98 at 23:00, cap at 08-09 and 17-18, down 0.34%. The 17-19 range in the report refers to 23 Dec, so the writer was right to leave it out.
+- Synthesis: trend cards still cite five or six items each. Trend bodies now sit behind a "What the items show" tap; the claim, "Our read", evidence and watch line stay visible.
+- Hard rules: no breach on the page, in notes/ or in commit messages. The "—" characters are n/a placeholders in the plant table.
+- Visual check at 1280 and 375 px: no JavaScript errors (only blocked Google Fonts here), no overflow, load at scrollY 0 with no hash; 15 items on load, "Show 10 older items" brings all 25; all 18 evidence links reach their item, including the older ones (the list expands); details taps and "See in the paper" buttons work. Timeline now has four steps.
+- Scores: clarity 4, synthesis 4, evidence 3 (two unverified figures and an unread source reached the draft), voice 4, design 4.
+- Critic directives:
+  1. Done: week paragraph and signals both dated 24 Dec; days at the cap appear once with a number (signals, 13 of 24); December water line with dates and sources. Playbook 2.1 changed to match.
+  2. Mostly done (reviewer): item detail and sources behind a "Details and sources" tap; 15 items on load, rest behind "Show older"; "Go deeper" paragraph and the tab label removed so the three cards are the one navigation; narrative step 5 "Connect them" removed. Height: full page 6,360 px at 1280 and 9,850 px at 375 (from the tab bar down about 5,200 and 8,300). The full-page phone figure is still above 9,000; next run trims the signals block and group intros on phones.
+  3. Done: PJM and trend 1 name interconnection and build times (writer). Reviewer rewrote 14 "why" lines (SPIC, Xinjiang, Vistra, Apex, EPDK, UK grid, EU gas, EEG, Georgia, Hubei, Louisiana, YEKDEM, German auction, Shell) so each carries a figure, date or named limit; Iberdrola, Amin, Arevon rolled off.
+- Playbook: sections 2.1 to 2.4 and 3 rewritten for the directives; two lessons (source dates and paywalled previews; stable pages for the water line); 23 Dec lessons condensed.
+- Publish: yes.

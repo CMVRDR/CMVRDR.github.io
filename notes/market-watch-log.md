@@ -175,7 +175,7 @@ Rolled off the page on 2026-12-24 (already logged above): Positive Zero / Amin; 
 - PPL / QTS 2 GW Pennsylvania deal (8 Dec) and DTE / Oracle Michigan contract (1 Nov): outside the window.
 - 2027 Türkiye price cap: still no EPDK decision in the pages read (Milli Gazete, 16 Dec).
 
-2026-12-22 | US | ai | AI company leases 180 MW Texas data centre for 15 years, powered by a 20-year Vistra (Luminant) gas PPA | https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-20261222.htm
-2026-12-22 | Europe | price | Germany's last 2026 solar park auction: 4,240 MW bid for 2,226 MW, average award 4.48 ct/kWh | https://www.windkraft-journal.de/2026/12/22/bundesnetzagentur-zum-gebotstermin-1-dezember-2026-zu-pv-freiflaechenanlagen/230502
+2026-12-23 | US | ai | AI company leases 180 MW Texas data centre for 15 years, powered by a 20-year Vistra (Luminant) gas PPA | https://finviz.com/news/436225/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company
+2026-12-22 | Europe | price | Germany's last 2026 solar park auction: 4,240 MW bid for 2,226 MW, average award 4.48 ct/kWh | https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_Solar.html
 2026-12-22 | US | inv | Shell sells its Silicon Ranch stake to Apollo funds for $1.46 billion | https://www.ogj.com/energy-transition/news/55426853/shell-reshapes-power-portfolio-with-two-divestments
-2026-12-21 | China | gen | Hengtong connects a 1 GW / 2 GWh shared battery in Ningxia | https://www.einpresswire.com/article/964304452/hengtong-connects-1-gw-2-gwh-shared-energy-storage-project-to-the-grid-in-ningxia-china
+2026-12-21 | China | gen | Hengtong connects a 1 GW / 2 GWh shared battery in Ningxia | https://menafn.com/1112151726/Hengtong-Connects-1-GW2-Gwh-Shared-Energy-Storage-Project-To-The-Grid-In-Ningxia-China
