@@ -34,6 +34,10 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - PJM: track whether the capacity price cap and floor are extended beyond 2029/30.
 - Türkiye: the 3,000 kWh last-resort tariff limit starts 1 Jan 2027; add an item if EPDK publishes the 2027 cap or new tariffs around it.
 
+- Signals water line: replace the single-day dam shares with a December month figure (EPİAŞ December report or TEİAŞ water report) when readable; add reservoir fill if DSİ or TEİAŞ publishes it.
+- Critic directive 2 (due 30 Dec): collapse item detail behind a tap, show 15 items with "Show older", merge the navigation, drop stepper step 5.
+- Remaining textbook "why" lines to rewrite with a figure or limit (critic directive 3): Shanghai, Dubai, EEG.
+
 ## Done
 - 2026-12-14: Market watch tab added (third tab, region filter, newest first, sources, why it matters). Log in notes/market-watch-log.md.
 - 2026-12-14: Market-watch items link back to the relevant step in the two pieces (button opens the tab, jumps to the step and scrolls the step bar so the active step is visible on phones).
@@ -48,3 +52,4 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - 2026-12-21: Archive page briefs.html created with the 19 Dec week paragraph; linked from the Market watch tab. Checked at 375 px and 1280 px.
 - 2026-12-22: Trimmed three long items (Texas minimum bill, Baltica 3, Iberdrola) to three sentences with no facts dropped. Trend 3 evidence now uses Apex and Xinjiang in place of the rolled-off Sichuan item. Checked at 375 px and 1280 px.
 - 2026-12-23: PJM 2029/30 results added and trend 1 watch line updated. Beaver Valley and Apex texts trimmed. Checked at 375 px and 1280 px.
+- 2026-12-24: Critic directive 1: week paragraph dated with the signals (24 Dec), Türkiye cap count stated once, dam hydro line added to the signals block; PJM and Statkraft "why" lines fixed. Checked at 375 px and 1280 px.

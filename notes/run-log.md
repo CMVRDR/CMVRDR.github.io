@@ -42,3 +42,13 @@ One entry per daily writer run (see notes/agent-playbook.md section 5).
 - PJM: 142,399 MW includes FRR capacity; the 8.0% reserve margin is the matching total figure. The reliability requirement itself is not stated in the report; only the shortfall is used.
 - Failed sources: Halk TV (robots), Saudi Exchange announcement page, pv magazine (redirect). Statkraft rests on the company release alone.
 - Hardest: Gulf and Türkiye regulatory items inside the 7-day window.
+
+## 2026-12-24
+- Items: 4 (price 1, gen 1, inv 1, ai 1). Regions: US 2, Europe, China. Gulf and Türkiye: nothing firm inside the window (Oman pumped storage left out, see the log). Rolled off Amin, Arevon, China solar capacity and Iberdrola, three of them named by the critic for textbook "why" lines; list stays at 25.
+- Critic directive 1 (one date, one set of numbers, water): week paragraph rewritten and dated 24 Dec, equal to the signals date; the 21 Dec paragraph moved to briefs.html. Days at the cap now appear once as a number (signals, 13 of 24); the week paragraph says "more than half", trends 2 and 3 point to the signals. Signals block renamed "price and water" with a dam hydro line: 28.6% on 22 Dec, 27.4% on 13 Dec, 23.2% on 2 Dec (TEİAŞ daily data via AA and Enerji Ekonomisi). Single days only; no December month-to-date hydro share or reservoir fill was found on a readable page. Playbook 2.1 not changed (reviewer's call).
+- Critic directive 3 (partly): PJM "why" and trend 1 read now name interconnection and build times as a possible limit and say the sources do not show which binds. Statkraft "why" rewritten with figures. Iberdrola, Amin and Arevon rolled off.
+- Synthesis: trend 1 gains the Texas lease (rent on reserved capacity); trend 2 gains the German auction, loses Iberdrola; trend 3 gains Ningxia, loses Arevon.
+- Signals to 24 Dec: (65,408.86 + 3,089.10 + 3,078.49) / 24 = 2,982.35, rounded 2,982, provisional. 24 Dec: 3,078.49, low 1,881.98 at 23:00, cap at 08-09 and 17-18 (the report also names 17-19 once; only the hours named twice are given), down 0.34%.
+- Own calculation: Silicon Ranch $1.46 billion / 32% = about $4.6 billion for all equity, marked pro rata with the caveat on minority discounts and debt.
+- Failed sources: pv magazine USA (redirect), Utility Dive, utilities-me.com, Sabır Gazetesi, wattanalysis substack. New Era rests on its 8-K alone; Ningxia on the company release alone; the 32% stake on a paywalled preview.
+- Hardest: a December water figure for Türkiye; only daily dam shares are reported in readable pages.

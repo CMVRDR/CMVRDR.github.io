@@ -164,3 +164,18 @@ Replaced on 2026-12-23: the 15 Dec PJM auction-closing item (by the 22 Dec resul
 - Huaneng CERI 2027 storage framework tenders (8 GWh): volumes only, no prices.
 - Taweelah C 2.6 GW CCGT (EWEC): article from June 2026. Samtah 600 MW PPA (Saudi Exchange): page could not be read. BOTAŞ "no change in January" article is from 2024.
 - Gulf: nothing firm and recent found this run.
+Rolled off the page on 2026-12-24 (already logged above): Positive Zero / Amin; Arevon Cormorant financing; China solar capacity (NEA); Iberdrola Greek wind.
+
+## Checked and not used (2026-12-24)
+- Oman Wadi Dayqah 2,000 MW pumped storage, $3.5 billion, EDF-led group (Oman News Agency via IntelliNews, 22 Dec): agreements for the same project were reported in July 2026; unclear what step the December report marks.
+- NEA draft rules on stalled storage projects (ESS News, 22 Dec): consultation opened 11 Dec, outside the window.
+- EPDK decisions 15128 and 15129 of 17 Dec (Official Gazette 23 Dec): only a secondary summary read; the effect of the 50% sales limit was not clear enough to write up.
+- EPDK household gas free-consumer threshold unchanged for 2027 (decision 15132, Gazette 19 Dec): no price effect.
+- Lightshift / Dominion 29 MW battery contract (Utility Dive): page could not be read. pv magazine USA Shell story: redirect.
+- PPL / QTS 2 GW Pennsylvania deal (8 Dec) and DTE / Oracle Michigan contract (1 Nov): outside the window.
+- 2027 Türkiye price cap: still no EPDK decision in the pages read (Milli Gazete, 16 Dec).
+
+2026-12-22 | US | ai | AI company leases 180 MW Texas data centre for 15 years, powered by a 20-year Vistra (Luminant) gas PPA | https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-20261222.htm
+2026-12-22 | Europe | price | Germany's last 2026 solar park auction: 4,240 MW bid for 2,226 MW, average award 4.48 ct/kWh | https://www.windkraft-journal.de/2026/12/22/bundesnetzagentur-zum-gebotstermin-1-dezember-2026-zu-pv-freiflaechenanlagen/230502
+2026-12-22 | US | inv | Shell sells its Silicon Ranch stake to Apollo funds for $1.46 billion | https://www.ogj.com/energy-transition/news/55426853/shell-reshapes-power-portfolio-with-two-divestments
+2026-12-21 | China | gen | Hengtong connects a 1 GW / 2 GWh shared battery in Ningxia | https://www.einpresswire.com/article/964304452/hengtong-connects-1-gw-2-gwh-shared-energy-storage-project-to-the-grid-in-ningxia-china
