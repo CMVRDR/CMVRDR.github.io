@@ -52,3 +52,13 @@ One entry per daily writer run (see notes/agent-playbook.md section 5).
 - Own calculation: Silicon Ranch $1.46 billion / 32% = about $4.6 billion for all equity, marked pro rata with the caveat on minority discounts and debt.
 - Failed sources: pv magazine USA (redirect), Utility Dive, utilities-me.com, Sabır Gazetesi, wattanalysis substack. New Era rests on its 8-K alone; Ningxia on the company release alone; the 32% stake on a paywalled preview.
 - Hardest: a December water figure for Türkiye; only daily dam shares are reported in readable pages.
+
+## 2026-12-25
+- Items: 3 (price 0, gen 1, inv 0, ai 2). Regions: US 2, China 1. Europe, Gulf and Türkiye: nothing firm inside the window (holiday week; the 2027 cap is still unannounced). Rolled off Türk Altın, European gas levels and Baltica 3 (oldest items with no trend link); list stays at 25.
+- Synthesis (Friday): week paragraph re-dated to 25 Dec with the signals, New York added, Britain left to trend 1, dam hydro now 29.2% on 23 Dec. Trend 1 gains New York (pause on sites of 36 MW or more plus $1 million per MW) and its read is shorter; the Texas lease sentence moved into the card body. Trend 3 read now points to the signals rather than repeating Türkiye figures.
+- Signals to 25 Dec: (65,408.86 + 3,089.10 + 3,078.49 + 2,948.42) / 25 = 74,524.87 / 25 = 2,980.99, rounded 2,981, provisional. 25 Dec (published 24 Dec): 2,948.42, low 1,650 at 04:00-05:00, cap only at 17:00-18:00 (the 08-09 hour in the report's "Bugün" paragraph refers to 24 Dec), down 4.23% on 3,078.49. Days at the cap 14 of 25. Dam hydro: 29.2% on 23 Dec (Milli Gazete, AA text, 24 Dec), 28.6% on 22 Dec (Canlı Gaste, AA text, 23 Dec; readable today).
+- Own calculations: China wind share of solar plus wind additions, prior-year bases from the stated changes: 142 / (1 - 0.483) = 274.7 GW solar and 83.44 / 1.011 = 82.5 GW wind a year earlier; shares 83.44 / 225.44 = 37% now and 82.5 / 357.2 = 23% then. BXDC: $5 billion / 647 MW = about $7.7 million per MW at 100% value.
+- Notes on sources: New York moratorium length differs between pages (Spectrum: six more months; WXXI: unclear until January amendments); both are given. BXDC release gives 75%, Unite.AI 75.1%; the item uses the release. The 647 MW, 13 buildings, locations, lease terms and 50% debt come from trade press (Unite.AI, REBusinessOnline), not the release. China rests on SMM's report of NEA data alone.
+- Page change: critic directive 2 height on phones (see backlog): full page 8,894 px at 375.
+- Failed sources: Times Union (robots), The Real Deal, CBS6 Albany (URL too long for the proxy), pv magazine (redirect loop).
+- Hardest: a quiet holiday window with no Europe, Gulf or Türkiye deal or decision that passed the significance test.

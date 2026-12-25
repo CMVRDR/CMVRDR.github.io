@@ -179,3 +179,18 @@ Rolled off the page on 2026-12-24 (already logged above): Positive Zero / Amin; 
 2026-12-22 | Europe | price | Germany's last 2026 solar park auction: 4,240 MW bid for 2,226 MW, average award 4.48 ct/kWh | https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_Solar.html
 2026-12-22 | US | inv | Shell sells its Silicon Ranch stake to Apollo funds for $1.46 billion | https://www.ogj.com/energy-transition/news/55426853/shell-reshapes-power-portfolio-with-two-divestments
 2026-12-21 | China | gen | Hengtong connects a 1 GW / 2 GWh shared battery in Ningxia | https://menafn.com/1112151726/Hengtong-Connects-1-GW2-Gwh-Shared-Energy-Storage-Project-To-The-Grid-In-Ningxia-China
+
+## Checked and not used (2026-12-25)
+- Shell completes the Sprng Energy sale to Aditya Birla Renewables ($1.6 billion received, 22 Dec): assets in India, outside the page's regions; the Silicon Ranch half is already on the page.
+- BlueWave $149 million community solar and storage financing (54 MW, 27 MWh), AMPYR $108 million for 34 small batteries, Lightshift / Dominion 29 MW battery contract: small, or pages not read today.
+- China coal plant retrofit with 480 MWh molten-salt storage (pv magazine, 24 Dec): page redirect loop, not read.
+- Oman Jaalan Bani Bu Ali 120 MW wind financial close (MEED): article dated 12 Aug 2026.
+- New York's seven utility laws (Newzino, 22 Dec): bills not listed, no figures.
+- TotalEnergies 50% stake in 1.2 GW European portfolio: press report of talks from May 2026.
+- 2027 Türkiye price cap: still no EPDK decision (Milli Gazete, 16 Dec, says none announced).
+- Gulf: nothing firm and recent found this run.
+Rolled off the page on 2026-12-25 (already logged above): Türk Altın plant purchase; European gas and storage levels; Ørsted Baltica 3 sale.
+
+2026-12-23 | US | ai | New York extends its pause on data centres of 36 MW or more; $1 million per MW community fund and 70% renewables by 2040 for sites that follow | https://spectrumlocalnews.com/nys/central-ny/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york
+2026-12-24 | China | gen | China adds 142 GW of solar in Jan to Nov (down 48.3%) and 83.44 GW of wind (up 1.1%), NEA data | https://news.metal.com/newscontent/PAG6ZSIKCICNORXS2DA54CATR4KV7PPRI3WWVVI-smm-news-flash-china-adds-142-gw-of-solar-pv-capacity-in-jan%E2%80%93nov-including-1831-gw-in-november
+2026-12-21 | US | ai | Blackstone's BXDC completes about $5 billion purchase of 75% of two AWS data-centre ventures (647 MW) at a 7.0% cap rate | https://finviz.com/news/435484/blackstone-digital-infrastructure-trust-completes-5-billion-acquisition-of-stabilized-data-center-portfolio
