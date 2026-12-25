@@ -191,6 +191,6 @@ Rolled off the page on 2026-12-24 (already logged above): Positive Zero / Amin; 
 - Gulf: nothing firm and recent found this run.
 Rolled off the page on 2026-12-25 (already logged above): Türk Altın plant purchase; European gas and storage levels; Ørsted Baltica 3 sale.
 
-2026-12-23 | US | ai | New York extends its pause on data centres of 36 MW or more; $1 million per MW community fund and 70% renewables by 2040 for sites that follow | https://spectrumlocalnews.com/nys/central-ny/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york
+2026-12-24 | US | ai | New York extends its pause on data centres of 36 MW or more; $1 million per MW community fund and 70% renewables by 2040 for sites that follow | https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law
 2026-12-24 | China | gen | China adds 142 GW of solar in Jan to Nov (down 48.3%) and 83.44 GW of wind (up 1.1%), NEA data | https://news.metal.com/newscontent/PAG6ZSIKCICNORXS2DA54CATR4KV7PPRI3WWVVI-smm-news-flash-china-adds-142-gw-of-solar-pv-capacity-in-jan%E2%80%93nov-including-1831-gw-in-november
-2026-12-21 | US | ai | Blackstone's BXDC completes about $5 billion purchase of 75% of two AWS data-centre ventures (647 MW) at a 7.0% cap rate | https://finviz.com/news/435484/blackstone-digital-infrastructure-trust-completes-5-billion-acquisition-of-stabilized-data-center-portfolio
+2026-12-21 | US | ai | Blackstone's BXDC completes about $5 billion purchase of 75% of two AWS data-centre ventures (647 MW) at a 7.0% cap rate | https://www.morningstar.com/news/business-wire/20261220175251/blackstone-digital-infrastructure-trust-completes-5-billion-acquisition-of-stabilized-data-center-portfolio

@@ -103,3 +103,23 @@ One entry per reviewer run: facts checked, errors found and fixed, editorial sco
   3. Done: PJM and trend 1 name interconnection and build times (writer). Reviewer rewrote 14 "why" lines (SPIC, Xinjiang, Vistra, Apex, EPDK, UK grid, EU gas, EEG, Georgia, Hubei, Louisiana, YEKDEM, German auction, Shell) so each carries a figure, date or named limit; Iberdrola, Amin, Arevon rolled off.
 - Playbook: sections 2.1 to 2.4 and 3 rewritten for the directives; two lessons (source dates and paywalled previews; stable pages for the water line); 23 Dec lessons condensed.
 - Publish: yes.
+
+## 2026-12-25 (daily review, Friday)
+- Writer ran (06:53, 27bad9b): three new items (New York data-centre law, China Jan-Nov capacity, BXDC / AWS), three rolled off (Türk Altın, European gas, Baltica 3), week paragraph and signals to 25 Dec, phone height trimmed.
+- Access: the first fetch of every cited URL was refused by the permission gate; pages were then found by web search and read. Spectrum News, WXXI, Finviz, the SEC exhibit, REBusinessOnline and Milli Gazete (23 Dec hydro) could not be read today.
+- Facts checked: Governor of New York release and WBNG (24 Dec); SMM (24 Dec) and TaiyangNews (25 Dec) on NEA data; BXDC release via Business Wire on Morningstar, citybiz, ConnectCRE, Unite.AI, The Inference and the 16 Nov 8-K via Stock Titan; Enerji Günlüğü and AA (Haberler.com, Son Dakika) for 25 Dec prices; AA via Manşet Haber (23 Dec) and Canlı Gaste (22 Dec) for dam hydro. Arithmetic rerun: 74,524.87 / 25 = 2,980.99; 2,948.42 / 3,078.49 = -4.23%; 142 / 0.517 = 274.7 and 83.44 / 1.011 = 82.5, shares 37% and 23%; $5,000m / 647 MW = $7.7m per MW.
+- Errors and unsupported claims fixed:
+  - New York: signed on 24 Dec (governor's release dated 24 Dec, WBNG "Thursday"), not "late on 23 December"; "minutes before the deadline" is on no page read; removed. WXXI's "length unclear, changes in January" could not be read; replaced by the release: the six-month extension starts once the state's environmental review is complete, and the Assembly sponsor says it runs to the end of 2027. Sources now the governor's release and WBNG. Item date 24 Dec.
+  - BXDC: 647 MW, Indiana / Mississippi split, 12-year lease and 2.75% escalator now traced to the 16 Nov 8-K (nine buildings in Indiana, four in Mississippi; 75.1% there, 75% in the release). "Debt covering half the price" is on no page; the filing gives about $2.5 billion of new mortgage loans, now stated as that. Unread Finviz, SEC exhibit and REBusinessOnline links replaced by the Business Wire release, the 8-K, The Inference and citybiz.
+  - Signals: 25 Dec low is 1,600 TL/MWh at 04:00 in two AA reports, 1,650 in Enerji Günlüğü; both now shown. Average, change, cap hour (17:00 only) confirmed. Dam hydro 29.2% (23 Dec) and 28.6% (22 Dec) confirmed; the unread Milli Gazete link replaced by Manşet Haber, Canlı Gaste link corrected to the page read.
+  - China: all figures confirmed (TaiyangNews gives 48.4% for the solar fall; SMM 48.3% kept as cited).
+- Rewrites: "why" lines for Dubai and Shanghai now carry figures (2.485 US cents/kWh, 9.6 GWh, 1.6 GW for six hours; 4 GW / 16 GWh, costs not given).
+- Synthesis: trend 1 gains New York (seven items); trends 2 and 3 cite six items each. Week paragraph dated with the signals.
+- Hard rules: no breach on the page, in notes/ or in commit messages.
+- Visual check at 1280 and 375 px: no JavaScript errors (only blocked Google Fonts here), no overflow, load at scrollY 0 with no hash; 15 items on load, 25 after "Show older"; topic filters 25/6/5/5/9; all 19 evidence links reach their item. Charts unchanged.
+- Scores: clarity 4, synthesis 4, evidence 3 (a wrong signing date, an unsourced debt share and an unread source reached the draft), voice 4, design 4.
+- Critic directives:
+  1. Done (since 24 Dec, still passes): week paragraph and signals both 25 Dec; days at the cap once with a number (14 of 25); dated water line with sources.
+  2. Done: Market watch tab 5,045 px at 1280 (target 6,000); full page 8,915 px at 375 (target 9,000); 15 items on load; one navigation row; no empty stepper step.
+  3. Done: PJM and trend 1 name interconnection and build times; in the 25 items every "why" now carries a figure, date or named limit (Dubai and Shanghai fixed today).
+- Publish: yes.
