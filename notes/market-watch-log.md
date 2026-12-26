@@ -194,3 +194,19 @@ Rolled off the page on 2026-12-25 (already logged above): Türk Altın plant pur
 2026-12-24 | US | ai | New York extends its pause on data centres of 36 MW or more; $1 million per MW community fund and 70% renewables by 2040 for sites that follow | https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law
 2026-12-24 | China | gen | China adds 142 GW of solar in Jan to Nov (down 48.3%) and 83.44 GW of wind (up 1.1%), NEA data | https://news.metal.com/newscontent/PAG6ZSIKCICNORXS2DA54CATR4KV7PPRI3WWVVI-smm-news-flash-china-adds-142-gw-of-solar-pv-capacity-in-jan%E2%80%93nov-including-1831-gw-in-november
 2026-12-21 | US | ai | Blackstone's BXDC completes about $5 billion purchase of 75% of two AWS data-centre ventures (647 MW) at a 7.0% cap rate | https://www.morningstar.com/news/business-wire/20261220175251/blackstone-digital-infrastructure-trust-completes-5-billion-acquisition-of-stabilized-data-center-portfolio
+
+2026-12-25 | Türkiye | price | Metgün pays the €9.6 million fee for the 320 MW Sivas YEKA RES-2026 wind site (3.50 euro cents/kWh after 72 months at market); signing set for 29 Dec | https://www.borsagundem.com.tr/metgun-enerjiden-sivas-res-icin-32-milyon-avroluk-teminat
+2026-12-22 | Europe | gen | Hidroelectrica shareholders approve 1.41 billion lei for 100 MWp floating solar with 200 MW / 800 MWh of batteries on the lower Olt | https://www.bursa.ro/hidroelectrica-investeste-1-41-miliarde-de-lei-fara-tva-in-parcuri-fotovoltaice-plutitoare-de-100-mwp-67635168
+2026-12-22 | Europe | inv | Scatec reaches financial close on the 88 MW / 176 MWh Buciumi merchant battery in Romania (€52 million capex, €23.4 million EBRD debt) | https://www.scatec.com/en/scatec-has-reached-financial-close-and-starts-construction-of-battery-storage-project-in-romania/
+2026-12-21 | Europe | inv | LEAG and HyperStrong sign a turnkey contract for a second 400 MW / 1.6 GWh battery at the former Mehrum coal site; value undisclosed | https://www.energy-storage.news/leag-and-hyperstrong-partner-for-second-1-6gwh-bess-in-germany/
+
+## Checked and not used (2026-12-26)
+- Ohio PUCO data-centre tariffs for FirstEnergy (25 MW threshold, 85% of contracted capacity, from 1 Jan 2027) and AES Ohio: the FirstEnergy order was issued 16 Dec (WFMJ, Akron Beacon Journal via Yahoo, The Inference), outside the 7-day window; Ohio Capital Journal (23 Dec) gives no decision date for AES ("last week").
+- Texas PUC approval of the 1.2 GW Comanche Peak supply to Amazon (Utility Dive, 22 Dec): decided 11 Dec, outside the window.
+- HyperStrong / GESI cooperation agreement for two standalone batteries in Germany, 7 GWh in total (SMM, 22 Dec): no location, MW or value; one trade source.
+- Base Power $500 million Walmart tax equity, DOE conditional loan for Hawaiian Electric, FPL Putnam 200 MW / 800 MWh battery (Energy-Storage.News, 16 Dec): outside the window.
+- LONGi / OX2 Korsberga 88 MWp solar with 60 MW / 240 MWh storage in Sweden (EnergyTrend, 24 Dec): supply deal, no value.
+- BOTAŞ "no change in January" tariff articles found by search are from 31 Dec 2024. EPDK cap articles ("cap raised 32%") are from April 2026 (4,500 TL/MWh from 4 Apr 2026). No 2027 cap decision found.
+- Arab News SPPC 9.2 GW PPAs: article from November 2024.
+- Gulf and China: nothing firm and recent found this run.
+Rolled off the page on 2026-12-26 (already logged above): BXDC / AWS; SPIC Weifang; Statkraft Ireland; Shell / Silicon Ranch.

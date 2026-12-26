@@ -39,6 +39,11 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - China: the NEA full-year 2026 capacity figures are due in January; a second source for NEA monthly data (NEA release itself) when readable.
 - Critic directive 3: reviewer rewrote 14 "why" lines on 24 Dec. Keep every new "why" line to a figure, a date or a named limit.
 
+- Signals chart: December has only single-day dam shares; add December as a month bar once EPİAŞ publishes the December report (early January).
+- Signals chart text is about 10 px on a 375 px phone; consider a taller phone-only version if the height budget allows.
+- Ohio: FirstEnergy data-centre tariff starts 1 Jan 2027; HB 176 awaits the governor. Add when a new decision falls inside the window.
+- Türkiye: Sivas YEKA RES-2026 contract signing planned 29 Dec; update the item when Metgün confirms on KAP.
+
 ## Done
 - 2026-12-14: Market watch tab added (third tab, region filter, newest first, sources, why it matters). Log in notes/market-watch-log.md.
 - 2026-12-14: Market-watch items link back to the relevant step in the two pieces (button opens the tab, jumps to the step and scrolls the step bar so the active step is visible on phones).
@@ -55,3 +60,4 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - 2026-12-23: PJM 2029/30 results added and trend 1 watch line updated. Beaver Valley and Apex texts trimmed. Checked at 375 px and 1280 px.
 - 2026-12-24: Critic directive 1: week paragraph dated with the signals (24 Dec), Türkiye cap count stated once, dam hydro line added to the signals block; PJM and Statkraft "why" lines fixed. Checked at 375 px and 1280 px.
 - 2026-12-25: Critic directive 2 height: full page at 375 px from 9,983 to 8,894 px (watch tab 7,167); at 1280 px 6,399 (tab 5,045). Signals: October and November rows and the source list moved behind an "Earlier months and sources" tap; group intro text hidden on phones (the AI link button stays); tighter item and trend-card spacing on phones; week paragraph and trend 1 and 3 reads shortened (trend 3 now points to the signals instead of repeating Türkiye figures). Checked at 375 px and 1280 px: no errors, no overflow, all 19 evidence links reach their item.
+- 2026-12-26: Critic technique (23 Dec): a small two-panel chart at the top of the signals block, 2026 monthly hydro share and day-ahead price on one month axis (no dual axis), paper sample shaded, October and November outlined, hover titles per month. Signals labels and notes shortened to keep the phone page under 9,000 px (8,984 at 375; 6,635 at 1280). Checked at 375 px and 1280 px: no errors, no overflow, all 21 evidence links reach their item.

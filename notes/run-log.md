@@ -62,3 +62,13 @@ One entry per daily writer run (see notes/agent-playbook.md section 5).
 - Page change: critic directive 2 height on phones (see backlog): full page 8,894 px at 375.
 - Failed sources: Times Union (robots), The Real Deal, CBS6 Albany (URL too long for the proxy), pv magazine (redirect loop).
 - Hardest: a quiet holiday window with no Europe, Gulf or Türkiye deal or decision that passed the significance test.
+
+## 2026-12-26
+- Items: 4 (price 1, gen 1, inv 2, ai 0). Regions: Türkiye 1, Europe 3. US, China and Gulf: nothing firm inside the window (Ohio and Texas data-centre decisions were 16 and 11 Dec; see the log). Rolled off BXDC, SPIC Weifang, Statkraft and Shell / Silicon Ranch (no trend links); kept the EPDK demand-response item as one of few Türkiye items. List stays at 25.
+- Synthesis (Saturday): week paragraph re-dated to 26 Dec with the signals; dam hydro now 27.7% on 24 Dec; "more than half" of days at the cap still holds (14 of 26). Trend 2 gains Metgün (fixed price only after 72 months at market). Trend 3 gains Hidroelectrica (200 MW / 800 MWh with 100 MWp floating solar).
+- Signals to 26 Dec: (74,524.87 + 2,830.05) / 26 = 77,354.92 / 26 = 2,975.19, rounded 2,975, provisional. 26 Dec (published 25 Dec): 2,830.05; low 1,997.99 in the 23:00 hour; high 4,000.01 in the 18:00 hour, so no hour at the cap; 2,830.05 / 2,948.42 = -4.01%. Enerji Günlüğü and AA (Son Dakika) agree on all three; Enerji Günlüğü's page also repeats 25 Dec figures (1,650 low, 4,500 at 17:00) in a later paragraph, which were not used. AA gives no price change, only the -4.01% from Enerji Günlüğü and our arithmetic. Days at the cap 14 of 26. Dam hydro 27.7% on 24 Dec (AA via Manşet Haber, 25 Dec).
+- Own calculations: Scatec debt share 23.4 / 52 = 45% (marked as ours).
+- Notes on sources: Metgün's 72-month market period and 20-year term come from Patronlar Dünyası only; Borsa Gündem and the KAP-based Investing.com page give the fee, price, guarantee and dates. The KAP notice itself (Bildirim 1702795) was not read. Scatec's date is 22 Dec (company release); SolarQuarter's URL says 24 Dec. LEAG facts come from the free part of Energy-Storage.News and EqualOcean; signing date 19 Dec per EqualOcean, item dated 21 Dec by the Energy-Storage.News article.
+- Page change: hydro share and price chart in the signals block (critic's 23 Dec technique); phone page 8,984 px.
+- Failed sources: Evrensel (client error), Euronext copy of the Scatec release (empty page).
+- Hardest: US, China and Gulf items inside the 7-day window in a holiday week; the strongest US data-centre decisions fell just outside it.
