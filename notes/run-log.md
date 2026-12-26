@@ -72,3 +72,6 @@ One entry per daily writer run (see notes/agent-playbook.md section 5).
 - Page change: hydro share and price chart in the signals block (critic's 23 Dec technique); phone page 8,984 px.
 - Failed sources: Evrensel (client error), Euronext copy of the Scatec release (empty page).
 - Hardest: US, China and Gulf items inside the 7-day window in a holiday week; the strongest US data-centre decisions fell just outside it.
+
+## 2026-12-26 (Cem's request, same day)
+- Aydem tab: new section "The model over time" before "What I'd improve next": a dated record from the mid-2025 first valuation, the share price rising by close to 50% and later falling below its starting level (market-wide selling and weak power prices against a flat-price model), the plant-by-plant rebuild, the market paper, and a "Now" step pointing to the price path already listed under "What I'd improve next". The share-price moves and their causes were supplied by Cem himself today; no valuation result, target or buy/sell view is stated. Checked at 375 px and 1280 px: no errors, no overflow, the paper button opens the market walkthrough.

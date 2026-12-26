@@ -108,6 +108,17 @@ input[type=range]{width:100%;accent-color:var(--red)}
 .more div{border-top:2px solid var(--ink);padding-top:10px;font-size:14.5px;line-height:1.5;color:var(--mute)}
 .more b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:3px}
 h3.sec{font-size:22px;margin-top:34px}
+.motn{font-size:13.5px;color:var(--mute);margin:2px 0 14px}
+.mot{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);max-width:760px}
+.mot li{position:relative;display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;padding:0 0 16px 18px;font-size:15px;line-height:1.55;color:var(--mute)}
+.mot li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--blue)}
+.mot li.now::before{background:var(--red);border-color:var(--red)}
+.mot .d{font-size:13.5px;color:var(--blue);font-weight:600;padding-top:1px}
+.mot li.now .d{color:var(--red)}
+.mot b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:2px}
+.mot .lk{display:table;margin-top:6px;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:4px 12px;font-size:13.5px;min-height:32px;color:var(--blue)}
+.motl{max-width:760px;font-size:15px;margin:6px 0 0}
+@media(max-width:640px){.mot li{grid-template-columns:minmax(0,1fr);gap:2px}}
 footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute);padding-block:26px;margin-top:40px}
 [hidden]{display:none!important}
 
@@ -235,6 +246,18 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute);padding
   </section>
 
   <section class="tour" data-tour="A" aria-label="Model walkthrough"></section>
+
+  <h3 class="sec" id="mot-h">The model over time</h3>
+  <p class="motn">A running record, updated as the work moves. Last update: 26 Dec 2026.</p>
+  <ol class="mot" aria-labelledby="mot-h">
+    <li><span class="d">Mid 2025</span><div><b>A first valuation</b>A top-down model of Aydem Renewables, with one flat power price for every year after the feed-in tariffs end.</div></li>
+    <li><span class="d">Then</span><div><b>The share price rose by close to 50%</b>That alone did not test the model.</div></li>
+    <li><span class="d">Later</span><div><b>It fell below where it stood when I started</b>Part of the fall was selling across the Turkish market. Part was weak electricity prices, which a flat-price model cannot show.</div></li>
+    <li><span class="d">Late 2025</span><div><b>Rebuilt plant by plant</b>Capacity, output and tariff end date for each of the 19 plants. That made the price question explicit: by 2029 every plant sells at the market price.</div></li>
+    <li><span class="d">2026</span><div><b>Studied the price itself</b>A paper on why Türkiye's day-ahead price is so volatile even though the regulator caps it and the state gas company sets the wholesale gas price. <button class="lk" data-tab="market" data-step="0">Read the paper walkthrough →</button></div></li>
+    <li class="now"><span class="d">Now</span><div><b>Where it stands</b>The model still uses a flat dollar price. The next step is a price path from the paper: the cap and the gas tariff set the edges, and water decides where the price lands. The Market watch tab tracks those inputs: day-ahead prices, days at the cap and hydro share.</div></li>
+  </ol>
+  <p class="motl"><b>What it taught me.</b> The valuation taught me how to build a model. The fall showed which assumption mattered most, and that is the one I went on to study.</p>
 
   <h3 class="sec">What I'd improve next</h3>
   <div class="more">
@@ -481,6 +504,7 @@ src:[['Enerji Günlüğü, 26 December prices','https://www.enerjigunlugu.net/sp
  fc.onclick=e=>{const b=e.target.closest('button');if(b){st.c=b.dataset.c;draw()}};
  l.addEventListener('click',e=>{if(e.target.id==='mwold'){st.old=true;draw()}});
  const jump=b=>{show(b.dataset.tab);const t=document.querySelector(`[data-tour=${b.dataset.tab==='aydem'?'A':'M'}]`);t._go(+b.dataset.step);t.scrollIntoView({behavior:'smooth',block:'start'})};
+ document.querySelector('.mot').addEventListener('click',e=>{const b=e.target.closest('.lk');if(b)jump(b)});
  document.getElementById('watch').addEventListener('click',e=>{const a=e.target.closest('[data-ev]');if(a){e.preventDefault();if(st.c!=='All'||!NEW.has(a.dataset.ev)&&!st.old){st.c='All';if(!NEW.has(a.dataset.ev))st.old=true;draw()}const li=document.getElementById('mw-'+a.dataset.ev);if(li){li.scrollIntoView({behavior:'smooth',block:'center'});li.classList.add('hl');setTimeout(()=>li.classList.remove('hl'),1600)}return}const b=e.target.closest('.lk');if(b&&!l.contains(b))jump(b)});
  l.onclick=e=>{const b=e.target.closest('.lk');if(!b)return;show(b.dataset.tab);const t=document.querySelector(`[data-tour=${b.dataset.tab==='aydem'?'A':'M'}]`);t._go(+b.dataset.step);t.scrollIntoView({behavior:'smooth',block:'start'})};
  draw()})();
