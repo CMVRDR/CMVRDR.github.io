@@ -23,7 +23,7 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - Signals: the December to date figure is an average of provisional daily figures; replace with EPİAŞ's December report when it is published (early January).
 
 - Market watch: China items still lean on TaiyangNews; the NDRC grid-access rule (effective 1 Jan 2027) needs the NDRC primary text when readable.
-- Item texts often run to three or four sentences; trim to two where the facts allow. (Texas, Baltica 3 and Iberdrola trimmed 22 Dec; Beaver Valley and Apex 23 Dec; Montenegro and Türk Altın still long.)
+- Item texts often run to three or four sentences; trim to two where the facts allow. (Texas, Baltica 3 and Iberdrola trimmed 22 Dec; Beaver Valley and Apex 23 Dec; Montenegro trimmed 27 Dec.)
 - Next Monday: move the 21 Dec week paragraph to briefs.html before rewriting it.
 - Texas large-load rule (Project 58000): replace secondary sources with the commission order when readable.
 - European gas and power price levels are now one item; a second supporting item could make a trend card on gas-driven prices.
@@ -43,6 +43,9 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - Signals chart text is about 10 px on a 375 px phone; consider a taller phone-only version if the height budget allows.
 - Ohio: FirstEnergy data-centre tariff starts 1 Jan 2027; HB 176 awaits the governor. Add when a new decision falls inside the window.
 - Türkiye: Sivas YEKA RES-2026 contract signing planned 29 Dec; update the item when Metgün confirms on KAP.
+- Türkiye: EPDK 2027 tariffs and BOTAŞ January gas sale prices are due on 31 Dec; add an item and update the BOTAŞ "why" line when they are out.
+- Monday 28 Dec: move the 27 Dec week paragraph to briefs.html before the Monday rewrite.
+- CoreWeave Mississippi: add the Mississippi Power arrangement or PSC filing when published.
 
 ## Done
 - 2026-12-14: Market watch tab added (third tab, region filter, newest first, sources, why it matters). Log in notes/market-watch-log.md.
@@ -62,3 +65,4 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - 2026-12-25: Critic directive 2 height: full page at 375 px from 9,983 to 8,894 px (watch tab 7,167); at 1280 px 6,399 (tab 5,045). Signals: October and November rows and the source list moved behind an "Earlier months and sources" tap; group intro text hidden on phones (the AI link button stays); tighter item and trend-card spacing on phones; week paragraph and trend 1 and 3 reads shortened (trend 3 now points to the signals instead of repeating Türkiye figures). Checked at 375 px and 1280 px: no errors, no overflow, all 19 evidence links reach their item.
 - 2026-12-26: Critic technique (23 Dec): a small two-panel chart at the top of the signals block, 2026 monthly hydro share and day-ahead price on one month axis (no dual axis), paper sample shaded, October and November outlined, hover titles per month. Signals labels and notes shortened to keep the phone page under 9,000 px (8,984 at 375; 6,635 at 1280). Checked at 375 px and 1280 px: no errors, no overflow, all 21 evidence links reach their item.
 - 2026-12-26 (Cem's request): Aydem tab gains "The model over time", a dated running record ending in a "Now" step; update its date and "Now" text when the model changes.
+- 2026-12-27: Montenegro item trimmed to two sentences with no facts dropped. Week paragraph leaves the dam hydro figure to the signals block. Checked at 375 px and 1280 px: no errors, no overflow, all 22 evidence links reach their item; phone page 8,982 px.

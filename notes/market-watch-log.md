@@ -210,3 +210,15 @@ Rolled off the page on 2026-12-25 (already logged above): Türk Altın plant pur
 - Arab News SPPC 9.2 GW PPAs: article from November 2024.
 - Gulf and China: nothing firm and recent found this run.
 Rolled off the page on 2026-12-26 (already logged above): BXDC / AWS; SPIC Weifang; Statkraft Ireland; Shell / Silicon Ranch.
+
+2026-12-27 | Türkiye | price | EPDK raises the ceiling on BOTAŞ's 2027 gas transmission fee to 38.55 kuruş per m³ (up 16.1% on 33.21), decision 15170, Gazette 27 Dec | https://www.endeks24.com/botas-in-gaz-iletim-hizmet-bedeli-tavani-2027-de-yuzde-16-artiyor
+2026-12-21 | US | ai | CoreWeave plans a 140 MW AI campus in Ellisville, Mississippi (more than $6.1 billion); says it pays for power and grid works; Mississippi Power to serve | https://www.wlox.com/2026/12/22/61b-data-center-investment-could-benefit-jones-county-communities-officials-say/
+
+## Checked and not used (2026-12-27)
+- EPDK 2027 electricity free-consumer limit 300 kWh a year (decision 15162, Gazette 27 Dec): no price effect stated; previous limit not on the pages read.
+- EPDK iletim ek ücreti 0.5% to 0.7% of TEİAŞ's tariff for 2027 (GazeteKalem): article from September 2026.
+- Sözcü "January gas tariff unchanged": article from 31 Dec 2024. No 2027 BOTAŞ sale prices yet; Enerji Ekonomisi (23 Dec) says EPDK tariffs and BOTAŞ prices are due on 31 Dec.
+- Argaam Saudi PPAs for 15 GW: July 2025. GreentechLead roundup (European Energy, Masdar Malaysia): 14 Dec, outside the window or regions.
+- RenewaNews 23 Dec: Tavion / NRG+ 1 GW Poland target (no siting or money), BlueWave, AMPYR, Lightshift (small; earlier logged), Texas 391 MW floating solar proposal (proposal only).
+- Hami 1.5 GW PV / CSP (Renewables Now): page not readable. China and Gulf: nothing firm and recent found this run.
+Rolled off the page on 2026-12-27 (already logged above): EPDK demand-response payments; LEAG / HyperStrong Mehrum battery.
