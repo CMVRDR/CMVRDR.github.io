@@ -222,3 +222,17 @@ Rolled off the page on 2026-12-26 (already logged above): BXDC / AWS; SPIC Weifa
 - RenewaNews 23 Dec: Tavion / NRG+ 1 GW Poland target (no siting or money), BlueWave, AMPYR, Lightshift (small; earlier logged), Texas 391 MW floating solar proposal (proposal only).
 - Hami 1.5 GW PV / CSP (Renewables Now): page not readable. China and Gulf: nothing firm and recent found this run.
 Rolled off the page on 2026-12-27 (already logged above): EPDK demand-response payments; LEAG / HyperStrong Mehrum battery.
+
+2026-12-22 | US | ai | PJM asks FERC to rule by 29 Jan 2027 on its backstop for up to 6,831 MW (bidding from 1 Mar; zones charged by expected large-load growth) | https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf
+2026-12-21 | Türkiye | inv | Aksa orders Goldwind turbines for a 120 MW Afyonkarahisar wind plant with 115.7 MWh of storage; commissioning Oct 2027; value undisclosed | https://www.borsatek.com/aksen-afyon-res-turbin-tedarik-sozlesmesi/
+Updated on the page (no new item): Montenegro EPCG / Mega DC, board proposal to postpone the 11 Jan shareholder meeting (Montenegro Business, 26 Dec) | https://monte.business/israeli-ai-data-centres-200-mw-power-deal-with-montenegro-faces-delay/
+
+## Checked and not used (2026-12-28)
+- China NEA at the 2027 energy work conference (coal below 50% of 2026 generation, renewables 4.2 trillion kWh, wind and solar over 2,100 GW; ESG News via now.solar, 22 Dec): event 18 Dec, outside the 7-day window.
+- NEA draft storage rules (ESS News, 22 Dec): consultation opened 11 Dec, outside the window.
+- Colorado PUC large-load tariff for Xcel (25 MW threshold, $2/MWh charge): decided 11 Dec, outside the window; written order still to come.
+- Saudi Qurayyah IPP expansion PPA (SPA): February 2025.
+- Gennaker financial close (Offshore Magazine): September 2026. terralayr €60 million BESS (Inspiratia): January 2026 and paywalled. Pasifik Holding Arel wind financing (Paratic): October 2026.
+- EPDK imbalance limit 4.9% from 1 Jan 2027 (AA, 5 Dec): outside the window. 2027 price cap: still no EPDK decision (Milli Gazete, 16 Dec, sector expectations only).
+- KAP week (CNBC-e, 26 Dec): Astor €63.5 million bushing contract, Smart Güneş cell line 800 to 2,200 MW a year, Kardemir 8 MW solar; equipment orders without a price or capacity effect in a covered market.
+Rolled off the page on 2026-12-28 (already logged above): Georgia PSC large-user settlement; Shanghai 2030 solar and storage plan.
