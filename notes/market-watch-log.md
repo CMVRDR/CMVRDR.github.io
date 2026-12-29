@@ -236,3 +236,15 @@ Updated on the page (no new item): Montenegro EPCG / Mega DC, board proposal to 
 - EPDK imbalance limit 4.9% from 1 Jan 2027 (AA, 5 Dec): outside the window. 2027 price cap: still no EPDK decision (Milli Gazete, 16 Dec, sector expectations only).
 - KAP week (CNBC-e, 26 Dec): Astor €63.5 million bushing contract, Smart Güneş cell line 800 to 2,200 MW a year, Kardemir 8 MW solar; equipment orders without a price or capacity effect in a covered market.
 Rolled off the page on 2026-12-28 (already logged above): Georgia PSC large-user settlement; Shanghai 2030 solar and storage plan.
+
+2026-12-22 | Europe | price | Italy's first FER X auction (GSE rankings 22 Dec) awards 5,091.2 MW: solar 3,413.8 MW at €61.39/MWh, NZIA solar 254.4 MW at €71.42, onshore wind 1,423 MW at €84.80; 20-year tariffs | https://energiaoltre.it/fer-x-assegnati-oltre-5-gw-alle-rinnovabili-fotovoltaico-a-614-euro-mwh-eolico-a-848/
+
+## Checked and not used (2026-12-29)
+- QualEnergia (22 Dec) headline says FER X prices rose; the reason and comparison are behind its paywall, so not used. GSE results PDF and AGEEI page did not load.
+- ACWA Power Rabigh 2 expansion PPA (Maaal): April 2026. SAR 11.5 billion only in the title.
+- NEA 2027 regulatory work conference (SMM, 18 Dec): no figures, outside the window.
+- Georgia PSC large-user settlement (16 Dec): already on the page earlier and rolled off.
+- Kazakhstan Data Center Valley (Euronews, 27 Dec): outside the five regions.
+- Metgün Sivas YEKA contract signing (planned 29 Dec): no KAP notice found at run time.
+- Emerge / Al Watania 17.25 MWp Saudi solar PPA: small, no price.
+Rolled off the page on 2026-12-29 (already logged above): China NEA January to November solar and wind additions.

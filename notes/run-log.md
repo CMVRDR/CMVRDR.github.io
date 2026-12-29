@@ -101,3 +101,14 @@ One entry per daily writer run (see notes/agent-playbook.md section 5).
 - Checked at 1280 and 375 px: no JavaScript errors (Google Fonts blocked here), no horizontal overflow, load at scrollY 0, dated week line visible on the first screen, 15 items on load, 25 after "Show older", all 23 evidence links reach their item, no tap target under 32 px at 375 in the tab.
 - Failed sources: Rüzgar Enerjisi (robots), yournews.com (robots), Inspiratia (paywall).
 - Hardest: holiday week again; most real decisions found (Colorado, NEA, storage draft) fell just outside the 7-day window.
+
+## 2026-12-29 (Tuesday)
+- Items: 1 (price 1). Region: Europe. Rolled off China NEA additions (24 Dec), the only older item with no trend link besides BOTAŞ; list stays at 25.
+- Italy FER X: all figures from Energia Oltre (22 Dec, which reports the GSE results document) and TaiyangNews (23 Dec, which agrees on MW and prices). "20 years" is Energia Oltre's wording for the awarded tariff; it does not name the contract type, so the item does not either. GSE PDF and AGEEI failed to load; QualEnergia paywalled, not cited. Our calculation: 84.80 / 35 = 2.42 (Sivas YEKA 3.50 euro cents/kWh for 20 years, from the Metgün item).
+- Türkiye weekly rule: this week (from 28 Dec) has Aksa (storage for cap hours) and the cap days in the signals block. Metgün signing (planned today) not yet on KAP at run time. No EPDK 2027 tariff or BOTAŞ January price found yet.
+- Synthesis (Tuesday): trend 2 gains Italy FER X (nine items); week paragraph text unchanged, re-dated to 29 Dec with the signals. Trends 1 (eight) and 3 (seven) unchanged.
+- Signals to 29 Dec: (82,627.32 + 3,348.16) / 29 = 85,975.48 / 29 = 2,964.67, shown as 2,965, provisional. 29 Dec: average 3,348.16 (Enerji Günlüğü and AA via Son Dakika agree; AA weighted 3,425.45), low 2,344.29 at 04:00 and 23:00, 4,500 at 09:00 and 17:00 (AA; Enerji Günlüğü 09:00-10:00 and 17:00-18:00, the same hours). +0.65% on 3,326.40 (Enerji Günlüğü; our arithmetic agrees). Enerji Günlüğü's page also repeats the 28 Dec figures in a later paragraph; the delivery-day figures match AA. Days at the cap 16 of 29. Dam hydro 23.2% on 27 Dec (AA via Canlı Gaste and Manşet Haber, both 28 Dec; generation 938,483 MWh, consumption 903,572 MWh).
+- Page change: three long headlines trimmed (backlog). Heights: tab 4,806 px at 1280 (page 6,243); full page 8,967 px at 375.
+- Checked at 1280 and 375 px: no JavaScript errors (Google Fonts blocked here), no horizontal overflow, dated week line reads 29 Dec, 15 items on load, 25 after "Show older", all 24 evidence links reach their item, no tap target under 32 px at 375 in the tab. Charts unchanged.
+- Failed sources: GSE FER X PDF, AGEEI, Ankara Gündem Haber, Strisker notes.
+- Hardest: holiday week; US, China and Gulf had no new firm deal inside the window that passed the significance test.
