@@ -248,3 +248,9 @@ Rolled off the page on 2026-12-28 (already logged above): Georgia PSC large-user
 - Metgün Sivas YEKA contract signing (planned 29 Dec): no KAP notice found at run time.
 - Emerge / Al Watania 17.25 MWp Saudi solar PPA: small, no price.
 Rolled off the page on 2026-12-29 (already logged above): China NEA January to November solar and wind additions.
+
+## 2026-12-30
+- 2026-12-29 | Türkiye | gen | Türkiye signs YEKA RES-2026 and GES-2026 contracts for 2,285 MW (18 sites) | https://www.aa.com.tr/tr/ekonomi/yeka-ges-2026-ve-res-2026-yarismalarinin-sozlesmeleri-imzalandi/4174775 (replaces the Metgün fee item on the page)
+- 2026-12-23 | Europe | inv | EIB lends PGE PLN 650 million for Żarnowiec and Gryfino batteries with 17-year capacity market contracts | https://wysokienapiecie.pl/krotkie-spiecie/pge-pozyska-a-650-mln-z-kredytu-od-ebi-na-rozw-j-magazyn-w-energii/
+Considered, not added: NW (France) €225m loans for 460 MW / 1.1 GWh of batteries (one source, no revenue model); Statkraft 343 MW Ireland sale (22 Dec, no comparable figure); EIB €310m to Iberdrola (no MW); China NEA 2027 priorities (18 to 21 Dec, outside window); Argaam Saudi PPAs (July 2025, old).
+Rolled off the page on 2026-12-30 (already logged above): Dubai DEWA phase seven (11 Dec); Metgün Sivas fee item folded into the YEKA signing item.

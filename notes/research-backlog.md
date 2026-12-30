@@ -42,14 +42,15 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - Signals chart: December has only single-day dam shares; add December as a month bar once EPİAŞ publishes the December report (early January).
 - Signals chart text is about 10 px on a 375 px phone; consider a taller phone-only version if the height budget allows.
 - Ohio: FirstEnergy data-centre tariff starts 1 Jan 2027; HB 176 awaits the governor. Add when a new decision falls inside the window.
-- Türkiye: Sivas YEKA RES-2026 contract signing planned 29 Dec; update the item when Metgün confirms on KAP.
+- Türkiye: YEKA contracts signed 29 Dec (ministry); Metgün's own KAP confirmation not yet read. Solar's 60-month market period appears only on Yeşil Haber; add if a ministry page reads.
 - Türkiye: EPDK 2027 tariffs and BOTAŞ January gas sale prices are due on 31 Dec; add an item and update the BOTAŞ "why" line when they are out.
 - CoreWeave Mississippi: add the Mississippi Power arrangement or PSC filing when published.
 
 - PJM backstop: FERC ruling requested by 29 Jan 2027; update the PJM backstop item and trend 1 watch line when it comes.
 - Montenegro: EPCG shareholder meeting (11 Jan) may be postponed; update the item when EPCG decides.
 - Aksa: a 27 Nov article says its storage-backed plants will sell in dollars from 2027 (YEKDEM application); read it and add to the Aksa item if it states the mechanism.
-- Phone height is near the 9,000 px cap (8,967 on 29 Dec); next trims: the longest item detail paragraphs (pjm-rbp, ny-dc).
+- Phone height is near the 9,000 px cap (8,989 on 30 Dec); next trims: older item 'why' lines (de-pv, tianjin).
+- European Times wrote that PGE's batteries hold contracts for difference; Polish sources say capacity market contracts. Use the Polish sources.
 - Italy FER X: add the comparison with earlier Italian auctions if a readable source states it (QualEnergia's is paywalled).
 
 ## Done
@@ -73,3 +74,4 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - 2026-12-27: Montenegro item trimmed to two sentences with no facts dropped. Week paragraph leaves the dam hydro figure to the signals block. Checked at 375 px and 1280 px: no errors, no overflow, all 22 evidence links reach their item; phone page 8,982 px.
 - 2026-12-28: Monday archive: 27 Dec week paragraph moved to briefs.html; week paragraph rewritten (56 words, two figures). Trend cards reviewed: trend 1 gains the PJM backstop and drops Georgia (rolled off), trend 2 notes the Montenegro delay, trend 3 gains Aksa and drops Shanghai (rolled off). Trimmed the BSB, China NEA and Texas lease lines to keep the phone page under 9,000 px (8,956). Checked at 375 px and 1280 px: no errors, no overflow, all 23 evidence links reach their item.
 - 2026-12-29: Headlines over 95 characters trimmed (de-pv, pjm, tianjin) with no facts dropped. Italy FER X item added to trend 2; China NEA item (no trend link) rolled off; signals to 29 Dec. Checked at 375 px and 1280 px: no errors, no overflow, all 24 evidence links reach their item; phone page 8,967 px.
+- 2026-12-30: Trimmed the pjm-rbp and ny-dc detail paragraphs (backlog); trend 3 re-headlined on battery duration after Dubai rolled off.
