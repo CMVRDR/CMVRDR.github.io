@@ -43,11 +43,13 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - Signals chart text is about 10 px on a 375 px phone; consider a taller phone-only version if the height budget allows.
 - Ohio: FirstEnergy data-centre tariff starts 1 Jan 2027; HB 176 awaits the governor. Add when a new decision falls inside the window.
 - Türkiye: YEKA contracts signed 29 Dec (ministry); Metgün's own KAP confirmation not yet read. Solar's 60-month market period appears only on Yeşil Haber; add if a ministry page reads.
-- Türkiye: EPDK 2027 tariffs and BOTAŞ January gas sale prices are due on 31 Dec; add an item and update the BOTAŞ "why" line when they are out.
+- Türkiye: BOTAŞ January 2027 gas sale prices for power plants not found on 31 Dec; add when announced. The corridor chart in the paper walkthrough still ends at the April 2026 cap; adding January 2027 needs the January gas tariff.
+- Türkiye: hours at the cap in 2026 (483 to 30 Dec, against 1,121 in 2025) come from an analyst quoted by Bloomberg HT; use EPİAŞ's December report for the full-year count when it is out.
+- National Grid (New York) data-centre exit fees and 15-year terms in its rate case: add if the filing or a DPS page can be read.
 - CoreWeave Mississippi: add the Mississippi Power arrangement or PSC filing when published.
 
 - PJM backstop: FERC ruling requested by 29 Jan 2027; update the PJM backstop item and trend 1 watch line when it comes.
-- Montenegro: EPCG shareholder meeting (11 Jan) may be postponed; update the item when EPCG decides.
+- Montenegro item rolled off 31 Dec; re-add if EPCG sets a new shareholder vote.
 - Aksa: a 27 Nov article says its storage-backed plants will sell in dollars from 2027 (YEKDEM application); read it and add to the Aksa item if it states the mechanism.
 - Phone height is near the 9,000 px cap (8,989 on 30 Dec); next trims: older item 'why' lines (de-pv, tianjin).
 - European Times wrote that PGE's batteries hold contracts for difference; Polish sources say capacity market contracts. Use the Polish sources.

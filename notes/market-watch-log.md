@@ -254,3 +254,9 @@ Rolled off the page on 2026-12-29 (already logged above): China NEA January to N
 - 2026-12-23 | Europe | inv | EIB lends PGE PLN 650 million for Żarnowiec and Gryfino batteries with 17-year capacity market contracts | https://wysokienapiecie.pl/krotkie-spiecie/pge-pozyska-a-650-mln-z-kredytu-od-ebi-na-rozw-j-magazyn-w-energii/
 Considered, not added: NW (France) €225m loans for 460 MW / 1.1 GWh of batteries (one source, no revenue model); Statkraft 343 MW Ireland sale (22 Dec, no comparable figure); EIB €310m to Iberdrola (no MW); China NEA 2027 priorities (18 to 21 Dec, outside window); Argaam Saudi PPAs (July 2025, old).
 Rolled off the page on 2026-12-30 (already logged above): Dubai DEWA phase seven (11 Dec); Metgün Sivas fee item folded into the YEKA signing item.
+
+## 2026-12-31
+- 2026-12-30 | Türkiye | price | EPDK decision 15201 raises the day-ahead cap from 4,500 to 7,500 TL/MWh and the balancing cap to 6,000 from 1 Jan 2027; floor 0 | https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255
+- 2026-12-30 | US | ai | NRG signs a 15-year PPA with an unnamed hyperscaler for about 1 GW from a new 1.2 GW gas plant near Donie, Texas; about $3.2 billion; price undisclosed | https://investors.nrg.com/news-releases/news-release-details/nrg-announces-power-purchase-agreement-and-development-12-gw-new
+Considered, not added: National Grid (New York) rate case asking for data-centre exit fees, 15-year terms and an 85% minimum demand charge (Daily Caller only; filing not read, no docket number); BOTAŞ January gas prices (pages found were from 31 Dec 2024, no January 2027 announcement read).
+Rolled off the page on 2026-12-31 (already logged above): Montenegro EPCG / Mega DC; Germany Bundesrat EEG 2027.
