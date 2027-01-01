@@ -51,9 +51,13 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - PJM backstop: FERC ruling requested by 29 Jan 2027; update the PJM backstop item and trend 1 watch line when it comes.
 - Montenegro item rolled off 31 Dec; re-add if EPCG sets a new shareholder vote.
 - Aksa: a 27 Nov article says its storage-backed plants will sell in dollars from 2027 (YEKDEM application); read it and add to the Aksa item if it states the mechanism.
-- Phone height is near the 9,000 px cap (8,989 on 30 Dec); next trims: older item 'why' lines (de-pv, tianjin).
 - European Times wrote that PGE's batteries hold contracts for difference; Polish sources say capacity market contracts. Use the Polish sources.
 - Italy FER X: add the comparison with earlier Italian auctions if a readable source states it (QualEnergia's is paywalled).
+
+- Türkiye: BOTAŞ January 2027 sales tariff still not found on 1 Jan; add an item once a dated 2027 page reads, and extend the corridor chart.
+- YEKDEM 2027 monthly estimates could become a small 12-bar chart beside the 2026 hydro panel (same month axis) if the height budget allows.
+- Signals: from January the cap is 7,500; "days at the cap" now counts hours at 7,500. Consider adding a row for hours above the old 4,500 level, if EPİAŞ hourly data can be read each run.
+- Trend 1 lost Louisiana (rolled off 1 Jan); its 20-year example is now Xcel's service agreement, not a minimum bill.
 
 ## Done
 - 2026-12-14: Market watch tab added (third tab, region filter, newest first, sources, why it matters). Log in notes/market-watch-log.md.
@@ -77,3 +81,4 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - 2026-12-28: Monday archive: 27 Dec week paragraph moved to briefs.html; week paragraph rewritten (56 words, two figures). Trend cards reviewed: trend 1 gains the PJM backstop and drops Georgia (rolled off), trend 2 notes the Montenegro delay, trend 3 gains Aksa and drops Shanghai (rolled off). Trimmed the BSB, China NEA and Texas lease lines to keep the phone page under 9,000 px (8,956). Checked at 375 px and 1280 px: no errors, no overflow, all 23 evidence links reach their item.
 - 2026-12-29: Headlines over 95 characters trimmed (de-pv, pjm, tianjin) with no facts dropped. Italy FER X item added to trend 2; China NEA item (no trend link) rolled off; signals to 29 Dec. Checked at 375 px and 1280 px: no errors, no overflow, all 24 evidence links reach their item; phone page 8,967 px.
 - 2026-12-30: Trimmed the pjm-rbp and ny-dc detail paragraphs (backlog); trend 3 re-headlined on battery duration after Dubai rolled off.
+- 2027-01-01: Trimmed the de-pv and tianjin 'why' lines (backlog); January signals set up with December moved to the earlier-months rows. Checked at 375 px and 1280 px.
