@@ -59,6 +59,10 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - Signals: from January the cap is 7,500; "days at the cap" now counts hours at 7,500. Consider adding a row for hours above the old 4,500 level, if EPİAŞ hourly data can be read each run.
 - Trend 1 lost Louisiana (rolled off 1 Jan); its 20-year example is now Xcel's service agreement, not a minimum bill.
 
+- Türkiye: ANKA (31 Dec) reports an expected 20% rise in BOTAŞ gas for industry and power plants from 1 Jan 2027 (from 15,000 to 18,000 TL per 1,000 m3 in April 2026, per the same report); add an item only when BOTAŞ's own tariff or a dated report of the decision reads, then extend the corridor chart.
+- China NEA: 2027 target of more than 200 GW of new wind and solar (18 Dec conference); add with the NEA full-year 2026 data release in January.
+- Enlight Romania: OX2 says "signed a definitive agreement", Enlight's 6-K says acquired on 29 Dec; update if either confirms closing.
+
 ## Done
 - 2026-12-14: Market watch tab added (third tab, region filter, newest first, sources, why it matters). Log in notes/market-watch-log.md.
 - 2026-12-14: Market-watch items link back to the relevant step in the two pieces (button opens the tab, jumps to the step and scrolls the step bar so the active step is visible on phones).
@@ -82,3 +86,4 @@ Rules: see the scheduled task prompt. Never merge to main without Cem's approval
 - 2026-12-29: Headlines over 95 characters trimmed (de-pv, pjm, tianjin) with no facts dropped. Italy FER X item added to trend 2; China NEA item (no trend link) rolled off; signals to 29 Dec. Checked at 375 px and 1280 px: no errors, no overflow, all 24 evidence links reach their item; phone page 8,967 px.
 - 2026-12-30: Trimmed the pjm-rbp and ny-dc detail paragraphs (backlog); trend 3 re-headlined on battery duration after Dubai rolled off.
 - 2027-01-01: Trimmed the de-pv and tianjin 'why' lines (backlog); January signals set up with December moved to the earlier-months rows. Checked at 375 px and 1280 px.
+- 2027-01-02: Trimmed the nrg-donie and pjm detail paragraphs (backlog: texts to two or three sentences); Apex rolled off and its sentence left Trend 3; signals row for days at the cap now also says whether any hour reached the old 4,500 level. Checked at 375 px and 1280 px.
